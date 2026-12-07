@@ -52,18 +52,20 @@ function syncHeader() {
         input.setAttribute('aria-label', isEn() ? 'Search' : 'بحث');
     }
 }
-/* ---------- search filter over whatever the current view shows ---------- */
+/* ---------- shared filter helpers ---------- */
 const searchInput = $('#search');
 /* Arabic diacritics and tatweel would break plain substring matching */
 const norm = (s) => s.replace(/[\u064B-\u0652\u0670\u0640]/g, '').toLowerCase().trim();
+/* search filter over the non-card rows of whatever view is showing */
 function applyFilter() {
     const q = norm(searchInput ? searchInput.value : '');
     const view = document.querySelector('.view:not([hidden])');
     if (!view)
         return;
-    const rows = view.querySelectorAll('.repo, .entry, .row');
+    const rows = Array.prototype.slice.call(view.querySelectorAll('.repo, .entry, .row'))
+        .filter((el) => !el.closest('#projects'));
     let shown = 0;
-    rows.forEach(el => {
+    rows.forEach((el) => {
         const hit = !q || norm(el.textContent || '').includes(q);
         el.classList.toggle('hide', !hit);
         if (hit)
@@ -74,22 +76,123 @@ function applyFilter() {
         old.remove();
     if (q && rows.length && !shown) {
         const p = document.createElement('p');
-        p.className = 'nores';
+        p.className = 'pb-empty';
         p.textContent = isEn() ? 'Nothing matches "' + q + '".' : 'مفيش حاجة مطابقة لـ«' + q + '».';
         view.appendChild(p);
     }
 }
-searchInput?.addEventListener('input', applyFilter);
-/* "/" focuses the search, Escape closes the drawer */
+const panel = { status: 'all', sort: 'commits', pick: '' };
+const chips = Array.prototype.slice.call(document.querySelectorAll('#statusFilters [data-status]'));
+const sortSel = document.getElementById('sortSel');
+const miniList = document.getElementById('miniList');
+const dashTab = () => document.querySelector('#tabs button[data-view="dash"]');
+const onDash = () => !!document.querySelector('#view-dash:not([hidden])');
+function cards() {
+    const wrap = document.getElementById('projects');
+    return wrap ? Array.prototype.slice.call(wrap.querySelectorAll('.repo')) : [];
+}
+function applyCards() {
+    const q = norm(searchInput ? searchInput.value : '');
+    const list = cards();
+    let shown = 0;
+    list.forEach(el => {
+        const st = el.dataset.status || 'idle';
+        const hit = (!q || norm(el.textContent || '').includes(q)) &&
+            (panel.status === 'all' || st === panel.status) &&
+            (!panel.pick || el.dataset.repo === panel.pick);
+        el.classList.toggle('hide', !hit);
+        if (hit)
+            shown += 1;
+    });
+    const wrap = document.getElementById('projects');
+    if (wrap && list.length) {
+        const key = panel.sort;
+        const keyOf = (el) => {
+            if (key === 'name')
+                return (el.dataset.repo || '').toLowerCase();
+            if (key === 'recent')
+                return String(Number(el.dataset.idle || '99999')).padStart(6, '0');
+            return String(99999 - Number(el.dataset.commits || '0')).padStart(6, '0');
+        };
+        list.slice().sort((a, b) => (keyOf(a) < keyOf(b) ? -1 : keyOf(a) > keyOf(b) ? 1 : 0)).forEach(el => wrap.appendChild(el));
+    }
+    const old = document.getElementById('pbEmpty');
+    if (old)
+        old.remove();
+    if (wrap && list.length && !shown) {
+        const p = document.createElement('p');
+        p.className = 'pb-empty';
+        p.id = 'pbEmpty';
+        p.textContent = (isEn() ? 'No repo matches this filter. ' : 'مفيش مشروع مطابق للفلتر ده. ');
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip-btn';
+        b.id = 'pbClear';
+        b.textContent = isEn() ? 'Clear filter' : 'مسح الفلتر';
+        p.appendChild(b);
+        wrap.appendChild(p);
+    }
+}
+function syncPanel() {
+    chips.forEach(x => {
+        const on = (x.dataset.status || 'all') === panel.status;
+        x.classList.toggle('on', on);
+        x.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (sortSel)
+        sortSel.value = panel.sort;
+    document.querySelectorAll('#miniList [data-pick]').forEach(b => {
+        const on = b.dataset.pick === panel.pick;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+}
+function refresh(closeOnMobile) {
+    syncPanel();
+    applyCards();
+    applyFilter();
+    if (closeOnMobile && !desktop.matches)
+        setDrawer(false);
+}
+/* the search box filters whatever the current view shows */
+searchInput?.addEventListener('input', () => refresh());
+chips.forEach(b => b.addEventListener('click', () => {
+    panel.status = b.dataset.status || 'all';
+    if (!onDash())
+        dashTab()?.click();
+    refresh(true);
+}));
+sortSel?.addEventListener('change', () => { panel.sort = sortSel.value; refresh(); });
+miniList?.addEventListener('click', ev => {
+    const b = ev.target.closest('[data-pick]');
+    if (!b)
+        return;
+    panel.pick = panel.pick === b.dataset.pick ? '' : (b.dataset.pick || '');
+    if (!onDash())
+        dashTab()?.click();
+    refresh(true);
+});
+document.getElementById('projects')?.addEventListener('click', ev => {
+    if (!ev.target.closest('#pbClear'))
+        return;
+    panel.status = 'all';
+    panel.pick = '';
+    if (searchInput)
+        searchInput.value = '';
+    refresh();
+});
+/* "/" opens the drawer on mobile and focuses the search, Escape closes it */
 document.addEventListener('keydown', ev => {
     if (ev.key === 'Escape')
         setDrawer(false);
     const tag = ev.target.tagName;
     if (ev.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA') {
         ev.preventDefault();
+        if (!desktop.matches)
+            setDrawer(true);
         searchInput?.focus();
     }
 });
 /* main.ts fires this once the page has been rendered or re-rendered */
-document.addEventListener('pb:render', () => { syncHeader(); applyFilter(); });
+document.addEventListener('pb:render', () => { syncHeader(); refresh(); });
 syncHeader();

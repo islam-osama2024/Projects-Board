@@ -33,6 +33,38 @@
     <button type="button" data-view="log" data-icon="☰" role="tab">السجل</button>
   </nav>
 
+  <div class="rail-tools" id="railTools">
+    <label class="search rail-search">
+      <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg>
+      <input type="search" id="search" autocomplete="off" placeholder="ابحث في المشاريع…" aria-label="بحث">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    </label>
+
+    <div class="tool">
+      <p class="tool-title" id="toolsFilterTitle">فلترة المشاريع</p>
+      <div class="tool-chips" id="statusFilters" role="group" aria-labelledby="toolsFilterTitle">
+        <button type="button" class="chip-btn on" data-status="all" aria-pressed="true">الكل <b>0</b></button>
+        <button type="button" class="chip-btn" data-status="today" aria-pressed="false">شغال النهارده <b>0</b></button>
+        <button type="button" class="chip-btn" data-status="week" aria-pressed="false">اتحرك الأسبوع <b>0</b></button>
+        <button type="button" class="chip-btn" data-status="idle" aria-pressed="false">واقف <b>0</b></button>
+      </div>
+    </div>
+
+    <div class="tool">
+      <label class="tool-title" for="sortSel" id="toolsSortTitle">الترتيب</label>
+      <select class="tool-select" id="sortSel">
+        <option value="commits">الأكثر تغييرات</option>
+        <option value="recent">آخر حركة</option>
+        <option value="name">الاسم</option>
+      </select>
+    </div>
+
+    <div class="tool tool-list">
+      <p class="tool-title" id="toolsListTitle">حالة المشاريع</p>
+      <ul class="minilist" id="miniList"></ul>
+    </div>
+  </div>
+
   <div class="rail-foot">
     <div class="lang" role="group" aria-label="language">
       <button type="button" data-lang="ar" class="on">ع</button>
@@ -54,11 +86,6 @@
         <p class="page-sub" id="pageSub">&nbsp;</p>
       </div>
     </div>
-    <label class="search">
-      <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg>
-      <input type="search" id="search" autocomplete="off" placeholder="ابحث في المشاريع…" aria-label="بحث">
-      <kbd class="search-kbd" aria-hidden="true">/</kbd>
-    </label>
   </header>
 
   <main>

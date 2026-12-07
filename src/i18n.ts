@@ -45,6 +45,10 @@ export const STR: Record<Lang, Record<string, string>> = {
     logHead: 'السجل', logCount: 'بيظهر {a} من {b}', all: 'الكل', more: 'عرض المزيد',
     srcCommit: 'كوميت', srcManual: 'يدوي',
     foot: 'البيانات من GitHub API (قراءة فقط) · آخر تحديث {d} · محفوظة في data/snapshot.json · السجل في data/log.json',
+    toolsFilter: 'فلترة المشاريع', toolsSort: 'الترتيب', toolsList: 'حالة المشاريع',
+    fAll: 'الكل', fToday: 'شغال النهارده', fWeek: 'اتحرك الأسبوع', fIdle: 'واقف',
+    sortCommits: 'الأكثر تغييرات', sortRecent: 'آخر حركة', sortName: 'الاسم',
+    noRes: 'مفيش مشروع مطابق للفلتر ده.', clearFilter: 'مسح الفلتر',
     loadError: 'مش قادر أحمّل البيانات. لو فتحت الملف مباشرة من غير سيرفر، شغّل أي سيرفر محلي جوه فولدر المشروع.',
   },
   en: {
@@ -90,6 +94,10 @@ export const STR: Record<Lang, Record<string, string>> = {
     logHead: 'Log', logCount: 'showing {a} of {b}', all: 'All', more: 'Show more',
     srcCommit: 'commit', srcManual: 'manual',
     foot: 'Data from the public GitHub API (read-only) · updated {d} · cached in data/snapshot.json · log in data/log.json',
+    toolsFilter: 'Filter projects', toolsSort: 'Sort', toolsList: 'Project status',
+    fAll: 'All', fToday: 'Active today', fWeek: 'Moved this week', fIdle: 'Idle',
+    sortCommits: 'Most changes', sortRecent: 'Last move', sortName: 'Name',
+    noRes: 'No repo matches this filter.', clearFilter: 'Clear filter',
     loadError: 'Could not load the data. If you opened the file directly, serve the folder from any local server.',
   },
 };

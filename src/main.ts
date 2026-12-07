@@ -180,6 +180,7 @@ function distByRepo(list: DayCommit[]): { all: DistItem[]; top: DistItem[] } {
 /* ---------------- dashboard ---------------- */
 function renderDash(): void {
   const m = state.model;
+  renderTools(m);
 
   $('#week-head').textContent = t('weekHead');
   $('#week-range').textContent = fmtRange(m.fromWeek, m.to);
@@ -265,7 +266,10 @@ function renderDash(): void {
     const inlineItems = inline.map(listItem).join('');
     const weekItems = later.map(listItem).join('');
 
-    html += '<article class="card repo' + (idle ? ' idle' : '') + '" style="animation-delay:' + Math.min(idx * 35, 400) + 'ms">' +
+    const st = r.todayCs.length ? 'today' : idle ? 'idle' : 'week';
+    html += '<article class="card repo' + (idle ? ' idle' : '') + '" data-repo="' + esc(r.name) + '" data-status="' + st + '"' +
+      ' data-commits="' + r.weekCs.length + '" data-idle="' + r.daysIdle + '"' +
+      ' style="animation-delay:' + Math.min(idx * 35, 400) + 'ms">' +
       '<div class="repo-head"><div class="repo-name"><i></i><span>' + esc(r.name) + '</span></div>' + pill + '</div>' +
       '<div class="repo-meta">' +
       (idle
@@ -283,6 +287,49 @@ function renderDash(): void {
       '</div></article>';
   });
   $('#projects').innerHTML = html;
+}
+
+/* ---------------- rail control panel ---------------- */
+function renderTools(m: Model): void {
+  const setTxt = (id: string, v: string): void => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = v;
+  };
+  setTxt('toolsFilterTitle', t('toolsFilter'));
+  setTxt('toolsSortTitle', t('toolsSort'));
+  setTxt('toolsListTitle', t('toolsList'));
+
+  const sel = document.getElementById('sortSel') as HTMLSelectElement | null;
+  if (sel) {
+    const labels = [t('sortCommits'), t('sortRecent'), t('sortName')];
+    Array.prototype.forEach.call(sel.options, (o: HTMLOptionElement, i: number) => {
+      if (labels[i]) o.textContent = labels[i];
+    });
+  }
+
+  const counts = { all: m.repos.length, today: 0, week: 0, idle: 0 };
+  m.repos.forEach(r => {
+    if (r.todayCs.length) counts.today += 1;
+    else if (r.weekCs.length) counts.week += 1;
+    else counts.idle += 1;
+  });
+  const names: Record<string, string> = { all: t('fAll'), today: t('fToday'), week: t('fWeek'), idle: t('fIdle') };
+  document.querySelectorAll<HTMLElement>('#statusFilters [data-status]').forEach(b => {
+    const k = b.dataset.status || 'all';
+    b.innerHTML = esc(names[k] || k) + ' <b>' + num(counts[k as keyof typeof counts]) + '</b>';
+  });
+
+  const list = document.getElementById('miniList');
+  if (list) {
+    const rows = m.repos.slice().sort((a, b) => (b.weekCs.length - a.weekCs.length) || a.name.localeCompare(b.name));
+    list.innerHTML = rows.map(r => {
+      const st = r.todayCs.length ? 'today' : r.weekCs.length ? 'week' : 'idle';
+      return '<li><button type="button" class="mini-row" data-pick="' + esc(r.name) + '" aria-pressed="false">' +
+        '<i class="dot ' + st + '" aria-hidden="true"></i>' +
+        '<span class="mini-name">' + esc(r.name) + '</span>' +
+        '<b class="mini-n">' + num(r.weekCs.length) + '</b></button></li>';
+    }).join('');
+  }
 }
 
 /* ---------------- reports ---------------- */

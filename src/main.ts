@@ -110,13 +110,62 @@ function buildModel(): Model {
 }
 
 /* ---------------- shared bits ---------------- */
-function statCard(cls: string, key: string, value: number, sub: string): string {
-  return '<div class="card stat"><div class="k">' + esc(t(key)) + '</div>' +
-    '<div class="v ' + cls + '">' + num(value) + '</div>' +
-    '<div class="s">' + sub + '</div></div>';
+interface StatExtra { spark?: number[]; ring?: number; }
+
+/* small line chart of the last two weeks, drawn under the number */
+function sparkSvg(series: number[]): string {
+  if (!series.length) return '';
+  const max = Math.max(1, ...series);
+  const w = 100, h = 26;
+  const pts = series.map((v, i) => {
+    const x = series.length === 1 ? w : (i / (series.length - 1)) * w;
+    const y = h - (v / max) * (h - 4) - 2;
+    return x.toFixed(2) + ' ' + y.toFixed(2);
+  });
+  const line = 'M' + pts.join(' L');
+  return '<svg class="spark" viewBox="0 0 100 26" preserveAspectRatio="none" aria-hidden="true">' +
+    '<path class="spark-area" d="' + line + ' L100 ' + h + ' L0 ' + h + ' Z"/>' +
+    '<path class="spark-line" pathLength="1" d="' + line + '"/></svg>';
 }
 
-const DIST_COLORS = ['#8b6cff', '#2fe3c4', '#ffc857', '#5b9dff', '#ff6b8b', '#4b5678'];
+/* ring gauge: how much of the whole the number covers */
+function ringSvg(part: number): string {
+  const p = Math.max(0, Math.min(1, part));
+  return '<svg class="ring" viewBox="0 0 56 56" aria-hidden="true">' +
+    '<circle class="ring-bg" cx="28" cy="28" r="22"/>' +
+    '<circle class="ring-fg" cx="28" cy="28" r="22" pathLength="1" style="--off:' + (1 - p).toFixed(3) + '"/>' +
+    '</svg>';
+}
+
+function statCard(cls: string, key: string, value: number, sub: string, extra?: StatExtra): string {
+  const spark = extra && extra.spark && extra.spark.length ? sparkSvg(extra.spark) : '';
+  const ring = extra && typeof extra.ring === 'number' ? ringSvg(extra.ring) : '';
+  return '<div class="card stat"><div class="k">' + esc(t(key)) + '</div>' +
+    '<div class="v ' + cls + '" data-to="' + num(value) + '">' + num(value) + '</div>' +
+    '<div class="s">' + sub + '</div>' + spark + ring + '</div>';
+}
+
+/* counters, sparkline draw-in and ring sweep, once the markup is in the page */
+function animateStats(root: ParentNode): void {
+  root.querySelectorAll<SVGElement>('.ring-fg, .spark-line').forEach(el => el.classList.add('on'));
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  root.querySelectorAll<HTMLElement>('.stat .v').forEach(el => {
+    const to = Number(el.dataset.to || 0);
+    if (!to) return;
+    const start = performance.now();
+    const dur = 720;
+    const tick = (now: number): void => {
+      const p = Math.min(1, (now - start) / dur);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = num(Math.round(to * eased));
+      if (p < 1) requestAnimationFrame(tick); else el.textContent = num(to);
+    };
+    el.textContent = '0';
+    requestAnimationFrame(tick);
+  });
+}
+
+const DIST_COLORS = ['#f6a623', '#4fdfc0', '#ff8b7a', '#ffd08a', '#9fb4c7', '#5b6577'];
 
 function distByRepo(list: DayCommit[]): { all: DistItem[]; top: DistItem[] } {
   const map = new Map<string, number>();
@@ -140,11 +189,14 @@ function renderDash(): void {
   $('#projects-count').textContent = t('projectsCount', { n: num(m.repos.length), m: num(m.active.length) });
 
   const idleMin = m.idle.length ? Math.min.apply(null, m.idle.map(r => r.daysIdle)) : 0;
+  const totalRepos = m.repos.length || 1;
+  const sparkC = m.days.map(d => d.c);
+  const sparkF = m.days.map(d => d.f);
   $('#cards').innerHTML =
-    statCard('violet', 'kCommits', m.week.length, t('sWeek', { n: num(m.active.length), m: num(m.commitsToday) })) +
-    statCard('teal', 'kFiles', m.filesWeek, t('sFiles', { n: num(m.week.length) })) +
-    statCard('amber', 'kActive', m.active.length, t('sActive', { n: num(m.repos.length) })) +
-    statCard(m.idle.length ? 'rose' : 'white', 'kIdle', m.idle.length, m.idle.length ? t('sIdle', { n: idleMin }) : t('sAllMoved'));
+    statCard('violet', 'kCommits', m.week.length, t('sWeek', { n: num(m.active.length), m: num(m.commitsToday) }), { spark: sparkC }) +
+    statCard('teal', 'kFiles', m.filesWeek, t('sFiles', { n: num(m.week.length) }), { spark: sparkF }) +
+    statCard('amber', 'kActive', m.active.length, t('sActive', { n: num(m.repos.length) }), { ring: m.active.length / totalRepos }) +
+    statCard(m.idle.length ? 'rose' : 'white', 'kIdle', m.idle.length, m.idle.length ? t('sIdle', { n: idleMin }) : t('sAllMoved'), { ring: m.idle.length / totalRepos });
 
   const diff = m.week.length - m.prev.length;
   const cls = diff > 0 ? 'up' : diff < 0 ? 'down' : 'flat';
@@ -157,7 +209,7 @@ function renderDash(): void {
   // this month, in one line
   const monthRepos = m.repos.filter(r => r.monthCs.length > 0).length;
   $('#miniline').innerHTML =
-    '<span class="lg"><i style="background:#2fe3c4"></i>' + esc(t('kMonth')) + '</span>' +
+    '<span class="lg"><i style="background:#4fdfc0"></i>' + esc(t('kMonth')) + '</span>' +
     '<span><b>' + num(m.month.length) + '</b> ' + esc(t('changesWord')) + '</span>' +
     '<span class="sep">·</span><span>' + esc(t('sProjectsOnly', { n: num(monthRepos) })) + '</span>' +
     '<span class="sep">·</span><span><b>' + num(m.filesMonth) + '</b> ' + esc(t('filesWord')) + '</span>';
@@ -182,8 +234,8 @@ function renderDash(): void {
     '<div class="plot"><div class="grid"><i></i><i></i><i></i></div>' +
     '<div class="days">' + daysHtml + '</div><div class="tip" id="tip"></div></div>';
   $('#chart-legend').innerHTML =
-    '<span class="lg"><i style="background:#8b6cff"></i>' + esc(t('lCommits')) + '</span>' +
-    '<span class="lg"><i style="background:#2fe3c4"></i>' + esc(t('lFiles')) + '</span>';
+    '<span class="lg"><i style="background:#f6a623"></i>' + esc(t('lCommits')) + '</span>' +
+    '<span class="lg"><i style="background:#4fdfc0"></i>' + esc(t('lFiles')) + '</span>';
 
   // distribution (this week)
   const dist = distByRepo(m.week);
@@ -282,10 +334,10 @@ function renderReport(kind: ReportKind): void {
     '<div class="rng">' + esc(fmtRange(from, m.to)) + '</div>' +
     '<p class="summary">' + summary + '</p></div>' +
     '<div class="cards">' +
-    statCard('violet', 'repCommits', list.length, isWeek ? t('sWeek', { n: num(repoCount), m: num(m.commitsToday) }) : t('sProjectsOnly', { n: num(repoCount) })) +
-    statCard('teal', 'repFiles', totalFiles, t('sFiles', { n: num(list.length) })) +
-    statCard('amber', 'repProjects', repoCount, t('sActive', { n: num(m.repos.length) })) +
-    statCard('white', 'idleProjects', m.repos.length - repoCount, t('sActive', { n: num(m.repos.length) })) +
+    statCard('violet', 'repCommits', list.length, isWeek ? t('sWeek', { n: num(repoCount), m: num(m.commitsToday) }) : t('sProjectsOnly', { n: num(repoCount) }), { spark: m.days.map(d => d.c) }) +
+    statCard('teal', 'repFiles', totalFiles, t('sFiles', { n: num(list.length) }), { spark: m.days.map(d => d.f) }) +
+    statCard('amber', 'repProjects', repoCount, t('sActive', { n: num(m.repos.length) }), { ring: repoCount / (m.repos.length || 1) }) +
+    statCard('white', 'idleProjects', m.repos.length - repoCount, t('sActive', { n: num(m.repos.length) }), { ring: (m.repos.length - repoCount) / (m.repos.length || 1) }) +
     '</div>' +
     '<article class="card wide"><div class="card-head"><h3>' + esc(t('topProject')) + '</h3>' +
     (topRepo ? '<span class="muted">' + num(isWeek ? topRepo.weekCs.length : topRepo.monthCs.length) + ' ' + esc(t('changesWord')) + ' · ' + esc(t('lastMove')) + ' ' + esc(agoText(topRepo.daysIdle)) + '</span>' : '') +
@@ -378,8 +430,8 @@ function bindChartTip(): void {
     if (!tip) return;
     tip.innerHTML =
       '<div><b>' + esc(dayLabel(dayEl.dataset.key!)) + '</b></div>' +
-      '<div class="trow"><i style="background:#8b6cff"></i><b>' + num(dayEl.dataset.c) + '</b> ' + esc(t('changesWord')) + '</div>' +
-      '<div class="trow"><i style="background:#2fe3c4"></i><b>' + num(dayEl.dataset.f) + '</b> ' + esc(t('filesWord')) + '</div>';
+      '<div class="trow"><i style="background:#f6a623"></i><b>' + num(dayEl.dataset.c) + '</b> ' + esc(t('changesWord')) + '</div>' +
+      '<div class="trow"><i style="background:#4fdfc0"></i><b>' + num(dayEl.dataset.f) + '</b> ' + esc(t('filesWord')) + '</div>';
     const plot = chart.querySelector('.plot');
     const pr = plot!.getBoundingClientRect();
     const dr = dayEl.getBoundingClientRect();
@@ -420,6 +472,8 @@ function renderAll(): void {
   renderReport('month');
   renderLog();
   showView(state.view);
+  animateStats(document);
+  document.dispatchEvent(new CustomEvent('pb:render'));
 }
 
 /* ---------------- boot ---------------- */

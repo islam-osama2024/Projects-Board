@@ -3,90 +3,117 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#070b16">
+<meta name="theme-color" content="#0a0a0c">
 <title>لوحة مشاريع إسلام · islam-osama2024</title>
 <meta name="description" content="لوحة متابعة لمشاريع GitHub: اللي اتحرك النهارده والأسبوع ده، وتقارير أسبوعية وشهرية.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0c'/%3E%3Crect x='7' y='7' width='8' height='8' rx='2' fill='%23f6a623'/%3E%3Crect x='17' y='7' width='8' height='8' rx='2' fill='%23ffd08a'/%3E%3Crect x='17' y='17' width='8' height='8' rx='2' fill='%234fdfc0'/%3E%3Crect x='7' y='17' width='8' height='8' rx='2' fill='%23786f64'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
 
-<header class="top">
-  <div class="brand">
+<aside class="rail" id="rail">
+  <div class="rail-head">
     <div class="avatar" id="avatar" aria-hidden="true"><span>إ</span></div>
     <div class="brand-text">
       <h1 id="brand-title">إسلام أسامة</h1>
       <p class="sub" id="brand-sub">&nbsp;</p>
       <p class="hmeta" id="brand-meta">&nbsp;</p>
     </div>
+    <button type="button" class="rail-toggle" id="railToggle" aria-expanded="true" aria-controls="tabs" aria-label="تصغير القائمة">
+      <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
   </div>
-  <div class="lang" role="group" aria-label="language">
-    <button type="button" data-lang="ar" class="on">ع</button>
-    <button type="button" data-lang="en">EN</button>
-  </div>
-</header>
 
-<div class="tabs-wrap">
   <nav class="tabs" id="tabs" role="tablist">
-    <button type="button" data-view="dash" class="on" role="tab">اللوحة</button>
-    <button type="button" data-view="week" role="tab">تقرير الأسبوع</button>
-    <button type="button" data-view="month" role="tab">تقرير الشهر</button>
-    <button type="button" data-view="log" role="tab">السجل</button>
+    <button type="button" data-view="dash" data-icon="▦" class="on" role="tab">اللوحة</button>
+    <button type="button" data-view="week" data-icon="◲" role="tab">تقرير الأسبوع</button>
+    <button type="button" data-view="month" data-icon="◱" role="tab">تقرير الشهر</button>
+    <button type="button" data-view="log" data-icon="☰" role="tab">السجل</button>
   </nav>
+
+  <div class="rail-foot">
+    <div class="lang" role="group" aria-label="language">
+      <button type="button" data-lang="ar" class="on">ع</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </div>
+</aside>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<div class="shell">
+  <header class="top">
+    <div class="top-l">
+      <button type="button" class="drawer-btn" id="drawerBtn" aria-label="القائمة" aria-controls="rail" aria-expanded="false">
+        <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+      <div class="page-head">
+        <h2 class="page-title" id="pageTitle">اللوحة</h2>
+        <p class="page-sub" id="pageSub">&nbsp;</p>
+      </div>
+    </div>
+    <label class="search">
+      <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg>
+      <input type="search" id="search" autocomplete="off" placeholder="ابحث في المشاريع…" aria-label="بحث">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    </label>
+  </header>
+
+  <main>
+    <section id="view-dash" class="view">
+      <div class="section-head">
+        <h2 id="week-head">الأسبوع في أرقام</h2>
+        <span class="range-chip" id="week-range"></span>
+      </div>
+      <div class="cards" id="cards"></div>
+      <div class="delta" id="delta"></div>
+      <div class="miniline" id="miniline"></div>
+
+      <article class="card wide chart-card">
+        <div class="card-head">
+          <h3 id="chart-title">آخر 14 يوم</h3>
+          <div class="legend" id="chart-legend"></div>
+        </div>
+        <div class="chart" id="chart"></div>
+      </article>
+
+      <article class="card wide">
+        <div class="card-head">
+          <h3 id="dist-title">توزيع التغييرات على المشاريع</h3>
+          <span class="muted" id="dist-total"></span>
+        </div>
+        <div class="dist" id="dist"></div>
+      </article>
+
+      <div class="section-head">
+        <h2 id="projects-head">المشاريع</h2>
+        <span class="muted" id="projects-count"></span>
+      </div>
+      <div id="projects" class="projects"></div>
+    </section>
+
+    <section id="view-week" class="view" hidden></section>
+    <section id="view-month" class="view" hidden></section>
+
+    <section id="view-log" class="view" hidden>
+      <div class="section-head">
+        <h2 id="log-head">السجل</h2>
+        <span class="muted" id="log-count"></span>
+      </div>
+      <div class="chips" id="log-chips"></div>
+      <div class="timeline" id="timeline"></div>
+      <button type="button" class="more" id="log-more" hidden></button>
+    </section>
+  </main>
+
+  <footer>
+    <p id="foot-note">&nbsp;</p>
+  </footer>
 </div>
 
-<main>
-  <section id="view-dash" class="view">
-    <div class="section-head">
-      <h2 id="week-head">الأسبوع في أرقام</h2>
-      <span class="range-chip" id="week-range"></span>
-    </div>
-    <div class="cards" id="cards"></div>
-    <div class="delta" id="delta"></div>
-    <div class="miniline" id="miniline"></div>
-
-    <article class="card wide chart-card">
-      <div class="card-head">
-        <h3 id="chart-title">آخر 14 يوم</h3>
-        <div class="legend" id="chart-legend"></div>
-      </div>
-      <div class="chart" id="chart"></div>
-    </article>
-
-    <article class="card wide">
-      <div class="card-head">
-        <h3 id="dist-title">توزيع التغييرات على المشاريع</h3>
-        <span class="muted" id="dist-total"></span>
-      </div>
-      <div class="dist" id="dist"></div>
-    </article>
-
-    <div class="section-head">
-      <h2 id="projects-head">المشاريع</h2>
-      <span class="muted" id="projects-count"></span>
-    </div>
-    <div id="projects" class="projects"></div>
-  </section>
-
-  <section id="view-week" class="view" hidden></section>
-  <section id="view-month" class="view" hidden></section>
-
-  <section id="view-log" class="view" hidden>
-    <div class="section-head">
-      <h2 id="log-head">السجل</h2>
-      <span class="muted" id="log-count"></span>
-    </div>
-    <div class="chips" id="log-chips"></div>
-    <div class="timeline" id="timeline"></div>
-    <button type="button" class="more" id="log-more" hidden></button>
-  </section>
-</main>
-
-<footer>
-  <p id="foot-note">&nbsp;</p>
-</footer>
-
 <script type="module" src="dist/js/main.js"></script>
+<script type="module" src="dist/js/ui.js"></script>
 </body>
 </html>

@@ -16,6 +16,202 @@
  },
  "entries": [
   {
+   "id": "c-4bc0576",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T11:50:10Z",
+   "project": "my_frist_project",
+   "project_kind": "repo",
+   "text": "Tidy the subtitle and the password placeholder",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/my_frist_project/commit/4bc05766e44cccb65dc19edff98f0729d1306796"
+   ]
+  },
+  {
+   "id": "c-32b2aea",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T11:47:53Z",
+   "project": "my_frist_project",
+   "project_kind": "repo",
+   "text": "Give the login page real colour: duotone gradient background, glass card, amber accent, focus and hover motion",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/my_frist_project/commit/32b2aea0d210265bd5e1990090558acb9bb85ff6"
+   ]
+  },
+  {
+   "id": "c-b6eee55",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T11:29:43Z",
+   "project": "project2",
+   "project_kind": "repo",
+   "text": "Fix stretched images and finish the page: real copy, working search and category filter, course cards, contact form note",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/project2/commit/b6eee55db394c815199b5164e9eae8701eb3720d"
+   ]
+  },
+  {
+   "id": "c-111d2f6",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T11:24:10Z",
+   "project": "my_frist_project",
+   "project_kind": "repo",
+   "text": "Mobile: icons inside the fields, side padding, no overflow, cleaner background and rounded button",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/my_frist_project/commit/111d2f672c88c2dd30df29d9ff19594f04562edb"
+   ]
+  },
+  {
+   "id": "c-deaeef7",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T11:21:19Z",
+   "project": "javascript-slide1-2024",
+   "project_kind": "repo",
+   "text": "Fix broken bootstrap script, real page title, local slide images, readable text on mobile",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slide1-2024/commit/deaeef7624196caeae03ac624a23fc5703cc16e5"
+   ]
+  },
+  {
+   "id": "c-a5652d4",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T10:02:19Z",
+   "project": "Social-Media",
+   "project_kind": "repo",
+   "text": "Add rel=noopener to external links and a theme-color meta tag",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Social-Media/commit/a5652d45db18d84d4e000b10ef0f6d4a32513fb7"
+   ]
+  },
+  {
+   "id": "c-8b61099",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T10:02:14Z",
+   "project": "project2",
+   "project_kind": "repo",
+   "text": "Fix broken bootstrap script tag, add a real page title, description and favicon",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/project2/commit/8b61099e317ba3a7e133b600d5d6263f237b94a3"
+   ]
+  },
+  {
+   "id": "c-b8adde3",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T10:02:11Z",
+   "project": "my_frist_project",
+   "project_kind": "repo",
+   "text": "Fix broken background image path, load Bootstrap JS properly, add title, description and favicon",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/my_frist_project/commit/b8adde3fa1d3e2b0226a464ec1b758654921a347"
+   ]
+  },
+  {
+   "id": "c-5f6ca2d",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:56:36Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Portfolio: add Projects-Board card with dashboard preview",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/5f6ca2d89807e371264875800f5ac3c39f17b365"
+   ]
+  },
+  {
+   "id": "c-69b6363",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:50:33Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Portfolio: update About counts (17 repos, 14 live sites)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/69b6363daa39309057d34db443282645db73f3b4"
+   ]
+  },
+  {
+   "id": "c-b4e43af",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:50:29Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "data: refresh the snapshot and log from the GitHub API (16 repos, 379 commits)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/b4e43afb27b2582b4ff85dd57147cce5305c75d6"
+   ]
+  },
+  {
+   "id": "c-1405992",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:48:39Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Portfolio: update About counts (17 repos, 14 live sites)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/14059926400bcce11ead268671b7b6e86cd59527"
+   ]
+  },
+  {
+   "id": "c-e7508d6",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:48:22Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "data: refresh the snapshot from the GitHub API (16 repos, 379 commits)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/e7508d6806258e60ef68919710a1edec0c5e41ec"
+   ]
+  },
+  {
+   "id": "c-f3944fa",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T09:47:40Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "data: rebuild the log from the refreshed snapshot (379 entries)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/f3944fa0786cc2d954c0bfda258a275be2ec644c"
+   ]
+  },
+  {
    "id": "c-ecc8e23",
    "date": "2026-12-07",
    "ts": "2026-12-07T00:20:43Z",
@@ -226,20 +422,6 @@
    ]
   },
   {
-   "id": "c-d61a932",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T14:20:15Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
-   ]
-  },
-  {
    "id": "c-414005b",
    "date": "2026-12-06",
    "ts": "2026-12-06T14:20:15Z",
@@ -251,6 +433,20 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
+   ]
+  },
+  {
+   "id": "c-d61a932",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T14:20:15Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
    ]
   },
   {
@@ -3079,20 +3275,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/my_frist_project/commit/6349574b087748c532aeef232adb9554c75376dc"
-   ]
-  },
-  {
-   "id": "c-5df80c3",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T14:30:47Z",
-   "project": "project",
-   "project_kind": "repo",
-   "text": "Add README",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/project/commit/5df80c35f2242c40354c92f634c72db9674dd556"
    ]
   },
   {

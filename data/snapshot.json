@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T09:46:03.163Z",
+ "generated_at": "2026-12-07T12:54:01.516Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -8,9 +8,74 @@
   "avatar_url": "https://avatars.githubusercontent.com/u/153915275?v=4",
   "html_url": "https://github.com/islam-osama2024",
   "bio": "Front-End Developer | HTML, CSS & JavaScript | Arabic/English websites and online menus",
-  "public_repos": 17
+  "public_repos": 16
  },
  "repos": [
+  {
+   "name": "my_frist_project",
+   "full_name": "islam-osama2024/my_frist_project",
+   "url": "https://github.com/islam-osama2024/my_frist_project",
+   "pages_url": "https://islam-osama2024.github.io/my_frist_project/",
+   "description": "",
+   "language": "CSS",
+   "stars": 0,
+   "created_at": "2024-01-20T19:15:25Z",
+   "pushed_at": "2026-12-07T11:50:12Z",
+   "default_branch": "main",
+   "topics": []
+  },
+  {
+   "name": "project2",
+   "full_name": "islam-osama2024/project2",
+   "url": "https://github.com/islam-osama2024/project2",
+   "pages_url": "https://islam-osama2024.github.io/project2/",
+   "description": "",
+   "language": "HTML",
+   "stars": 0,
+   "created_at": "2024-01-20T20:05:51Z",
+   "pushed_at": "2026-12-07T11:34:56Z",
+   "default_branch": "main",
+   "topics": []
+  },
+  {
+   "name": "javascript-slide1-2024",
+   "full_name": "islam-osama2024/javascript-slide1-2024",
+   "url": "https://github.com/islam-osama2024/javascript-slide1-2024",
+   "pages_url": "https://islam-osama2024.github.io/javascript-slide1-2024/",
+   "description": "",
+   "language": "CSS",
+   "stars": 0,
+   "created_at": "2024-01-29T17:35:54Z",
+   "pushed_at": "2026-12-07T11:21:21Z",
+   "default_branch": "main",
+   "topics": []
+  },
+  {
+   "name": "Social-Media",
+   "full_name": "islam-osama2024/Social-Media",
+   "url": "https://github.com/islam-osama2024/Social-Media",
+   "pages_url": "https://islam-osama2024.github.io/Social-Media/",
+   "description": "",
+   "language": "HTML",
+   "stars": 0,
+   "created_at": "2025-08-23T23:27:47Z",
+   "pushed_at": "2026-12-07T10:02:22Z",
+   "default_branch": "main",
+   "topics": []
+  },
+  {
+   "name": "Portfolio",
+   "full_name": "islam-osama2024/Portfolio",
+   "url": "https://github.com/islam-osama2024/Portfolio",
+   "pages_url": "https://islam-osama2024.github.io/Portfolio/",
+   "description": "Personal portfolio of a front-end developer: projects with live demos, skills and contact",
+   "language": "HTML",
+   "stars": 0,
+   "created_at": "2025-05-03T16:13:37Z",
+   "pushed_at": "2026-12-07T09:56:38Z",
+   "default_branch": "main",
+   "topics": []
+  },
   {
    "name": "Projects-Board",
    "full_name": "islam-osama2024/Projects-Board",
@@ -20,7 +85,7 @@
    "language": "TypeScript",
    "stars": 0,
    "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-07T00:22:15Z",
+   "pushed_at": "2026-12-07T09:50:32Z",
    "default_branch": "main",
    "topics": []
   },
@@ -34,19 +99,6 @@
    "stars": 0,
    "created_at": "2026-11-08T22:55:45Z",
    "pushed_at": "2026-12-06T21:37:57Z",
-   "default_branch": "main",
-   "topics": []
-  },
-  {
-   "name": "Portfolio",
-   "full_name": "islam-osama2024/Portfolio",
-   "url": "https://github.com/islam-osama2024/Portfolio",
-   "pages_url": "https://islam-osama2024.github.io/Portfolio/",
-   "description": "Personal portfolio of a front-end developer: projects with live demos, skills and contact",
-   "language": "CSS",
-   "stars": 0,
-   "created_at": "2025-05-03T16:13:37Z",
-   "pushed_at": "2026-12-06T14:21:06Z",
    "default_branch": "main",
    "topics": []
   },
@@ -129,71 +181,6 @@
    "topics": []
   },
   {
-   "name": "Social-Media",
-   "full_name": "islam-osama2024/Social-Media",
-   "url": "https://github.com/islam-osama2024/Social-Media",
-   "pages_url": "https://islam-osama2024.github.io/Social-Media/",
-   "description": "",
-   "language": "HTML",
-   "stars": 0,
-   "created_at": "2025-08-23T23:27:47Z",
-   "pushed_at": "2026-11-30T18:20:14Z",
-   "default_branch": "main",
-   "topics": []
-  },
-  {
-   "name": "my_frist_project",
-   "full_name": "islam-osama2024/my_frist_project",
-   "url": "https://github.com/islam-osama2024/my_frist_project",
-   "pages_url": "https://islam-osama2024.github.io/my_frist_project/",
-   "description": "",
-   "language": "CSS",
-   "stars": 0,
-   "created_at": "2024-01-20T19:15:25Z",
-   "pushed_at": "2026-11-28T14:31:04Z",
-   "default_branch": "main",
-   "topics": []
-  },
-  {
-   "name": "project",
-   "full_name": "islam-osama2024/project",
-   "url": "https://github.com/islam-osama2024/project",
-   "pages_url": "https://islam-osama2024.github.io/project/",
-   "description": "",
-   "language": "CSS",
-   "stars": 0,
-   "created_at": "2024-01-20T19:52:36Z",
-   "pushed_at": "2026-11-28T14:30:48Z",
-   "default_branch": "main",
-   "topics": []
-  },
-  {
-   "name": "project2",
-   "full_name": "islam-osama2024/project2",
-   "url": "https://github.com/islam-osama2024/project2",
-   "pages_url": "https://islam-osama2024.github.io/project2/",
-   "description": "",
-   "language": "HTML",
-   "stars": 0,
-   "created_at": "2024-01-20T20:05:51Z",
-   "pushed_at": "2026-11-28T14:29:16Z",
-   "default_branch": "main",
-   "topics": []
-  },
-  {
-   "name": "javascript-slide1-2024",
-   "full_name": "islam-osama2024/javascript-slide1-2024",
-   "url": "https://github.com/islam-osama2024/javascript-slide1-2024",
-   "pages_url": "https://islam-osama2024.github.io/javascript-slide1-2024/",
-   "description": "",
-   "language": "HTML",
-   "stars": 0,
-   "created_at": "2024-01-29T17:35:54Z",
-   "pushed_at": "2026-11-28T14:28:59Z",
-   "default_branch": "main",
-   "topics": []
-  },
-  {
    "name": "islam-osama2024",
    "full_name": "islam-osama2024/islam-osama2024",
    "url": "https://github.com/islam-osama2024/islam-osama2024",
@@ -221,6 +208,146 @@
   }
  ],
  "commits": [
+  {
+   "repo": "my_frist_project",
+   "sha": "4bc05766e44cccb65dc19edff98f0729d1306796",
+   "short": "4bc0576",
+   "date": "2026-12-07T11:50:10Z",
+   "subject": "Tidy the subtitle and the password placeholder",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/my_frist_project/commit/4bc05766e44cccb65dc19edff98f0729d1306796"
+  },
+  {
+   "repo": "my_frist_project",
+   "sha": "32b2aea0d210265bd5e1990090558acb9bb85ff6",
+   "short": "32b2aea",
+   "date": "2026-12-07T11:47:53Z",
+   "subject": "Give the login page real colour: duotone gradient background, glass card, amber accent, focus and hover motion",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/my_frist_project/commit/32b2aea0d210265bd5e1990090558acb9bb85ff6"
+  },
+  {
+   "repo": "project2",
+   "sha": "b6eee55db394c815199b5164e9eae8701eb3720d",
+   "short": "b6eee55",
+   "date": "2026-12-07T11:29:43Z",
+   "subject": "Fix stretched images and finish the page: real copy, working search and category filter, course cards, contact form note",
+   "files": 3,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/project2/commit/b6eee55db394c815199b5164e9eae8701eb3720d"
+  },
+  {
+   "repo": "my_frist_project",
+   "sha": "111d2f672c88c2dd30df29d9ff19594f04562edb",
+   "short": "111d2f6",
+   "date": "2026-12-07T11:24:10Z",
+   "subject": "Mobile: icons inside the fields, side padding, no overflow, cleaner background and rounded button",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/my_frist_project/commit/111d2f672c88c2dd30df29d9ff19594f04562edb"
+  },
+  {
+   "repo": "javascript-slide1-2024",
+   "sha": "deaeef7624196caeae03ac624a23fc5703cc16e5",
+   "short": "deaeef7",
+   "date": "2026-12-07T11:21:19Z",
+   "subject": "Fix broken bootstrap script, real page title, local slide images, readable text on mobile",
+   "files": 9,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/javascript-slide1-2024/commit/deaeef7624196caeae03ac624a23fc5703cc16e5"
+  },
+  {
+   "repo": "Social-Media",
+   "sha": "a5652d45db18d84d4e000b10ef0f6d4a32513fb7",
+   "short": "a5652d4",
+   "date": "2026-12-07T10:02:19Z",
+   "subject": "Add rel=noopener to external links and a theme-color meta tag",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Social-Media/commit/a5652d45db18d84d4e000b10ef0f6d4a32513fb7"
+  },
+  {
+   "repo": "project2",
+   "sha": "8b61099e317ba3a7e133b600d5d6263f237b94a3",
+   "short": "8b61099",
+   "date": "2026-12-07T10:02:14Z",
+   "subject": "Fix broken bootstrap script tag, add a real page title, description and favicon",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/project2/commit/8b61099e317ba3a7e133b600d5d6263f237b94a3"
+  },
+  {
+   "repo": "my_frist_project",
+   "sha": "b8adde3fa1d3e2b0226a464ec1b758654921a347",
+   "short": "b8adde3",
+   "date": "2026-12-07T10:02:11Z",
+   "subject": "Fix broken background image path, load Bootstrap JS properly, add title, description and favicon",
+   "files": 3,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/my_frist_project/commit/b8adde3fa1d3e2b0226a464ec1b758654921a347"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "5f6ca2d89807e371264875800f5ac3c39f17b365",
+   "short": "5f6ca2d",
+   "date": "2026-12-07T09:56:36Z",
+   "subject": "Portfolio: add Projects-Board card with dashboard preview",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/5f6ca2d89807e371264875800f5ac3c39f17b365"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "69b6363daa39309057d34db443282645db73f3b4",
+   "short": "69b6363",
+   "date": "2026-12-07T09:50:33Z",
+   "subject": "Portfolio: update About counts (17 repos, 14 live sites)",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/69b6363daa39309057d34db443282645db73f3b4"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "b4e43afb27b2582b4ff85dd57147cce5305c75d6",
+   "short": "b4e43af",
+   "date": "2026-12-07T09:50:29Z",
+   "subject": "data: refresh the snapshot and log from the GitHub API (16 repos, 379 commits)",
+   "files": 4,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/b4e43afb27b2582b4ff85dd57147cce5305c75d6"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "14059926400bcce11ead268671b7b6e86cd59527",
+   "short": "1405992",
+   "date": "2026-12-07T09:48:39Z",
+   "subject": "Portfolio: update About counts (17 repos, 14 live sites)",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/14059926400bcce11ead268671b7b6e86cd59527"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "e7508d6806258e60ef68919710a1edec0c5e41ec",
+   "short": "e7508d6",
+   "date": "2026-12-07T09:48:22Z",
+   "subject": "data: refresh the snapshot from the GitHub API (16 repos, 379 commits)",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/e7508d6806258e60ef68919710a1edec0c5e41ec"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "f3944fa0786cc2d954c0bfda258a275be2ec644c",
+   "short": "f3944fa",
+   "date": "2026-12-07T09:47:40Z",
+   "subject": "data: rebuild the log from the refreshed snapshot (379 entries)",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/f3944fa0786cc2d954c0bfda258a275be2ec644c"
+  },
   {
    "repo": "Projects-Board",
    "sha": "ecc8e2364ac068a26cc82881c40541016b54e4c5",
@@ -372,16 +499,6 @@
    "url": "https://github.com/islam-osama2024/Projects-Board/commit/2f889e0e46fcf38c7713b21a29e5d301aec263ba"
   },
   {
-   "repo": "Hero-Chicken2016",
-   "sha": "d61a932402fdc39a5dae783a66d78a6451cb6f8a",
-   "short": "d61a932",
-   "date": "2026-12-06T14:20:15Z",
-   "subject": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
-  },
-  {
    "repo": "Portfolio",
    "sha": "414005b8cea54bd579fcb3f1c1e3270c27b14fe6",
    "short": "414005b",
@@ -390,6 +507,16 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "d61a932402fdc39a5dae783a66d78a6451cb6f8a",
+   "short": "d61a932",
+   "date": "2026-12-06T14:20:15Z",
+   "subject": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
   },
   {
    "repo": "Hero-Chicken2016",
@@ -2410,16 +2537,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/my_frist_project/commit/6349574b087748c532aeef232adb9554c75376dc"
-  },
-  {
-   "repo": "project",
-   "sha": "5df80c35f2242c40354c92f634c72db9674dd556",
-   "short": "5df80c3",
-   "date": "2026-11-28T14:30:47Z",
-   "subject": "Add README",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/project/commit/5df80c35f2242c40354c92f634c72db9674dd556"
   },
   {
    "repo": "Social-Media",

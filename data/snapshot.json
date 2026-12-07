@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T14:49:23.813Z",
+ "generated_at": "2026-12-07T09:46:03.163Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -8,19 +8,19 @@
   "avatar_url": "https://avatars.githubusercontent.com/u/153915275?v=4",
   "html_url": "https://github.com/islam-osama2024",
   "bio": "Front-End Developer | HTML, CSS & JavaScript | Arabic/English websites and online menus",
-  "public_repos": 16
+  "public_repos": 17
  },
  "repos": [
   {
-   "name": "Portfolio",
-   "full_name": "islam-osama2024/Portfolio",
-   "url": "https://github.com/islam-osama2024/Portfolio",
-   "pages_url": "https://islam-osama2024.github.io/Portfolio/",
-   "description": "Personal portfolio of a front-end developer: projects with live demos, skills and contact",
-   "language": "HTML",
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "",
+   "language": "TypeScript",
    "stars": 0,
-   "created_at": "2025-05-03T16:13:37Z",
-   "pushed_at": "2026-12-06T14:21:06Z",
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-07T00:22:15Z",
    "default_branch": "main",
    "topics": []
   },
@@ -33,7 +33,20 @@
    "language": "JavaScript",
    "stars": 0,
    "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-06T14:21:05Z",
+   "pushed_at": "2026-12-06T21:37:57Z",
+   "default_branch": "main",
+   "topics": []
+  },
+  {
+   "name": "Portfolio",
+   "full_name": "islam-osama2024/Portfolio",
+   "url": "https://github.com/islam-osama2024/Portfolio",
+   "pages_url": "https://islam-osama2024.github.io/Portfolio/",
+   "description": "Personal portfolio of a front-end developer: projects with live demos, skills and contact",
+   "language": "CSS",
+   "stars": 0,
+   "created_at": "2025-05-03T16:13:37Z",
+   "pushed_at": "2026-12-06T14:21:06Z",
    "default_branch": "main",
    "topics": []
   },
@@ -209,14 +222,154 @@
  ],
  "commits": [
   {
-   "repo": "Portfolio",
-   "sha": "414005b8cea54bd579fcb3f1c1e3270c27b14fe6",
-   "short": "414005b",
-   "date": "2026-12-06T14:20:15Z",
-   "subject": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
+   "repo": "Projects-Board",
+   "sha": "ecc8e2364ac068a26cc82881c40541016b54e4c5",
+   "short": "ecc8e23",
+   "date": "2026-12-07T00:20:43Z",
+   "subject": "شكل جديد للوحة: ثيم فحمي زجاجي وأكسنت برتقالي، سايدبار بيتفتح ويقفل (درج على الموبايل)، هيدر بعنوان وبحث، وكروت بأرقام بتعد وسباركلاين ودواير gauge",
+   "files": 6,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/ecc8e2364ac068a26cc82881c40541016b54e4c5"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "5484334c7e79f624d889ec018498d089461b4d6c",
+   "short": "5484334",
+   "date": "2026-12-06T21:26:43Z",
+   "subject": "المنيو: خيارات الدفع جنب بعض بنفس شكلهم الأصلي + علامة ✓ على المختار، وحد التوصيل المجاني 1000 جنيه",
+   "files": 3,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/5484334c7e79f624d889ec018498d089461b4d6c"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "50e879a78725a64b0e2a6abc999e1336b905cc4e",
+   "short": "50e879a",
+   "date": "2026-12-06T20:44:26Z",
+   "subject": "الدفع: شيل خيار فودافون كاش من طرق الدفع في المنيو",
    "files": 1,
    "bot": false,
-   "url": "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/50e879a78725a64b0e2a6abc999e1336b905cc4e"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "9e587cf99a69e158cce66fcec544c3859b2e17ed",
+   "short": "9e587cf",
+   "date": "2026-12-06T20:36:53Z",
+   "subject": "الدفع: نقل إنستاباي من صفحة البيانات لخطوة الطلب في المنيو (لوحة دفع + إيصال على واتساب)",
+   "files": 5,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/9e587cf99a69e158cce66fcec544c3859b2e17ed"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "3497b6ffc1398f1ce63d01f7cab186a452d67e86",
+   "short": "3497b6f",
+   "date": "2026-12-06T19:31:53Z",
+   "subject": "المنيو: شيل صنف المخلل من قسم البقالة",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3497b6ffc1398f1ce63d01f7cab186a452d67e86"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "e28298d8f91265b4fc13579b3e3f052b990b43cb",
+   "short": "e28298d",
+   "date": "2026-12-06T18:47:04Z",
+   "subject": "صفحة البيانات: تشغيل لينك تيك توك الرسمي في صف السوشيال",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/e28298d8f91265b4fc13579b3e3f052b990b43cb"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "8b70ebc7ad09e92ff10a34233665b95caf4d0abd",
+   "short": "8b70ebc",
+   "date": "2026-12-06T18:28:53Z",
+   "subject": "Make both refresh scripts executable",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/8b70ebc7ad09e92ff10a34233665b95caf4d0abd"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "0f3ac7db202e84e34aa5240448fd5d3aa0b793db",
+   "short": "0f3ac7d",
+   "date": "2026-12-06T18:28:46Z",
+   "subject": "Rewrite the board in TypeScript and ship a real project structure",
+   "files": 29,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/0f3ac7db202e84e34aa5240448fd5d3aa0b793db"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "e8bfd5c1608fc734bd30dfcf72d675e4c43f08d9",
+   "short": "e8bfd5c",
+   "date": "2026-12-06T15:23:45Z",
+   "subject": "Delete 8-style.css",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/e8bfd5c1608fc734bd30dfcf72d675e4c43f08d9"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "1c783555b1a5e97b913a80f729d4d0fa28f7ce19",
+   "short": "1c78355",
+   "date": "2026-12-06T15:23:30Z",
+   "subject": "Delete 4-tmp-probe.txt",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/1c783555b1a5e97b913a80f729d4d0fa28f7ce19"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "f050b1ea24e5ab22c1a89108d252fea7767e2551",
+   "short": "f050b1e",
+   "date": "2026-12-06T15:22:13Z",
+   "subject": "Rename 9-index.html to index.html",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/f050b1ea24e5ab22c1a89108d252fea7767e2551"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "0f84ba8aa8f63a032d9d80dc78bb4d43f6e912bb",
+   "short": "0f84ba8",
+   "date": "2026-12-06T15:21:21Z",
+   "subject": "Add files via upload",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/0f84ba8aa8f63a032d9d80dc78bb4d43f6e912bb"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "8f5565bd748313f666f0a1533546804bed9f3016",
+   "short": "8f5565b",
+   "date": "2026-12-06T15:20:52Z",
+   "subject": "Add files via upload",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/8f5565bd748313f666f0a1533546804bed9f3016"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "11ca816abfadb9c6198c4b97f33e51f76d54f827",
+   "short": "11ca816",
+   "date": "2026-12-06T15:18:32Z",
+   "subject": "Add files via upload",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/11ca816abfadb9c6198c4b97f33e51f76d54f827"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "2f889e0e46fcf38c7713b21a29e5d301aec263ba",
+   "short": "2f889e0",
+   "date": "2026-12-06T15:17:40Z",
+   "subject": "Add README",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/2f889e0e46fcf38c7713b21a29e5d301aec263ba"
   },
   {
    "repo": "Hero-Chicken2016",
@@ -227,6 +380,16 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "414005b8cea54bd579fcb3f1c1e3270c27b14fe6",
+   "short": "414005b",
+   "date": "2026-12-06T14:20:15Z",
+   "subject": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
   },
   {
    "repo": "Hero-Chicken2016",
@@ -2537,56 +2700,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/ddd5390db2a61e8618f51399c21083c59bb7c4cb"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "7010848084ef1fdd2bc66dd4a949c1cb489db618",
-   "short": "7010848",
-   "date": "2026-11-25T11:50:20Z",
-   "subject": "Update image path for boneless breast fillet",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/7010848084ef1fdd2bc66dd4a949c1cb489db618"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "abbc90be82215c7855c716a37ad784a732a4a298",
-   "short": "abbc90b",
-   "date": "2026-11-25T11:49:38Z",
-   "subject": "Rename 1-boneless-breast.jpg to boneless-breast.jpg",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/abbc90be82215c7855c716a37ad784a732a4a298"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "f0529e9107ca828d7c70234f13e5b7a096b93a34",
-   "short": "f0529e9",
-   "date": "2026-11-25T11:48:50Z",
-   "subject": "Add boneless breast fillet photo for new menu item",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/f0529e9107ca828d7c70234f13e5b7a096b93a34"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "8d5322091e65948b984a4789de403b9c75ab1888",
-   "short": "8d53220",
-   "date": "2026-11-25T11:39:03Z",
-   "subject": "Whole marinated chicken 195/kg (user price update)",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/8d5322091e65948b984a4789de403b9c75ab1888"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "1d8eba358ccaf8c3a3166cd37e7b73063c3a840a",
-   "short": "1d8eba3",
-   "date": "2026-11-25T11:23:41Z",
-   "subject": "New fillet item: use boneless breast image instead of bone-in",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/1d8eba358ccaf8c3a3166cd37e7b73063c3a840a"
   },
   {
    "repo": "Zivo",

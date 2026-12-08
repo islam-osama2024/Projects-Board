@@ -6,6 +6,8 @@ English toggle. Mobile first, checked at 390 / 768 / 1440.
 
 Live: https://islam-osama2024.github.io/Projects-Board/
 
+![Projects Board dashboard](screenshot.png)
+
 TypeScript source, compiled to plain ES modules. No framework, no bundler, no runtime dependency.
 The only dev dependency is `typescript`.
 

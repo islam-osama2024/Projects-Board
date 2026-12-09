@@ -16,6 +16,1280 @@
  },
  "entries": [
   {
+   "id": "c-47c0979",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:56:39Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "المنيو: شبكة أمان لو data.js ما وصلش + تصليح فولباك السيرفس وركر (#17)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/47c0979ad5210f148bc2ac9f2a190e3070abecc6"
+   ]
+  },
+  {
+   "id": "c-209aec4",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:54:35Z",
+   "project": "Social-Media",
+   "project_kind": "repo",
+   "text": "Add real profile photo",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Social-Media/commit/209aec4d8e3c1dd191052703697eb3b45d527ad1"
+   ]
+  },
+  {
+   "id": "c-64f0086",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:53:00Z",
+   "project": "Social-Media",
+   "project_kind": "repo",
+   "text": "Add available-for-work badge, copyable contacts, h1/header semantics",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Social-Media/commit/64f0086e195d9dd3d26016e038eea566b57ca2f6"
+   ]
+  },
+  {
+   "id": "c-ed5f1df",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:48:22Z",
+   "project": "Social-Media",
+   "project_kind": "repo",
+   "text": "Polish Social-Media: fix links, add bio/skills/projects, move CSS/JS to files",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Social-Media/commit/ed5f1dfa8033f4365bc20bb22e68f3b13448d7fc"
+   ]
+  },
+  {
+   "id": "c-da9cb23",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:45:34Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "Update duck prices (#16)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/da9cb235d9489d59add853d57d55ec8d283bd014"
+   ]
+  },
+  {
+   "id": "c-f10d762",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:27:10Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Swap the panel copy when the card flips to Sign Up",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/f10d7624432553a5be4a7708b7fd1c8949962528"
+   ]
+  },
+  {
+   "id": "c-b0ec891",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:26:38Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Give the welcome panel its own copy for Login and Sign Up",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/b0ec891c9815b5ef4b0bb15ec585e7f2d5b4a832"
+   ]
+  },
+  {
+   "id": "c-003604e",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:12:03Z",
+   "project": "RESTAURANT",
+   "project_kind": "repo",
+   "text": "Point og:image to the live screenshot",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/RESTAURANT/commit/003604e0a4fec44538e9197aeb0863939a6e3de8"
+   ]
+  },
+  {
+   "id": "c-6403ddf",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:10:35Z",
+   "project": "RESTAURANT",
+   "project_kind": "repo",
+   "text": "Use live screenshot in README",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/RESTAURANT/commit/6403ddf2439649fe5c86dacc4d281d026004e624"
+   ]
+  },
+  {
+   "id": "c-22ae9b8",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:09:04Z",
+   "project": "RESTAURANT",
+   "project_kind": "repo",
+   "text": "rename rest-readme-shot.png to screenshot.png",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/RESTAURANT/commit/22ae9b856e43b1a55c8a15166410e29729163274"
+   ]
+  },
+  {
+   "id": "c-11dda1e",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:05:00Z",
+   "project": "RESTAURANT",
+   "project_kind": "repo",
+   "text": "Add live screenshot",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/RESTAURANT/commit/11dda1e813935b75b5b0b56183b080dd09e0d410"
+   ]
+  },
+  {
+   "id": "c-d2c8ff7",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:04:39Z",
+   "project": "RESTAURANT",
+   "project_kind": "repo",
+   "text": "Delete screenshot.png",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/RESTAURANT/commit/d2c8ff724a2f78a96230791731fc2ccba5b9bdee"
+   ]
+  },
+  {
+   "id": "c-81a1784",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:04:20Z",
+   "project": "RESTAURANT",
+   "project_kind": "repo",
+   "text": "Rename rest-readme-shot.png to screenshot.png",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/RESTAURANT/commit/81a178473a7caf4f61e4b4f32634c1ffd2373c81"
+   ]
+  },
+  {
+   "id": "c-0cda287",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:03:47Z",
+   "project": "RESTAURANT",
+   "project_kind": "repo",
+   "text": "Add live screenshot",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/RESTAURANT/commit/0cda28787cd2b9d954ca6f91cf68d3238c3da59e"
+   ]
+  },
+  {
+   "id": "c-46fc729",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T18:55:41Z",
+   "project": "RESTAURANT",
+   "project_kind": "repo",
+   "text": "Expand README: features, reservation, files",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/RESTAURANT/commit/46fc7293d4cead6ae0c45a7d9ac39e05b4fe1850"
+   ]
+  },
+  {
+   "id": "c-37a1669",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T18:54:01Z",
+   "project": "RESTAURANT",
+   "project_kind": "repo",
+   "text": "Complete Saveur: real menu, table reservation, remove dead links",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/RESTAURANT/commit/37a1669079eb25024d62599e05b4d405f1d63eb0"
+   ]
+  },
+  {
+   "id": "c-e199879",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T18:47:17Z",
+   "project": "X-O-Game--Islam-Osama",
+   "project_kind": "repo",
+   "text": "Document computer mode and Arabic RTL in README",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/X-O-Game--Islam-Osama/commit/e199879aba6a6327843141955f86f83f7935b9ef"
+   ]
+  },
+  {
+   "id": "c-cd2563d",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T18:46:25Z",
+   "project": "X-O-Game--Islam-Osama",
+   "project_kind": "repo",
+   "text": "Add computer opponent and Arabic RTL mode",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/X-O-Game--Islam-Osama/commit/cd2563d0fb30412796f5af48995c768769075d8e"
+   ]
+  },
+  {
+   "id": "c-643c1ce",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T18:42:18Z",
+   "project": "X-O-Game--Islam-Osama",
+   "project_kind": "repo",
+   "text": "Add game screenshot to README and rename js.js to main.js in Files table",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/X-O-Game--Islam-Osama/commit/643c1ce4e6c2e4628c0ff5379f05294ee85dba6b"
+   ]
+  },
+  {
+   "id": "c-4c21ad5",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T18:40:32Z",
+   "project": "X-O-Game--Islam-Osama",
+   "project_kind": "repo",
+   "text": "Update script reference from js.js to main.js",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/X-O-Game--Islam-Osama/commit/4c21ad511a177bcb69c17aaa6570f9f4174b0d6a"
+   ]
+  },
+  {
+   "id": "c-f20ae6c",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T18:39:55Z",
+   "project": "X-O-Game--Islam-Osama",
+   "project_kind": "repo",
+   "text": "Rename js.js to main.js",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/X-O-Game--Islam-Osama/commit/f20ae6c571010b838f9a7b66b8bcac9d75dd1d2f"
+   ]
+  },
+  {
+   "id": "c-85442f4",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T16:40:41Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "Grocery: remove frozen potatoes, salad vegetables tray, soup vegetables tray",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/85442f40bcbb069ff77858eacb944771ee015fbb"
+   ]
+  },
+  {
+   "id": "c-16a1ef1",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T10:08:49Z",
+   "project": "islam-osama2024",
+   "project_kind": "repo",
+   "text": "Fix LinkedIn profile link in the profile README",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/islam-osama2024/commit/16a1ef16b08c21e3877bb00d7fd484171368ec62"
+   ]
+  },
+  {
+   "id": "c-6583f19",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T10:06:28Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Fix promo-strip aspect-ratio to 3 / 2 so player photos show fully",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/6583f19e7337729fb17c0b6ef8ce2bbf5a3c1c7f"
+   ]
+  },
+  {
+   "id": "c-3f98d92",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T10:05:35Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Rename fifa-yamal-fixed.jpg to yamal-barcelona.jpg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/3f98d92e2d4d4cf02827eda35f06b7eea182e270"
+   ]
+  },
+  {
+   "id": "c-1b851e9",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T10:05:16Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Delete img/yamal-barcelona.jpg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/1b851e9e041ae8c751f8cd38e4c8010c59959165"
+   ]
+  },
+  {
+   "id": "c-0e200fe",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T10:05:06Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Rename fifa-mbappe-fixed.jpg to mbappe-real-madrid.jpg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/0e200fe65691faf7f46a22edfa07679f6a37729e"
+   ]
+  },
+  {
+   "id": "c-1c98abc",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T10:04:45Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Delete img/mbappe-real-madrid.jpg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/1c98abc7fe3b7c9ced3ccd40202e500a167b258c"
+   ]
+  },
+  {
+   "id": "c-23eeef6",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T10:04:18Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Upload fixed Yamal photo (fifa-yamal-fixed.jpg)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/23eeef672bf6aabdaba535116ef56e73cfb8712a"
+   ]
+  },
+  {
+   "id": "c-181461f",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T10:03:49Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Upload fixed Mbappé photo (fifa-mbappe-fixed.jpg)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/181461f093edcd431f44f6a5c1124f98c0e63608"
+   ]
+  },
+  {
+   "id": "c-cb4fcc4",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:49:41Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Add screenshot to README and fix README formatting",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/cb4fcc46544946a10506d7c981449c1c08a9de05"
+   ]
+  },
+  {
+   "id": "c-97b87c8",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:46:50Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Fix Messi crop to show his head",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/97b87c89c51cbfebc009fc018475f05a00287e84"
+   ]
+  },
+  {
+   "id": "c-54c0291",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:46:32Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Delete img/messi-inter-miami.jpg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/54c029126148090bf4d29ff05f8712c8b26d6764"
+   ]
+  },
+  {
+   "id": "c-ead43bf",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:46:19Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Upload fixed Messi crop",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/ead43bf8657876c245596d4c8310ee78e32295e4"
+   ]
+  },
+  {
+   "id": "c-e6cb331",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:45:37Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Add screenshot",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/e6cb33148eebb11c56542c4db209a8e3a98af788"
+   ]
+  },
+  {
+   "id": "c-1d6779a",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:43:43Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Update FIFA links to fifa-landing-page in README",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/1d6779a7930e0efb9b8fd366df38868a24032ced"
+   ]
+  },
+  {
+   "id": "c-5e4edf2",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:42:56Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Update FIFA card links to fifa-landing-page",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/5e4edf2241e6ea6b62725305f4729c83a664fda0"
+   ]
+  },
+  {
+   "id": "c-1488402",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:40:30Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Update README: tournament page, demo disclaimer, photo credits, new live URL",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/148840230b337e3504670a0226abb266e9ba9f68"
+   ]
+  },
+  {
+   "id": "c-1a5809f",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:39:27Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Rename js.js to main.js",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/1a5809ff6bbb96013e1e9267752ed47fd9a7e860"
+   ]
+  },
+  {
+   "id": "c-84cb3b9",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:39:04Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Delete img/images.jpeg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/84cb3b96ac71abfd180174533639f962cf47756d"
+   ]
+  },
+  {
+   "id": "c-95e7b2e",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:38:55Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Delete img/coolcotion.jpeg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/95e7b2e38a9d7586f2e00aaa37f4b610455d461a"
+   ]
+  },
+  {
+   "id": "c-ed1bb5a",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:38:44Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Delete img/images (1).jpeg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/ed1bb5a6b18c3b6969202bb4aca65663090d12d2"
+   ]
+  },
+  {
+   "id": "c-5e637fa",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:38:34Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Delete img/download (2).jpeg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/5e637fa6281baa43e63b239b2ec9b241b32a4935"
+   ]
+  },
+  {
+   "id": "c-111c92c",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:38:23Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Delete img/download (1).jpeg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/111c92c3b452cfab78930ce867e2e78c13546e51"
+   ]
+  },
+  {
+   "id": "c-8bbe5eb",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:38:13Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Delete img/download.jpeg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/8bbe5eb13fb71df8fe85628a33d3f9844956c241"
+   ]
+  },
+  {
+   "id": "c-726f17f",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:37:50Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Use 8 player photos in gallery and promo strip, add unofficial demo disclaimer",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/726f17f40c4b913102b92bfe332dcca8ae416549"
+   ]
+  },
+  {
+   "id": "c-895b040",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:34:18Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Replace gallery/promo images with 8 player photos, add demo disclaimer, use main.js, update og:url",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/895b040e96cbd864b29759ffc8128894b2613f86"
+   ]
+  },
+  {
+   "id": "c-0c629a9",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:29:57Z",
+   "project": "fifa-landing-page",
+   "project_kind": "repo",
+   "text": "Add 8 player photos (Wikimedia Commons)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/0c629a93ec8fc9b5c056b0955461baf3a152ac1c"
+   ]
+  },
+  {
+   "id": "c-857e6a1",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:05:05Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Add screenshot to README",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/857e6a1ac4d241323c40eeac29a7b762227ef858"
+   ]
+  },
+  {
+   "id": "c-4438116",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:04:39Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Rename screenshot-slider.png to screenshot.png",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/4438116b8acef01e51de3029047cb661be7a0363"
+   ]
+  },
+  {
+   "id": "c-47885f0",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:04:19Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Add screenshot",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/47885f0342a2a2029bd1adea16eeb16b97e9333a"
+   ]
+  },
+  {
+   "id": "c-8ece9ef",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:03:07Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Update Image Slider links to renamed javascript-slider repo",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/8ece9effde99eea725cde104624ea52039c06317"
+   ]
+  },
+  {
+   "id": "c-5c87ba8",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:02:32Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Update Image Slider links to renamed javascript-slider repo",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/5c87ba853366fa44c215933782e2815c8026de47"
+   ]
+  },
+  {
+   "id": "c-cbe09a5",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:01:37Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Update README: remove deleted css/js folders, add live demo link",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/cbe09a52a32c7877cd679515aa9a6f9ac415883c"
+   ]
+  },
+  {
+   "id": "c-0d3b3f5",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:59:56Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Delete js/jquery-3.7.1.min.js",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/0d3b3f54c4eba57300f8af552aa9c8937e4abce7"
+   ]
+  },
+  {
+   "id": "c-1d416a9",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:59:43Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Delete js/bootstrap.js.js",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/1d416a95e52e528f7faadacfe68036552915350c"
+   ]
+  },
+  {
+   "id": "c-73146b5",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:59:29Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Delete css/main.js",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/73146b56b1046dacae39b3e2da42ff77c4f42ecc"
+   ]
+  },
+  {
+   "id": "c-623eae0",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:59:17Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Delete css/bootstrap.min.css",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/623eae0d5d17fb5fbd3c3c6a6b293b97967f6609"
+   ]
+  },
+  {
+   "id": "c-8958c29",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:59:03Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Delete css/bootstrap.css.css",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/8958c29a5ca30f2110abe93e0198c2ba9e12951e"
+   ]
+  },
+  {
+   "id": "c-6b06541",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:58:53Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Delete css/bootstrap.bundle.min.js",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/6b0654192c4a84f744d93cbf742cc46593ec9f26"
+   ]
+  },
+  {
+   "id": "c-d0366b3",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:58:41Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Restore slider navigation nav element and original script order",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/d0366b37fad8b0a560fb9a99aea1eba09e5c3b85"
+   ]
+  },
+  {
+   "id": "c-6e4b556",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:57:59Z",
+   "project": "javascript-slider",
+   "project_kind": "repo",
+   "text": "Replace Lorem ipsum with real slide descriptions and remove duplicate Bootstrap script",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/javascript-slider/commit/6e4b5569f79e3e29290a163b72385a7e4454b5fe"
+   ]
+  },
+  {
+   "id": "c-83865b3",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:56:26Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Note jQuery as part of the 2024 learning stack",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/83865b3b1c9812e287540d09bba0a4535b1c7508"
+   ]
+  },
+  {
+   "id": "c-7a5ff3c",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:53:28Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Update Login Form links in Portfolio README",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/7a5ff3c851a84c1876f9be9ddaeded558747a69f"
+   ]
+  },
+  {
+   "id": "c-ed64117",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:51:42Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Update Login Form links to Login-form",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/ed641173e56495927fb752bf08944096500408b8"
+   ]
+  },
+  {
+   "id": "c-17384ba",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:50:54Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Update README title to Login form",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/17384ba4be9e705f1ac823667e218867a61d4a5d"
+   ]
+  },
+  {
+   "id": "c-f971a19",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:47:15Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Update Login Form links to my-first-project",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/f971a19f037ddabe9d3b31762763f45cdde48b17"
+   ]
+  },
+  {
+   "id": "c-b703cb6",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:46:44Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Update Login Form links to my-first-project",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/b703cb678f088adf3f03921b9303c6e7987f244e"
+   ]
+  },
+  {
+   "id": "c-5410b8b",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:44:38Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Add screenshot and front-end demo note",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/5410b8b8ebf53cd4d195c6510b39c2c59c80edd3"
+   ]
+  },
+  {
+   "id": "c-36d394b",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:43:37Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Replace screenshot with Login view",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/36d394bbb958d419989d92487ce9a0d34cd6128f"
+   ]
+  },
+  {
+   "id": "c-d954b97",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T08:41:42Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Add screenshot",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/d954b97db54e14474f54c309ed03dcde465fc765"
+   ]
+  },
+  {
+   "id": "c-b71f038",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:59:42Z",
+   "project": "project2",
+   "project_kind": "repo",
+   "text": "Fix back-to-top setup after DOM load",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/project2/commit/b71f038f44f972099341cea0ef8bd41fefd7d456"
+   ]
+  },
+  {
+   "id": "c-d9775e5",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:58:12Z",
+   "project": "project2",
+   "project_kind": "repo",
+   "text": "Expand README",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/project2/commit/d9775e58dddbec20d38a2954e5a0fd815f93cd87"
+   ]
+  },
+  {
+   "id": "c-47179a3",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:56:17Z",
+   "project": "project2",
+   "project_kind": "repo",
+   "text": "Remove empty .txt copies and unused style.css",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/project2/commit/47179a3a81df9e454c421cc671b87564b12abdc0"
+   ]
+  },
+  {
+   "id": "c-4385fb5",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:55:56Z",
+   "project": "project2",
+   "project_kind": "repo",
+   "text": "Remove empty .txt copies and unused style.css",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/project2/commit/4385fb5d561d0fa58a5826a9450707a8f02e4d73"
+   ]
+  },
+  {
+   "id": "c-27b8217",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:55:30Z",
+   "project": "project2",
+   "project_kind": "repo",
+   "text": "Remove empty .txt copies and unused style.css",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/project2/commit/27b821761246d82766fdfd026347ecf52b4cd51d"
+   ]
+  },
+  {
+   "id": "c-9e7a6e2",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:54:57Z",
+   "project": "project2",
+   "project_kind": "repo",
+   "text": "Add fonts, hero stats, scroll progress and back-to-top",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/project2/commit/9e7a6e2a4612149cff270dff4f3eef919ff554ee"
+   ]
+  },
+  {
+   "id": "c-fc48ad0",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:50:24Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Fix LinkedIn profile link in the contact section and README",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/fc48ad0f495233c91ca30289c30fc8b5565b3652"
+   ]
+  },
+  {
+   "id": "c-2c3fc99",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:41:05Z",
+   "project": "project2",
+   "project_kind": "repo",
+   "text": "Add scroll progress and back-to-top JS",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/project2/commit/2c3fc9978d2d5016661b2abfb76a0e707d95df35"
+   ]
+  },
+  {
+   "id": "c-5cca91e",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:40:27Z",
+   "project": "project2",
+   "project_kind": "repo",
+   "text": "Add fonts, hero stats, scroll progress and back-to-top",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/project2/commit/5cca91e504880814ea78fb5daee6e2031fdcb13f"
+   ]
+  },
+  {
+   "id": "c-f4896d3",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:32:18Z",
+   "project": "islam-osama2024",
+   "project_kind": "repo",
+   "text": "Expand profile README: all projects, skills, contact",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/islam-osama2024/commit/f4896d3460d44118ddd263a24106903c61b908f3"
+   ]
+  },
+  {
+   "id": "c-73147b3",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:21:01Z",
+   "project": "dawrak-demo",
+   "project_kind": "repo",
+   "text": "Show Arabic date and time preview and set date and time inputs to ar-EG",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/dawrak-demo/commit/73147b3dfdf2717038560da3e8e863d092db7a57"
+   ]
+  },
+  {
+   "id": "c-721dc74",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:19:09Z",
+   "project": "dawrak-demo",
+   "project_kind": "repo",
+   "text": "Clear the time field after booking so the next patient picks a time",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/dawrak-demo/commit/721dc74b14eb609143da3e02fac5f811d9775fb3"
+   ]
+  },
+  {
+   "id": "c-196ccb7",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:18:16Z",
+   "project": "dawrak-demo",
+   "project_kind": "repo",
+   "text": "Show the selected booking date in Arabic",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/dawrak-demo/commit/196ccb7ea9776ac766edb22da1df8c3b0fe9dcf3"
+   ]
+  },
+  {
+   "id": "c-861bba6",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:15:48Z",
+   "project": "dawrak-demo",
+   "project_kind": "repo",
+   "text": "Add confirmation before cancelling an appointment",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/dawrak-demo/commit/861bba6c12b628db4dc1cf3320f25daa04e233e6"
+   ]
+  },
+  {
+   "id": "c-ba79db8",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:12:11Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "Set package.json license to UNLICENSED to match proprietary LICENSE",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/ba79db820efc64df22479e2b46e9cfb53391bda1"
+   ]
+  },
+  {
+   "id": "c-5ec419a",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T18:56:02Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Add dashboard screenshot to README",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/5ec419af79bc9a181578322de3c9b5856e33f375"
+   ]
+  },
+  {
+   "id": "c-2342618",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T18:55:40Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Add Open Graph and Twitter meta tags",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/234261832181b99ac1070b6c7fac10f95a88a6fa"
+   ]
+  },
+  {
+   "id": "c-c168e44",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T18:55:17Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Add screenshot of the dashboard",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/c168e44cb43b1d9aa3171a331ef2170c01841538"
+   ]
+  },
+  {
+   "id": "c-460a5f8",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T18:48:06Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Add daily GitHub Action to refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/460a5f8bc8499d9644f522f9ffb14fb1cc790543"
+   ]
+  },
+  {
+   "id": "c-947f91f",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T18:47:29Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data: 432 commits",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/947f91f4a0ce00e2f55f8ea42523cc0a7053f7a7"
+   ]
+  },
+  {
    "id": "c-ed882f0",
    "date": "2026-12-08",
    "ts": "2026-12-08T18:20:43Z",
@@ -509,56 +1783,56 @@
    "id": "c-ba74124",
    "date": "2026-12-07",
    "ts": "2026-12-07T17:45:12Z",
-   "project": "my_frist_project",
+   "project": "Login-form",
    "project_kind": "repo",
    "text": "Put the welcome panel beside the form on wide screens and keep the flip on mobile",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/my_frist_project/commit/ba74124beaf4786fb1461500613993b82a298b01"
+    "https://github.com/islam-osama2024/Login-form/commit/ba74124beaf4786fb1461500613993b82a298b01"
    ]
   },
   {
    "id": "c-eba12e0",
    "date": "2026-12-07",
    "ts": "2026-12-07T17:37:07Z",
-   "project": "my_frist_project",
+   "project": "Login-form",
    "project_kind": "repo",
    "text": "Add a welcome face and make the card flip lighter: 0.4s turn, instant height, no tilt interference",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/my_frist_project/commit/eba12e0a5ff5774f3229a81823867e5863e08647"
+    "https://github.com/islam-osama2024/Login-form/commit/eba12e0a5ff5774f3229a81823867e5863e08647"
    ]
   },
   {
    "id": "c-57ee0e4",
    "date": "2026-12-07",
    "ts": "2026-12-07T17:21:24Z",
-   "project": "my_frist_project",
+   "project": "Login-form",
    "project_kind": "repo",
    "text": "Add a Login / Sign Up flip to the card, with a micro-caps treatment for the small text",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/my_frist_project/commit/57ee0e4f40cca94cca5e495089f24df04b4f393b"
+    "https://github.com/islam-osama2024/Login-form/commit/57ee0e4f40cca94cca5e495089f24df04b4f393b"
    ]
   },
   {
    "id": "c-7db1876",
    "date": "2026-12-07",
    "ts": "2026-12-07T17:11:16Z",
-   "project": "my_frist_project",
+   "project": "Login-form",
    "project_kind": "repo",
    "text": "Add interaction layer: floating labels, press ripple, validation shake, link sweeps, pointer tilt",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/my_frist_project/commit/7db1876b9f7c2f85bc6c31098ae7fee20236f52b"
+    "https://github.com/islam-osama2024/Login-form/commit/7db1876b9f7c2f85bc6c31098ae7fee20236f52b"
    ]
   },
   {
@@ -593,14 +1867,14 @@
    "id": "c-2254891",
    "date": "2026-12-07",
    "ts": "2026-12-07T16:51:47Z",
-   "project": "my_frist_project",
+   "project": "Login-form",
    "project_kind": "repo",
    "text": "Add proprietary license: all rights reserved",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/my_frist_project/commit/22548913ed52baf5002e4992a892635f6b2a4863"
+    "https://github.com/islam-osama2024/Login-form/commit/22548913ed52baf5002e4992a892635f6b2a4863"
    ]
   },
   {
@@ -691,14 +1965,14 @@
    "id": "c-e83c9a7",
    "date": "2026-12-07",
    "ts": "2026-12-07T16:51:34Z",
-   "project": "javascript-slide1-2024",
+   "project": "javascript-slider",
    "project_kind": "repo",
    "text": "Add proprietary license: all rights reserved",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/javascript-slide1-2024/commit/e83c9a7c2826796ec39ea2087a76affe60d53fb6"
+    "https://github.com/islam-osama2024/javascript-slider/commit/e83c9a7c2826796ec39ea2087a76affe60d53fb6"
    ]
   },
   {
@@ -719,14 +1993,14 @@
    "id": "c-8893a8b",
    "date": "2026-12-07",
    "ts": "2026-12-07T16:51:30Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "Add proprietary license: all rights reserved",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/8893a8b78633e087a9b97b8a45eeba22b3df588a"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/8893a8b78633e087a9b97b8a45eeba22b3df588a"
    ]
   },
   {
@@ -775,14 +2049,14 @@
    "id": "c-0ba5263",
    "date": "2026-12-07",
    "ts": "2026-12-07T13:14:50Z",
-   "project": "javascript-slide1-2024",
+   "project": "javascript-slider",
    "project_kind": "repo",
    "text": "Stop the slider fan from creating a horizontal scroll on mobile",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/javascript-slide1-2024/commit/0ba526301f03f67bca7b500b7fc3f3b205d2a7ae"
+    "https://github.com/islam-osama2024/javascript-slider/commit/0ba526301f03f67bca7b500b7fc3f3b205d2a7ae"
    ]
   },
   {
@@ -803,28 +2077,28 @@
    "id": "c-4bc0576",
    "date": "2026-12-07",
    "ts": "2026-12-07T11:50:10Z",
-   "project": "my_frist_project",
+   "project": "Login-form",
    "project_kind": "repo",
    "text": "Tidy the subtitle and the password placeholder",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/my_frist_project/commit/4bc05766e44cccb65dc19edff98f0729d1306796"
+    "https://github.com/islam-osama2024/Login-form/commit/4bc05766e44cccb65dc19edff98f0729d1306796"
    ]
   },
   {
    "id": "c-32b2aea",
    "date": "2026-12-07",
    "ts": "2026-12-07T11:47:53Z",
-   "project": "my_frist_project",
+   "project": "Login-form",
    "project_kind": "repo",
    "text": "Give the login page real colour: duotone gradient background, glass card, amber accent, focus and hover motion",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/my_frist_project/commit/32b2aea0d210265bd5e1990090558acb9bb85ff6"
+    "https://github.com/islam-osama2024/Login-form/commit/32b2aea0d210265bd5e1990090558acb9bb85ff6"
    ]
   },
   {
@@ -845,28 +2119,28 @@
    "id": "c-111d2f6",
    "date": "2026-12-07",
    "ts": "2026-12-07T11:24:10Z",
-   "project": "my_frist_project",
+   "project": "Login-form",
    "project_kind": "repo",
    "text": "Mobile: icons inside the fields, side padding, no overflow, cleaner background and rounded button",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/my_frist_project/commit/111d2f672c88c2dd30df29d9ff19594f04562edb"
+    "https://github.com/islam-osama2024/Login-form/commit/111d2f672c88c2dd30df29d9ff19594f04562edb"
    ]
   },
   {
    "id": "c-deaeef7",
    "date": "2026-12-07",
    "ts": "2026-12-07T11:21:19Z",
-   "project": "javascript-slide1-2024",
+   "project": "javascript-slider",
    "project_kind": "repo",
    "text": "Fix broken bootstrap script, real page title, local slide images, readable text on mobile",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/javascript-slide1-2024/commit/deaeef7624196caeae03ac624a23fc5703cc16e5"
+    "https://github.com/islam-osama2024/javascript-slider/commit/deaeef7624196caeae03ac624a23fc5703cc16e5"
    ]
   },
   {
@@ -901,14 +2175,14 @@
    "id": "c-b8adde3",
    "date": "2026-12-07",
    "ts": "2026-12-07T10:02:11Z",
-   "project": "my_frist_project",
+   "project": "Login-form",
    "project_kind": "repo",
    "text": "Fix broken background image path, load Bootstrap JS properly, add title, description and favicon",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/my_frist_project/commit/b8adde3fa1d3e2b0226a464ec1b758654921a347"
+    "https://github.com/islam-osama2024/Login-form/commit/b8adde3fa1d3e2b0226a464ec1b758654921a347"
    ]
   },
   {
@@ -2525,140 +3799,140 @@
    "id": "c-bc179b9",
    "date": "2026-12-01",
    "ts": "2026-12-01T10:14:01Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: version the stylesheet link so phones pick up the new mobile CSS",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/bc179b9dfd8b47b2cc5597cb102763db53ece1e4"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/bc179b9dfd8b47b2cc5597cb102763db53ece1e4"
    ]
   },
   {
    "id": "c-e39d3be",
    "date": "2026-12-01",
    "ts": "2026-12-01T10:12:35Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: fix mobile header, nav wrapping and hero title size",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/e39d3bea0028b9a20a23dbe6804108054d089285"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/e39d3bea0028b9a20a23dbe6804108054d089285"
    ]
   },
   {
    "id": "c-86e0352",
    "date": "2026-12-01",
    "ts": "2026-12-01T09:46:57Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: put the Abu Elias signature on two lines in the footer",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/86e03525c6b3b06f2a1b524fbeb33e856c8a3620"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/86e03525c6b3b06f2a1b524fbeb33e856c8a3620"
    ]
   },
   {
    "id": "c-3497125",
    "date": "2026-12-01",
    "ts": "2026-12-01T09:45:10Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: dedupe image strip using gallery images, add Abu Elias signature to footer",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/349712590e089b287b7cabb774a2ace303436168"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/349712590e089b287b7cabb774a2ace303436168"
    ]
   },
   {
    "id": "c-64774d8",
    "date": "2026-12-01",
    "ts": "2026-11-30T23:40:56Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: move the welcome heading above the footer so nothing renders after the footer",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/64774d8d9a980b9151423feae8de4a42f275fce5"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/64774d8d9a980b9151423feae8de4a42f275fce5"
    ]
   },
   {
    "id": "c-d5ce6cd",
    "date": "2026-12-01",
    "ts": "2026-11-30T23:36:07Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: keep the image strip inside the screen on mobile",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/d5ce6cd063eee217d58b3476661531a9d38a789a"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/d5ce6cd063eee217d58b3476661531a9d38a789a"
    ]
   },
   {
    "id": "c-240f2ef",
    "date": "2026-12-01",
    "ts": "2026-11-30T23:35:44Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: fix the mobile download CTA and the overflowing image strip",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/240f2ef7a66d3713c2c14d6494360a470528bc40"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/240f2ef7a66d3713c2c14d6494360a470528bc40"
    ]
   },
   {
    "id": "c-2f8ecdd",
    "date": "2026-12-01",
    "ts": "2026-11-30T23:33:52Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA tournament: ask before wiping saved results (new fixtures, removing a player with results)",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/2f8ecdd7032e36fc59b749c1f1f2063701826d32"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/2f8ecdd7032e36fc59b749c1f1f2063701826d32"
    ]
   },
   {
    "id": "c-271570c",
    "date": "2026-12-01",
    "ts": "2026-11-30T23:30:55Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: link the tournament page and point the download button at the official FC 27 buy page",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/271570cb07deb4cc0d4999efae4f86973ceb5721"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/271570cb07deb4cc0d4999efae4f86973ceb5721"
    ]
   },
   {
    "id": "c-f69b8fa",
    "date": "2026-12-01",
    "ts": "2026-11-30T23:30:30Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: add the friends tournament page (players, fixtures, standings, team draw, head-to-head)",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/f69b8fac920a6714b92bca262d8357a895011609"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/f69b8fac920a6714b92bca262d8357a895011609"
    ]
   },
   {
@@ -2721,28 +3995,28 @@
    "id": "c-cae9407",
    "date": "2026-12-01",
    "ts": "2026-11-30T23:24:47Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "Remove 4-index.html (stray file from a bad upload)",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/cae9407de8550b52100861e784dc9f15c2df9033"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/cae9407de8550b52100861e784dc9f15c2df9033"
    ]
   },
   {
    "id": "c-b50e271",
    "date": "2026-12-01",
    "ts": "2026-11-30T23:24:32Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "Remove 3-js.js (stray file from a bad upload)",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/b50e27101cb5483f2ad23e00cd41ad638fe89027"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/b50e27101cb5483f2ad23e00cd41ad638fe89027"
    ]
   },
   {
@@ -2819,28 +4093,28 @@
    "id": "c-8765bbf",
    "date": "2026-12-01",
    "ts": "2026-11-30T23:22:09Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: descriptive alt text, footer year, reduced-motion animations",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/8765bbff60e3ce1d75e8babcf5a7329931046c69"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/8765bbff60e3ce1d75e8babcf5a7329931046c69"
    ]
   },
   {
    "id": "c-fb37f07",
    "date": "2026-12-01",
    "ts": "2026-11-30T23:21:49Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: fix the download alert firing from the hero button, live footer year",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/fb37f07b761682b05fcf4605cef240484f18b811"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/fb37f07b761682b05fcf4605cef240484f18b811"
    ]
   },
   {
@@ -2917,14 +4191,14 @@
    "id": "c-6b60459",
    "date": "2026-12-01",
    "ts": "2026-11-30T23:16:22Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "FIFA: fix download alert on the hero button, live footer year, real alt text",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/6b60459b9fb394d837ee35ba82ddedcf78e75c2a"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/6b60459b9fb394d837ee35ba82ddedcf78e75c2a"
    ]
   },
   {
@@ -4020,45 +5294,17 @@
    ]
   },
   {
-   "id": "c-46e0ed9",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T18:56:47Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "إضافة الوضع الليلي (2/3): css/dark.css",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/46e0ed95b378c32566d3971a237d026dabdad5d1"
-   ]
-  },
-  {
-   "id": "c-9d8b9ae",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T18:56:29Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "إضافة الوضع الليلي (1/3): index.html + sw.js",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/9d8b9ae76107fe226b8231990ceefe7f900d24a0"
-   ]
-  },
-  {
    "id": "c-6349574",
    "date": "2026-11-28",
    "ts": "2026-11-28T14:31:03Z",
-   "project": "my_frist_project",
+   "project": "Login-form",
    "project_kind": "repo",
    "text": "Add README",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/my_frist_project/commit/6349574b087748c532aeef232adb9554c75376dc"
+    "https://github.com/islam-osama2024/Login-form/commit/6349574b087748c532aeef232adb9554c75376dc"
    ]
   },
   {
@@ -4107,42 +5353,42 @@
    "id": "c-a58fea6",
    "date": "2026-11-28",
    "ts": "2026-11-28T14:28:58Z",
-   "project": "javascript-slide1-2024",
+   "project": "javascript-slider",
    "project_kind": "repo",
    "text": "Add README",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/javascript-slide1-2024/commit/a58fea60e8f4f7b916beb4be1b5164d3490d13e1"
+    "https://github.com/islam-osama2024/javascript-slider/commit/a58fea60e8f4f7b916beb4be1b5164d3490d13e1"
    ]
   },
   {
    "id": "c-af4d33c",
    "date": "2026-11-28",
    "ts": "2026-11-28T14:28:40Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "Add README",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/af4d33c2458279732edc5b49a796d9470c589bfc"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/af4d33c2458279732edc5b49a796d9470c589bfc"
    ]
   },
   {
    "id": "c-3cf1aac",
    "date": "2026-11-28",
    "ts": "2026-11-28T14:24:42Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "Lazy-load gallery images and label social icons for accessibility",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/3cf1aac20adf58f912b4bd2a811f1b671eac7753"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/3cf1aac20adf58f912b4bd2a811f1b671eac7753"
    ]
   },
   {
@@ -4157,20 +5403,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/RESTAURANT/commit/dc9fb2e35b0f32197ef46f7a0f853c626a2ec165"
-   ]
-  },
-  {
-   "id": "c-8410ee2",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T13:27:50Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Add optimized 480px copy of chicken balls photo",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/8410ee2b925d68c65b1a5a411502dd47735c0cc7"
    ]
   },
   {
@@ -5199,28 +6431,28 @@
    "id": "c-0b70c84",
    "date": "2026-11-23",
    "ts": "2026-11-22T23:17:08Z",
-   "project": "my_frist_project",
+   "project": "Login-form",
    "project_kind": "repo",
    "text": "Fix stylesheet path for style.css",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/my_frist_project/commit/0b70c848179c1f76bb20d862248561f643184708"
+    "https://github.com/islam-osama2024/Login-form/commit/0b70c848179c1f76bb20d862248561f643184708"
    ]
   },
   {
    "id": "c-b2a6817",
    "date": "2026-11-23",
    "ts": "2026-11-22T23:16:40Z",
-   "project": "javascript-slide1-2024",
+   "project": "javascript-slider",
    "project_kind": "repo",
    "text": "Fix HTML encoding issues in index.html",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/javascript-slide1-2024/commit/b2a6817b13b95951139f1b916fe1b9d1ed3389d9"
+    "https://github.com/islam-osama2024/javascript-slider/commit/b2a6817b13b95951139f1b916fe1b9d1ed3389d9"
    ]
   },
   {
@@ -5269,84 +6501,84 @@
    "id": "c-704aa5f",
    "date": "2026-11-23",
    "ts": "2026-11-22T23:06:25Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "Update main.css",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/704aa5fe0b92de2e196fb2fa8d590b46ffa8f2f0"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/704aa5fe0b92de2e196fb2fa8d590b46ffa8f2f0"
    ]
   },
   {
    "id": "c-0274df6",
    "date": "2026-11-23",
    "ts": "2026-11-22T23:05:55Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "Fix HTML encoding issues in index.html",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/0274df657bd3ac26182e2a1a2b2b0341cc781e79"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/0274df657bd3ac26182e2a1a2b2b0341cc781e79"
    ]
   },
   {
    "id": "c-d6e001c",
    "date": "2026-11-23",
    "ts": "2026-11-22T23:00:30Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "Refactor main.css by removing and re-adding styles",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/d6e001c62487f57245358af4c51860beca6a3065"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/d6e001c62487f57245358af4c51860beca6a3065"
    ]
   },
   {
    "id": "c-cb78bec",
    "date": "2026-11-23",
    "ts": "2026-11-22T22:59:26Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "Disable download button and update footer links",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/cb78becbf2dd38fd13368834e8443841799cb30f"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/cb78becbf2dd38fd13368834e8443841799cb30f"
    ]
   },
   {
    "id": "c-593cada",
    "date": "2026-11-23",
    "ts": "2026-11-22T22:56:57Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "Enhance SEO with meta tags and update title",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/593cada63fd9f7cdd3db42e891120ed8a388845c"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/593cada63fd9f7cdd3db42e891120ed8a388845c"
    ]
   },
   {
    "id": "c-f4bf8b8",
    "date": "2026-11-23",
    "ts": "2026-11-22T22:56:31Z",
-   "project": "FIFA.com",
+   "project": "fifa-landing-page",
    "project_kind": "repo",
    "text": "Add favicon.svg with green background and white text",
    "ar": null,
    "en": null,
    "source": "commit",
    "refs": [
-    "https://github.com/islam-osama2024/FIFA.com/commit/f4bf8b8f0922f02d38fb4d6eea3b7d6a35cd1ded"
+    "https://github.com/islam-osama2024/fifa-landing-page/commit/f4bf8b8f0922f02d38fb4d6eea3b7d6a35cd1ded"
    ]
   },
   {

@@ -16,6 +16,118 @@
  },
  "entries": [
   {
+   "id": "c-fe9fa6c",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T10:53:37Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Rename social-new.jpg to social.jpg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/fe9fa6c701f62ac95012083c103e0e5b91b54943"
+   ]
+  },
+  {
+   "id": "c-410183a",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T10:53:24Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Delete img/projects/social.jpg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/410183a3fad798d175ebd36881c5ef9d98419008"
+   ]
+  },
+  {
+   "id": "c-88799ba",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T10:53:05Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Rename xo-new.jpg to xo.jpg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/88799bac19387db075a1d2246c509bf97589f272"
+   ]
+  },
+  {
+   "id": "c-2b441b4",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T10:52:50Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Delete img/projects/xo.jpg",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/2b441b45ff31a8503435e4f1ded1a56779194c0d"
+   ]
+  },
+  {
+   "id": "c-7dc29ec",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T10:51:05Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Update XO and Social Links preview images",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/7dc29ec39813b389d4d9840e077d53523063d94d"
+   ]
+  },
+  {
+   "id": "c-b01f0cd",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T20:51:03Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Remove Git_hub archive section",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/b01f0cd49edaab71c13fa2f6ea0c8b59e38ddc09"
+   ]
+  },
+  {
+   "id": "c-b34c7f7",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T20:49:17Z",
+   "project": "git-notes",
+   "project_kind": "repo",
+   "text": "Turn into Git & GitHub study notes",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/git-notes/commit/b34c7f757410921d6ba6eb15678cde5cd961cfdb"
+   ]
+  },
+  {
+   "id": "c-0d463ec",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T20:25:43Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/0d463ec0b08db4e85f7914daafad83ce10226b41"
+   ]
+  },
+  {
    "id": "c-47c0979",
    "date": "2026-12-09",
    "ts": "2026-12-09T19:56:39Z",
@@ -2480,20 +2592,6 @@
    ]
   },
   {
-   "id": "c-d61a932",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T14:20:15Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
-   ]
-  },
-  {
    "id": "c-414005b",
    "date": "2026-12-06",
    "ts": "2026-12-06T14:20:15Z",
@@ -2505,6 +2603,20 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
+   ]
+  },
+  {
+   "id": "c-d61a932",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T14:20:15Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
    ]
   },
   {

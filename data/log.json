@@ -16,6 +16,48 @@
  },
  "entries": [
   {
+   "id": "c-ca9042d",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T19:27:10Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "المنيو: صورة كتالوني فيليه (مؤقتة) وصورة فراخ روزي زي فراخ بلدي",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/ca9042d879108fbf83ce1a2aba2b2feb0ad75169"
+   ]
+  },
+  {
+   "id": "c-6ce0ca0",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T19:09:03Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "المنيو: تحديث أسعار وأسماء أصناف + كتالوني فيليه واستربس بروست في بروست",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/6ce0ca04be3f0b7050491deffa2a0c89102b0873"
+   ]
+  },
+  {
+   "id": "c-53ec31b",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T13:47:39Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/53ec31b32bc2fd0fda8478b952c1b94eb4749922"
+   ]
+  },
+  {
    "id": "c-fe9fa6c",
    "date": "2026-12-10",
    "ts": "2026-12-10T10:53:37Z",
@@ -2592,20 +2634,6 @@
    ]
   },
   {
-   "id": "c-414005b",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T14:20:15Z",
-   "project": "Portfolio",
-   "project_kind": "repo",
-   "text": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
-   ]
-  },
-  {
    "id": "c-d61a932",
    "date": "2026-12-06",
    "ts": "2026-12-06T14:20:15Z",
@@ -2617,6 +2645,20 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
+   ]
+  },
+  {
+   "id": "c-414005b",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T14:20:15Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
    ]
   },
   {
@@ -5305,34 +5347,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Hero-Chicken2016/commit/142f9e415fdee3840eca674ad7018cb6b996bdb9"
-   ]
-  },
-  {
-   "id": "c-612f015",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T19:04:16Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "الوضع الليلي: تحديث js/main.js",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/612f0159df68c8b609431146937e5d118cf9dc61"
-   ]
-  },
-  {
-   "id": "c-67cda50",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T19:03:52Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "الوضع الليلي: تحديث index.html",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/67cda5078b33f555a5cbd0feb4a5915499d55e3c"
    ]
   },
   {

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T13:47:30.207Z",
+ "generated_at": "2026-12-10T22:17:43.429Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -11,6 +11,49 @@
   "public_repos": 16
  },
  "repos": [
+  {
+   "name": "Hero-Chicken2016",
+   "full_name": "islam-osama2024/Hero-Chicken2016",
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
+   "pages_url": "https://islam-osama2024.github.io/Hero-Chicken2016/",
+   "description": "Arabic/English online menu with WhatsApp ordering for a fresh chicken shop in Banha, Egypt",
+   "language": "JavaScript",
+   "stars": 1,
+   "created_at": "2026-11-08T22:55:45Z",
+   "pushed_at": "2026-12-10T19:27:10Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "css",
+    "github-pages",
+    "html",
+    "javascript",
+    "pwa",
+    "restaurant-menu",
+    "rtl",
+    "whatsapp-ordering"
+   ]
+  },
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-10T13:47:39Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
+   ]
+  },
   {
    "name": "Portfolio",
    "full_name": "islam-osama2024/Portfolio",
@@ -50,49 +93,6 @@
     "git",
     "github",
     "study-notes"
-   ]
-  },
-  {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-09T20:25:44Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
-   ]
-  },
-  {
-   "name": "Hero-Chicken2016",
-   "full_name": "islam-osama2024/Hero-Chicken2016",
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
-   "pages_url": "https://islam-osama2024.github.io/Hero-Chicken2016/",
-   "description": "Arabic/English online menu with WhatsApp ordering for a fresh chicken shop in Banha, Egypt",
-   "language": "JavaScript",
-   "stars": 1,
-   "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-09T19:56:39Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "css",
-    "github-pages",
-    "html",
-    "javascript",
-    "pwa",
-    "restaurant-menu",
-    "rtl",
-    "whatsapp-ordering"
    ]
   },
   {
@@ -344,6 +344,36 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "ca9042d879108fbf83ce1a2aba2b2feb0ad75169",
+   "short": "ca9042d",
+   "date": "2026-12-10T19:27:10Z",
+   "subject": "المنيو: صورة كتالوني فيليه (مؤقتة) وصورة فراخ روزي زي فراخ بلدي",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/ca9042d879108fbf83ce1a2aba2b2feb0ad75169"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "6ce0ca04be3f0b7050491deffa2a0c89102b0873",
+   "short": "6ce0ca0",
+   "date": "2026-12-10T19:09:03Z",
+   "subject": "المنيو: تحديث أسعار وأسماء أصناف + كتالوني فيليه واستربس بروست في بروست",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/6ce0ca04be3f0b7050491deffa2a0c89102b0873"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "53ec31b32bc2fd0fda8478b952c1b94eb4749922",
+   "short": "53ec31b",
+   "date": "2026-12-10T13:47:39Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/53ec31b32bc2fd0fda8478b952c1b94eb4749922"
+  },
   {
    "repo": "Portfolio",
    "sha": "fe9fa6c701f62ac95012083c103e0e5b91b54943",
@@ -2185,16 +2215,6 @@
    "url": "https://github.com/islam-osama2024/Projects-Board/commit/2f889e0e46fcf38c7713b21a29e5d301aec263ba"
   },
   {
-   "repo": "Portfolio",
-   "sha": "414005b8cea54bd579fcb3f1c1e3270c27b14fe6",
-   "short": "414005b",
-   "date": "2026-12-06T14:20:15Z",
-   "subject": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
-  },
-  {
    "repo": "Hero-Chicken2016",
    "sha": "d61a932402fdc39a5dae783a66d78a6451cb6f8a",
    "short": "d61a932",
@@ -2203,6 +2223,16 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "414005b8cea54bd579fcb3f1c1e3270c27b14fe6",
+   "short": "414005b",
+   "date": "2026-12-06T14:20:15Z",
+   "subject": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
   },
   {
    "repo": "Hero-Chicken2016",
@@ -4123,26 +4153,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/142f9e415fdee3840eca674ad7018cb6b996bdb9"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "612f0159df68c8b609431146937e5d118cf9dc61",
-   "short": "612f015",
-   "date": "2026-11-28T19:04:16Z",
-   "subject": "الوضع الليلي: تحديث js/main.js",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/612f0159df68c8b609431146937e5d118cf9dc61"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "67cda5078b33f555a5cbd0feb4a5915499d55e3c",
-   "short": "67cda50",
-   "date": "2026-11-28T19:03:52Z",
-   "subject": "الوضع الليلي: تحديث index.html",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/67cda5078b33f555a5cbd0feb4a5915499d55e3c"
   },
   {
    "repo": "mizan",

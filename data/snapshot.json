@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T13:35:25.435Z",
+ "generated_at": "2026-12-11T23:09:37.106Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -12,28 +12,6 @@
  },
  "repos": [
   {
-   "name": "mizan",
-   "full_name": "islam-osama2024/mizan",
-   "url": "https://github.com/islam-osama2024/mizan",
-   "pages_url": "https://islam-osama2024.github.io/mizan/",
-   "description": "Mizan | ميزان: employee salaries and advances app. Arabic/English, PWA, offline, optional Firebase sync.",
-   "language": "JavaScript",
-   "stars": 0,
-   "created_at": "2026-11-28T18:58:07Z",
-   "pushed_at": "2026-12-11T10:38:13Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "firebase",
-    "offline",
-    "payroll",
-    "pwa",
-    "react",
-    "rtl",
-    "vite"
-   ]
-  },
-  {
    "name": "Hero-Chicken2016",
    "full_name": "islam-osama2024/Hero-Chicken2016",
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
@@ -42,7 +20,7 @@
    "language": "JavaScript",
    "stars": 1,
    "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-10T23:11:03Z",
+   "pushed_at": "2026-12-11T15:26:05Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -65,7 +43,7 @@
    "language": "TypeScript",
    "stars": 0,
    "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-10T22:17:49Z",
+   "pushed_at": "2026-12-11T13:35:37Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -74,6 +52,28 @@
     "github-pages",
     "rtl",
     "typescript"
+   ]
+  },
+  {
+   "name": "mizan",
+   "full_name": "islam-osama2024/mizan",
+   "url": "https://github.com/islam-osama2024/mizan",
+   "pages_url": "https://islam-osama2024.github.io/mizan/",
+   "description": "Mizan | ميزان: employee salaries and advances app. Arabic/English, PWA, offline, optional Firebase sync.",
+   "language": "JavaScript",
+   "stars": 0,
+   "created_at": "2026-11-28T18:58:07Z",
+   "pushed_at": "2026-12-11T10:38:13Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "firebase",
+    "offline",
+    "payroll",
+    "pwa",
+    "react",
+    "rtl",
+    "vite"
    ]
   },
   {
@@ -344,6 +344,26 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "5c046cbf57dcdede634d5fb3b392470def986f5f",
+   "short": "5c046cb",
+   "date": "2026-12-11T15:26:03Z",
+   "subject": "Generate optimized storefront images in images/opt (originals preserved)",
+   "files": 10,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/5c046cbf57dcdede634d5fb3b392470def986f5f"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "723095d44909aef4a5ba45e8de57332277202716",
+   "short": "723095d",
+   "date": "2026-12-11T13:35:36Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/723095d44909aef4a5ba45e8de57332277202716"
+  },
   {
    "repo": "mizan",
    "sha": "d286d414ee11b989e5519ddd44250f67b665b3cc",
@@ -4153,16 +4173,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3d00cee3f79792ef5135734c775ceedb9daf43f9"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "2b782614f8ff98a2fe08790ef16c55812f021681",
-   "short": "2b78261",
-   "date": "2026-11-28T19:06:24Z",
-   "subject": "Delete 2-sw.js",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/2b782614f8ff98a2fe08790ef16c55812f021681"
   },
   {
    "repo": "mizan",

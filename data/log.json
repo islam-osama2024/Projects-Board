@@ -16,6 +16,104 @@
  },
  "entries": [
   {
+   "id": "c-d286d41",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T10:38:13Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "fix: advance save crash (endDate undefined) + arabic date hint",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/d286d414ee11b989e5519ddd44250f67b665b3cc"
+   ]
+  },
+  {
+   "id": "c-c46e553",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T10:37:38Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "Enhance mobile styles for card and FABstyle: mobile employee cards, FAB size, heading line-height",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/c46e553a7e9ff63e88c06fd49f3807ad4c0f3cff"
+   ]
+  },
+  {
+   "id": "c-3fba95a",
+   "date": "2026-12-11",
+   "ts": "2026-12-10T23:11:03Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "الوضع الليلي: اسم الصنف يبان وقت الهوفر على الديسكتوب",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3fba95a694ed2f5bf26a90df44687c167a35a7b0"
+   ]
+  },
+  {
+   "id": "c-8aa65bd",
+   "date": "2026-12-11",
+   "ts": "2026-12-10T23:10:38Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "المنيو: صورة تشيكن بولز الحقيقية في قسم مفروم",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/8aa65bd8616b813ec22eeb07a152ee83ac198ad5"
+   ]
+  },
+  {
+   "id": "c-26d7515",
+   "date": "2026-12-11",
+   "ts": "2026-12-10T23:05:42Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "تصحيح اسم ملف صورة تشيكن بولز",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/26d75158259dd2da9f7238c79c8e9a5946e1e298"
+   ]
+  },
+  {
+   "id": "c-35e6522",
+   "date": "2026-12-11",
+   "ts": "2026-12-10T23:04:29Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "إضافة صورة تشيكن بولز الحقيقية",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/35e65220cbae07b95a2dda233212ef0cc0277af4"
+   ]
+  },
+  {
+   "id": "c-e763a8b",
+   "date": "2026-12-11",
+   "ts": "2026-12-10T22:17:47Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/e763a8b8bbe32bea4f7819d0ae51c66960e1e4f1"
+   ]
+  },
+  {
    "id": "c-ca9042d",
    "date": "2026-12-10",
    "ts": "2026-12-10T19:27:10Z",
@@ -5266,20 +5364,6 @@
    ]
   },
   {
-   "id": "c-cb3b85f",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T19:06:02Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Delete 1-index.html",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/cb3b85fecd88c7cea95480c8b8704c3679eac814"
-   ]
-  },
-  {
    "id": "c-9fe4e8e",
    "date": "2026-11-28",
    "ts": "2026-11-28T19:05:49Z",
@@ -5294,34 +5378,6 @@
    ]
   },
   {
-   "id": "c-ac609c6",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T19:05:34Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "الوضع الليلي: إضافة css/dark.css",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/ac609c62fbf691f7a069fdaf5a0cc4889329e584"
-   ]
-  },
-  {
-   "id": "c-0f32028",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T19:05:04Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "الوضع الليلي: تحديث sw.js (كاش جديد)",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/0f32028827ceef79459bc9e3ac406b2b146a7ee3"
-   ]
-  },
-  {
    "id": "c-9e10961",
    "date": "2026-11-28",
    "ts": "2026-11-28T19:04:47Z",
@@ -5333,20 +5389,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/mizan/commit/9e109614de6c05ed170572d0ffdab10925d6cb00"
-   ]
-  },
-  {
-   "id": "c-142f9e4",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T19:04:44Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "الوضع الليلي: تحديث js/data.js",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/142f9e415fdee3840eca674ad7018cb6b996bdb9"
    ]
   },
   {

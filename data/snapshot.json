@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T22:17:43.429Z",
+ "generated_at": "2026-12-11T13:35:25.435Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -12,6 +12,28 @@
  },
  "repos": [
   {
+   "name": "mizan",
+   "full_name": "islam-osama2024/mizan",
+   "url": "https://github.com/islam-osama2024/mizan",
+   "pages_url": "https://islam-osama2024.github.io/mizan/",
+   "description": "Mizan | ميزان: employee salaries and advances app. Arabic/English, PWA, offline, optional Firebase sync.",
+   "language": "JavaScript",
+   "stars": 0,
+   "created_at": "2026-11-28T18:58:07Z",
+   "pushed_at": "2026-12-11T10:38:13Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "firebase",
+    "offline",
+    "payroll",
+    "pwa",
+    "react",
+    "rtl",
+    "vite"
+   ]
+  },
+  {
    "name": "Hero-Chicken2016",
    "full_name": "islam-osama2024/Hero-Chicken2016",
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
@@ -20,7 +42,7 @@
    "language": "JavaScript",
    "stars": 1,
    "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-10T19:27:10Z",
+   "pushed_at": "2026-12-10T23:11:03Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -43,7 +65,7 @@
    "language": "TypeScript",
    "stars": 0,
    "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-10T13:47:39Z",
+   "pushed_at": "2026-12-10T22:17:49Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -276,28 +298,6 @@
    ]
   },
   {
-   "name": "mizan",
-   "full_name": "islam-osama2024/mizan",
-   "url": "https://github.com/islam-osama2024/mizan",
-   "pages_url": "https://islam-osama2024.github.io/mizan/",
-   "description": "Mizan | ميزان: employee salaries and advances app. Arabic/English, PWA, offline, optional Firebase sync.",
-   "language": "JavaScript",
-   "stars": 0,
-   "created_at": "2026-11-28T18:58:07Z",
-   "pushed_at": "2026-12-08T19:13:00Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "firebase",
-    "offline",
-    "payroll",
-    "pwa",
-    "react",
-    "rtl",
-    "vite"
-   ]
-  },
-  {
    "name": "zivo-backend",
    "full_name": "islam-osama2024/zivo-backend",
    "url": "https://github.com/islam-osama2024/zivo-backend",
@@ -344,6 +344,76 @@
   }
  ],
  "commits": [
+  {
+   "repo": "mizan",
+   "sha": "d286d414ee11b989e5519ddd44250f67b665b3cc",
+   "short": "d286d41",
+   "date": "2026-12-11T10:38:13Z",
+   "subject": "fix: advance save crash (endDate undefined) + arabic date hint",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/d286d414ee11b989e5519ddd44250f67b665b3cc"
+  },
+  {
+   "repo": "mizan",
+   "sha": "c46e553a7e9ff63e88c06fd49f3807ad4c0f3cff",
+   "short": "c46e553",
+   "date": "2026-12-11T10:37:38Z",
+   "subject": "Enhance mobile styles for card and FABstyle: mobile employee cards, FAB size, heading line-height",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/c46e553a7e9ff63e88c06fd49f3807ad4c0f3cff"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "3fba95a694ed2f5bf26a90df44687c167a35a7b0",
+   "short": "3fba95a",
+   "date": "2026-12-10T23:11:03Z",
+   "subject": "الوضع الليلي: اسم الصنف يبان وقت الهوفر على الديسكتوب",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3fba95a694ed2f5bf26a90df44687c167a35a7b0"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "8aa65bd8616b813ec22eeb07a152ee83ac198ad5",
+   "short": "8aa65bd",
+   "date": "2026-12-10T23:10:38Z",
+   "subject": "المنيو: صورة تشيكن بولز الحقيقية في قسم مفروم",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/8aa65bd8616b813ec22eeb07a152ee83ac198ad5"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "26d75158259dd2da9f7238c79c8e9a5946e1e298",
+   "short": "26d7515",
+   "date": "2026-12-10T23:05:42Z",
+   "subject": "تصحيح اسم ملف صورة تشيكن بولز",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/26d75158259dd2da9f7238c79c8e9a5946e1e298"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "35e65220cbae07b95a2dda233212ef0cc0277af4",
+   "short": "35e6522",
+   "date": "2026-12-10T23:04:29Z",
+   "subject": "إضافة صورة تشيكن بولز الحقيقية",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/35e65220cbae07b95a2dda233212ef0cc0277af4"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "e763a8b8bbe32bea4f7819d0ae51c66960e1e4f1",
+   "short": "e763a8b",
+   "date": "2026-12-10T22:17:47Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/e763a8b8bbe32bea4f7819d0ae51c66960e1e4f1"
+  },
   {
    "repo": "Hero-Chicken2016",
    "sha": "ca9042d879108fbf83ce1a2aba2b2feb0ad75169",
@@ -4095,16 +4165,6 @@
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/2b782614f8ff98a2fe08790ef16c55812f021681"
   },
   {
-   "repo": "Hero-Chicken2016",
-   "sha": "cb3b85fecd88c7cea95480c8b8704c3679eac814",
-   "short": "cb3b85f",
-   "date": "2026-11-28T19:06:02Z",
-   "subject": "Delete 1-index.html",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/cb3b85fecd88c7cea95480c8b8704c3679eac814"
-  },
-  {
    "repo": "mizan",
    "sha": "9fe4e8e6b8a8e69a2638f4ca3b7bd7de1a2e2a6b",
    "short": "9fe4e8e",
@@ -4115,26 +4175,6 @@
    "url": "https://github.com/islam-osama2024/mizan/commit/9fe4e8e6b8a8e69a2638f4ca3b7bd7de1a2e2a6b"
   },
   {
-   "repo": "Hero-Chicken2016",
-   "sha": "ac609c62fbf691f7a069fdaf5a0cc4889329e584",
-   "short": "ac609c6",
-   "date": "2026-11-28T19:05:34Z",
-   "subject": "الوضع الليلي: إضافة css/dark.css",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/ac609c62fbf691f7a069fdaf5a0cc4889329e584"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "0f32028827ceef79459bc9e3ac406b2b146a7ee3",
-   "short": "0f32028",
-   "date": "2026-11-28T19:05:04Z",
-   "subject": "الوضع الليلي: تحديث sw.js (كاش جديد)",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/0f32028827ceef79459bc9e3ac406b2b146a7ee3"
-  },
-  {
    "repo": "mizan",
    "sha": "9e109614de6c05ed170572d0ffdab10925d6cb00",
    "short": "9e10961",
@@ -4143,16 +4183,6 @@
    "files": 40,
    "bot": true,
    "url": "https://github.com/islam-osama2024/mizan/commit/9e109614de6c05ed170572d0ffdab10925d6cb00"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "142f9e415fdee3840eca674ad7018cb6b996bdb9",
-   "short": "142f9e4",
-   "date": "2026-11-28T19:04:44Z",
-   "subject": "الوضع الليلي: تحديث js/data.js",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/142f9e415fdee3840eca674ad7018cb6b996bdb9"
   },
   {
    "repo": "mizan",

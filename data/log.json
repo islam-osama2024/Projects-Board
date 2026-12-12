@@ -16,6 +16,118 @@
  },
  "entries": [
   {
+   "id": "c-e0736fc",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T07:56:26Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Merge pull request #1 from islam-osama2024/fix/login-form-links",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/e0736fcb6bf5fc48fdef86bb6b54c0d1b309bc45"
+   ]
+  },
+  {
+   "id": "c-703de4b",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T07:49:03Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Login-form: عرض التوست ياخد عرض النص بدل ما يتكسر",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/703de4b9a54268eac07aa267df9acc6b336a61f6"
+   ]
+  },
+  {
+   "id": "c-367e949",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T07:47:44Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Login-form: ستايل زرار «قريبًا» والتوست",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/367e949b3b02b24951f63d89a83464cb7e3b3fad"
+   ]
+  },
+  {
+   "id": "c-0ae9a7d",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T07:47:13Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Login-form: توست «قريبًا» للروابط والفورم، ومنع إرسال الفورم",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/0ae9a7df6e9c4cbf0a7f11ab5583a57d30f48631"
+   ]
+  },
+  {
+   "id": "c-11f3870",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T07:46:28Z",
+   "project": "Login-form",
+   "project_kind": "repo",
+   "text": "Login-form: زرار «قريبًا» بدل اللينك الميت + شيل action/method من الفورم",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Login-form/commit/11f3870868c461680a64bf12b580e07b7e52afeb"
+   ]
+  },
+  {
+   "id": "c-d03a3b8",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T07:39:00Z",
+   "project": "Zivo",
+   "project_kind": "repo",
+   "text": "Merge pull request #2 from islam-osama2024/islam-osama2024-patch-1",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Zivo/commit/d03a3b8c0ccc6a1bea75ed9cb7f8038242c19128"
+   ]
+  },
+  {
+   "id": "c-9863b4f",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T07:33:30Z",
+   "project": "Zivo",
+   "project_kind": "repo",
+   "text": "المتجر: الزائر يشوف المنتجات والأقسام والبراندات والسلة من غير تسجيل دخول",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Zivo/commit/9863b4fb52761a21250a70b1d0336c30a11faa92"
+   ]
+  },
+  {
+   "id": "c-84a65ae",
+   "date": "2026-12-12",
+   "ts": "2026-12-11T23:09:42Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/84a65aeb463ffadae1ebab890454a7e9204b2370"
+   ]
+  },
+  {
    "id": "c-5c046cb",
    "date": "2026-12-11",
    "ts": "2026-12-11T15:26:03Z",

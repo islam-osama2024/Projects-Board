@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T23:09:37.106Z",
+ "generated_at": "2026-12-12T13:29:06.740Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -11,6 +11,71 @@
   "public_repos": 16
  },
  "repos": [
+  {
+   "name": "Login-form",
+   "full_name": "islam-osama2024/Login-form",
+   "url": "https://github.com/islam-osama2024/Login-form",
+   "pages_url": "https://islam-osama2024.github.io/Login-form/",
+   "description": "My first practice project: a login page built with HTML, CSS, Bootstrap 5, Font Awesome and jQuery.",
+   "language": "CSS",
+   "stars": 0,
+   "created_at": "2024-01-20T19:15:25Z",
+   "pushed_at": "2026-12-12T07:56:26Z",
+   "default_branch": "main",
+   "topics": [
+    "bootstrap-5",
+    "css",
+    "font-awesome",
+    "html",
+    "javascript",
+    "jquery",
+    "login-page",
+    "practice-project"
+   ]
+  },
+  {
+   "name": "Zivo",
+   "full_name": "islam-osama2024/Zivo",
+   "url": "https://github.com/islam-osama2024/Zivo",
+   "pages_url": null,
+   "description": "React 19 + Vite e-commerce demo store: Arabic/English RTL, dark mode, Firebase sign-in, cart, wishlist and checkout.",
+   "language": "JavaScript",
+   "stars": 0,
+   "created_at": "2026-06-19T18:13:25Z",
+   "pushed_at": "2026-12-12T07:39:00Z",
+   "default_branch": "main",
+   "topics": [
+    "dark-mode",
+    "ecommerce",
+    "firebase",
+    "i18next",
+    "javascript",
+    "react",
+    "rtl",
+    "tailwind-css",
+    "vite"
+   ]
+  },
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-11T23:09:43Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
+   ]
+  },
   {
    "name": "Hero-Chicken2016",
    "full_name": "islam-osama2024/Hero-Chicken2016",
@@ -32,26 +97,6 @@
     "restaurant-menu",
     "rtl",
     "whatsapp-ordering"
-   ]
-  },
-  {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-11T13:35:37Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
    ]
   },
   {
@@ -134,28 +179,6 @@
     "html",
     "javascript",
     "social-links"
-   ]
-  },
-  {
-   "name": "Login-form",
-   "full_name": "islam-osama2024/Login-form",
-   "url": "https://github.com/islam-osama2024/Login-form",
-   "pages_url": "https://islam-osama2024.github.io/Login-form/",
-   "description": "My first practice project: a login page built with HTML, CSS, Bootstrap 5, Font Awesome and jQuery.",
-   "language": "CSS",
-   "stars": 0,
-   "created_at": "2024-01-20T19:15:25Z",
-   "pushed_at": "2026-12-09T19:27:10Z",
-   "default_branch": "main",
-   "topics": [
-    "bootstrap-5",
-    "css",
-    "font-awesome",
-    "html",
-    "javascript",
-    "jquery",
-    "login-page",
-    "practice-project"
    ]
   },
   {
@@ -318,32 +341,89 @@
     "nodejs",
     "rest-api"
    ]
-  },
-  {
-   "name": "Zivo",
-   "full_name": "islam-osama2024/Zivo",
-   "url": "https://github.com/islam-osama2024/Zivo",
-   "pages_url": null,
-   "description": "React 19 + Vite e-commerce demo store: Arabic/English RTL, dark mode, Firebase sign-in, cart, wishlist and checkout.",
-   "language": "JavaScript",
-   "stars": 0,
-   "created_at": "2026-06-19T18:13:25Z",
-   "pushed_at": "2026-12-07T16:51:33Z",
-   "default_branch": "main",
-   "topics": [
-    "dark-mode",
-    "ecommerce",
-    "firebase",
-    "i18next",
-    "javascript",
-    "react",
-    "rtl",
-    "tailwind-css",
-    "vite"
-   ]
   }
  ],
  "commits": [
+  {
+   "repo": "Login-form",
+   "sha": "e0736fcb6bf5fc48fdef86bb6b54c0d1b309bc45",
+   "short": "e0736fc",
+   "date": "2026-12-12T07:56:26Z",
+   "subject": "Merge pull request #1 from islam-osama2024/fix/login-form-links",
+   "files": 0,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Login-form/commit/e0736fcb6bf5fc48fdef86bb6b54c0d1b309bc45"
+  },
+  {
+   "repo": "Login-form",
+   "sha": "703de4b9a54268eac07aa267df9acc6b336a61f6",
+   "short": "703de4b",
+   "date": "2026-12-12T07:49:03Z",
+   "subject": "Login-form: عرض التوست ياخد عرض النص بدل ما يتكسر",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Login-form/commit/703de4b9a54268eac07aa267df9acc6b336a61f6"
+  },
+  {
+   "repo": "Login-form",
+   "sha": "367e949b3b02b24951f63d89a83464cb7e3b3fad",
+   "short": "367e949",
+   "date": "2026-12-12T07:47:44Z",
+   "subject": "Login-form: ستايل زرار «قريبًا» والتوست",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Login-form/commit/367e949b3b02b24951f63d89a83464cb7e3b3fad"
+  },
+  {
+   "repo": "Login-form",
+   "sha": "0ae9a7df6e9c4cbf0a7f11ab5583a57d30f48631",
+   "short": "0ae9a7d",
+   "date": "2026-12-12T07:47:13Z",
+   "subject": "Login-form: توست «قريبًا» للروابط والفورم، ومنع إرسال الفورم",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Login-form/commit/0ae9a7df6e9c4cbf0a7f11ab5583a57d30f48631"
+  },
+  {
+   "repo": "Login-form",
+   "sha": "11f3870868c461680a64bf12b580e07b7e52afeb",
+   "short": "11f3870",
+   "date": "2026-12-12T07:46:28Z",
+   "subject": "Login-form: زرار «قريبًا» بدل اللينك الميت + شيل action/method من الفورم",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Login-form/commit/11f3870868c461680a64bf12b580e07b7e52afeb"
+  },
+  {
+   "repo": "Zivo",
+   "sha": "d03a3b8c0ccc6a1bea75ed9cb7f8038242c19128",
+   "short": "d03a3b8",
+   "date": "2026-12-12T07:39:00Z",
+   "subject": "Merge pull request #2 from islam-osama2024/islam-osama2024-patch-1",
+   "files": 0,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Zivo/commit/d03a3b8c0ccc6a1bea75ed9cb7f8038242c19128"
+  },
+  {
+   "repo": "Zivo",
+   "sha": "9863b4fb52761a21250a70b1d0336c30a11faa92",
+   "short": "9863b4f",
+   "date": "2026-12-12T07:33:30Z",
+   "subject": "المتجر: الزائر يشوف المنتجات والأقسام والبراندات والسلة من غير تسجيل دخول",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Zivo/commit/9863b4fb52761a21250a70b1d0336c30a11faa92"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "84a65aeb463ffadae1ebab890454a7e9204b2370",
+   "short": "84a65ae",
+   "date": "2026-12-11T23:09:42Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/84a65aeb463ffadae1ebab890454a7e9204b2370"
+  },
   {
    "repo": "Hero-Chicken2016",
    "sha": "5c046cbf57dcdede634d5fb3b392470def986f5f",

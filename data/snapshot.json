@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T13:28:34.535Z",
+ "generated_at": "2026-12-13T21:12:35.566Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -12,6 +12,28 @@
  },
  "repos": [
   {
+   "name": "Portfolio",
+   "full_name": "islam-osama2024/Portfolio",
+   "url": "https://github.com/islam-osama2024/Portfolio",
+   "pages_url": "https://islam-osama2024.github.io/Portfolio/",
+   "description": "Personal portfolio of a front-end developer: projects with live demos, skills and contact",
+   "language": "CSS",
+   "stars": 0,
+   "created_at": "2025-05-03T16:13:37Z",
+   "pushed_at": "2026-12-13T21:00:29Z",
+   "default_branch": "main",
+   "topics": [
+    "css",
+    "frontend",
+    "github-pages",
+    "html",
+    "javascript",
+    "personal-website",
+    "portfolio",
+    "responsive-design"
+   ]
+  },
+  {
    "name": "Hero-Chicken2016",
    "full_name": "islam-osama2024/Hero-Chicken2016",
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
@@ -20,7 +42,7 @@
    "language": "JavaScript",
    "stars": 1,
    "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-13T12:52:55Z",
+   "pushed_at": "2026-12-13T19:49:44Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -32,6 +54,26 @@
     "restaurant-menu",
     "rtl",
     "whatsapp-ordering"
+   ]
+  },
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-13T13:28:41Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
    ]
   },
   {
@@ -100,26 +142,6 @@
    ]
   },
   {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-12T21:54:40Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
-   ]
-  },
-  {
    "name": "Login-form",
    "full_name": "islam-osama2024/Login-form",
    "url": "https://github.com/islam-osama2024/Login-form",
@@ -139,28 +161,6 @@
     "jquery",
     "login-page",
     "practice-project"
-   ]
-  },
-  {
-   "name": "Portfolio",
-   "full_name": "islam-osama2024/Portfolio",
-   "url": "https://github.com/islam-osama2024/Portfolio",
-   "pages_url": "https://islam-osama2024.github.io/Portfolio/",
-   "description": "Personal portfolio of a front-end developer: projects with live demos, skills and contact",
-   "language": "HTML",
-   "stars": 0,
-   "created_at": "2025-05-03T16:13:37Z",
-   "pushed_at": "2026-12-10T10:53:37Z",
-   "default_branch": "main",
-   "topics": [
-    "css",
-    "frontend",
-    "github-pages",
-    "html",
-    "javascript",
-    "personal-website",
-    "portfolio",
-    "responsive-design"
    ]
   },
   {
@@ -344,6 +344,176 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Portfolio",
+   "sha": "672d38b3a980e95ca69fd19162331d704ec6ca11",
+   "short": "672d38b",
+   "date": "2026-12-13T21:00:28Z",
+   "subject": "Move share button into mobile top controls",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/672d38b3a980e95ca69fd19162331d704ec6ca11"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "858318420ee006f195c9520baaabcde409760c29",
+   "short": "8583184",
+   "date": "2026-12-13T20:18:37Z",
+   "subject": "Remove the stray nested workflow file",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/858318420ee006f195c9520baaabcde409760c29"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "8b9927821891382a4d8124e1074af3248c27f459",
+   "short": "8b99278",
+   "date": "2026-12-13T20:18:12Z",
+   "subject": "Remove the one-off cover workflow",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/8b9927821891382a4d8124e1074af3248c27f459"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "d9b478712ac96afa66463fe20a7bcf9b14f8642e",
+   "short": "d9b4787",
+   "date": "2026-12-13T20:16:06Z",
+   "subject": "Regenerate the link-preview cover with the Eslam spelling",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/d9b478712ac96afa66463fe20a7bcf9b14f8642e"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "8fad287b69ff01b9e383a8b8718cd8b51ead9451",
+   "short": "8fad287",
+   "date": "2026-12-13T20:14:37Z",
+   "subject": "Add a one-off workflow to set the new link-preview cover",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/8fad287b69ff01b9e383a8b8718cd8b51ead9451"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "2fd7ee2dcf3b78ed09c8b17b37dd767a851c5413",
+   "short": "2fd7ee2",
+   "date": "2026-12-13T20:13:52Z",
+   "subject": "Add a one-off workflow to set the new link-preview cover",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/2fd7ee2dcf3b78ed09c8b17b37dd767a851c5413"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "e30912778a5bc971143ae46fd0e68d3abae1bd59",
+   "short": "e309127",
+   "date": "2026-12-13T20:13:16Z",
+   "subject": "Add cover.b64 (temporary, for the one-off cover workflow)",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/e30912778a5bc971143ae46fd0e68d3abae1bd59"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "f808edf073ecdb6f15b9f9036fbc2a9328fdff1a",
+   "short": "f808edf",
+   "date": "2026-12-13T20:10:02Z",
+   "subject": "Spell the name Eslam in the LICENSE",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/f808edf073ecdb6f15b9f9036fbc2a9328fdff1a"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "eb79a1b22a02bf8eba884193c602d71aebb15bde",
+   "short": "eb79a1b",
+   "date": "2026-12-13T20:02:26Z",
+   "subject": "Merge pull request #1 from islam-osama2024/feature/request-share",
+   "files": 0,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/eb79a1b22a02bf8eba884193c602d71aebb15bde"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "836a6f6ce6dc9ddcb506d73422c97370b3471154",
+   "short": "836a6f6",
+   "date": "2026-12-13T20:00:07Z",
+   "subject": "Spell the name Eslam in the README",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/836a6f6ce6dc9ddcb506d73422c97370b3471154"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "d1fed03977842a009d84dbaa02113821284f900e",
+   "short": "d1fed03",
+   "date": "2026-12-13T19:49:44Z",
+   "subject": "تعديل أسعار الفرخة الكاملة المتبلة: تركي 200، يوناني 210، مكسيكي 200 (#18)",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d1fed03977842a009d84dbaa02113821284f900e"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "f7349100ccf06ed52b9c98efdbd8918c8bd57077",
+   "short": "f734910",
+   "date": "2026-12-13T19:49:32Z",
+   "subject": "Use the Eslam spelling in the share text",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/f7349100ccf06ed52b9c98efdbd8918c8bd57077"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "ba034a3cb2475f2dff8ab8cc1acaab77f53bfa81",
+   "short": "ba034a3",
+   "date": "2026-12-13T19:48:41Z",
+   "subject": "Spell the name Eslam across the page (title, meta, brand, hero, footer, alt)",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/ba034a3cb2475f2dff8ab8cc1acaab77f53bfa81"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "a11c523ec16d24bf3c05b42555f3006d03fcf346",
+   "short": "a11c523",
+   "date": "2026-12-13T19:42:36Z",
+   "subject": "Style the header buttons, request form and success state",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/a11c523ec16d24bf3c05b42555f3006d03fcf346"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "3ed85f8239a25f31a4001333f9e8eaf32f4a3ce5",
+   "short": "3ed85f8",
+   "date": "2026-12-13T19:41:19Z",
+   "subject": "Add header buttons and the request-a-project form to index.html",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/3ed85f8239a25f31a4001333f9e8eaf32f4a3ce5"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "cc6539c31f0b7bb2c161af93a39e19282d37a8c7",
+   "short": "cc6539c",
+   "date": "2026-12-13T19:40:25Z",
+   "subject": "Add site-extras.js: request-a-project form + share button",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/cc6539c31f0b7bb2c161af93a39e19282d37a8c7"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "d53fd0c17c44794af3f0212f38cb84bdaef54638",
+   "short": "d53fd0c",
+   "date": "2026-12-13T13:28:39Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/d53fd0c17c44794af3f0212f38cb84bdaef54638"
+  },
   {
    "repo": "Hero-Chicken2016",
    "sha": "3e8f85f43074066f4b181fec790fccc037343ac3",
@@ -2455,16 +2625,6 @@
    "url": "https://github.com/islam-osama2024/Projects-Board/commit/2f889e0e46fcf38c7713b21a29e5d301aec263ba"
   },
   {
-   "repo": "Hero-Chicken2016",
-   "sha": "d61a932402fdc39a5dae783a66d78a6451cb6f8a",
-   "short": "d61a932",
-   "date": "2026-12-06T14:20:15Z",
-   "subject": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
-  },
-  {
    "repo": "Portfolio",
    "sha": "414005b8cea54bd579fcb3f1c1e3270c27b14fe6",
    "short": "414005b",
@@ -2473,6 +2633,16 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "d61a932402fdc39a5dae783a66d78a6451cb6f8a",
+   "short": "d61a932",
+   "date": "2026-12-06T14:20:15Z",
+   "subject": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
   },
   {
    "repo": "Hero-Chicken2016",
@@ -4103,16 +4273,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/8ed98a0fa39c84739c759c000187e9faa82ad3bb"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "8cad74df143362d13b624869b714a883f08e852f",
-   "short": "8cad74d",
-   "date": "2026-11-29T13:29:51Z",
-   "subject": "الوضع الليلي: الفوتر وخريطة الفوتر بألوان غامقة",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/8cad74df143362d13b624869b714a883f08e852f"
   },
   {
    "repo": "Portfolio",

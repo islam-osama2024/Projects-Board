@@ -16,6 +16,244 @@
  },
  "entries": [
   {
+   "id": "c-672d38b",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T21:00:28Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Move share button into mobile top controls",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/672d38b3a980e95ca69fd19162331d704ec6ca11"
+   ]
+  },
+  {
+   "id": "c-8583184",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T20:18:37Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Remove the stray nested workflow file",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/858318420ee006f195c9520baaabcde409760c29"
+   ]
+  },
+  {
+   "id": "c-8b99278",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T20:18:12Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Remove the one-off cover workflow",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/8b9927821891382a4d8124e1074af3248c27f459"
+   ]
+  },
+  {
+   "id": "c-d9b4787",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T20:16:06Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Regenerate the link-preview cover with the Eslam spelling",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/d9b478712ac96afa66463fe20a7bcf9b14f8642e"
+   ]
+  },
+  {
+   "id": "c-8fad287",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T20:14:37Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Add a one-off workflow to set the new link-preview cover",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/8fad287b69ff01b9e383a8b8718cd8b51ead9451"
+   ]
+  },
+  {
+   "id": "c-2fd7ee2",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T20:13:52Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Add a one-off workflow to set the new link-preview cover",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/2fd7ee2dcf3b78ed09c8b17b37dd767a851c5413"
+   ]
+  },
+  {
+   "id": "c-e309127",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T20:13:16Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Add cover.b64 (temporary, for the one-off cover workflow)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/e30912778a5bc971143ae46fd0e68d3abae1bd59"
+   ]
+  },
+  {
+   "id": "c-f808edf",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T20:10:02Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Spell the name Eslam in the LICENSE",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/f808edf073ecdb6f15b9f9036fbc2a9328fdff1a"
+   ]
+  },
+  {
+   "id": "c-eb79a1b",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T20:02:26Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Merge pull request #1 from islam-osama2024/feature/request-share",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/eb79a1b22a02bf8eba884193c602d71aebb15bde"
+   ]
+  },
+  {
+   "id": "c-836a6f6",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T20:00:07Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Spell the name Eslam in the README",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/836a6f6ce6dc9ddcb506d73422c97370b3471154"
+   ]
+  },
+  {
+   "id": "c-d1fed03",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T19:49:44Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "تعديل أسعار الفرخة الكاملة المتبلة: تركي 200، يوناني 210، مكسيكي 200 (#18)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d1fed03977842a009d84dbaa02113821284f900e"
+   ]
+  },
+  {
+   "id": "c-f734910",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T19:49:32Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Use the Eslam spelling in the share text",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/f7349100ccf06ed52b9c98efdbd8918c8bd57077"
+   ]
+  },
+  {
+   "id": "c-ba034a3",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T19:48:41Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Spell the name Eslam across the page (title, meta, brand, hero, footer, alt)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/ba034a3cb2475f2dff8ab8cc1acaab77f53bfa81"
+   ]
+  },
+  {
+   "id": "c-a11c523",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T19:42:36Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Style the header buttons, request form and success state",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/a11c523ec16d24bf3c05b42555f3006d03fcf346"
+   ]
+  },
+  {
+   "id": "c-3ed85f8",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T19:41:19Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Add header buttons and the request-a-project form to index.html",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/3ed85f8239a25f31a4001333f9e8eaf32f4a3ce5"
+   ]
+  },
+  {
+   "id": "c-cc6539c",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T19:40:25Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Add site-extras.js: request-a-project form + share button",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/cc6539c31f0b7bb2c161af93a39e19282d37a8c7"
+   ]
+  },
+  {
+   "id": "c-d53fd0c",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T13:28:39Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/d53fd0c17c44794af3f0212f38cb84bdaef54638"
+   ]
+  },
+  {
    "id": "c-3e8f85f",
    "date": "2026-12-13",
    "ts": "2026-12-13T12:52:54Z",
@@ -2970,20 +3208,6 @@
    ]
   },
   {
-   "id": "c-d61a932",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T14:20:15Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
-   ]
-  },
-  {
    "id": "c-414005b",
    "date": "2026-12-06",
    "ts": "2026-12-06T14:20:15Z",
@@ -2995,6 +3219,20 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
+   ]
+  },
+  {
+   "id": "c-d61a932",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T14:20:15Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
    ]
   },
   {
@@ -5277,20 +5515,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Hero-Chicken2016/commit/8ed98a0fa39c84739c759c000187e9faa82ad3bb"
-   ]
-  },
-  {
-   "id": "c-8cad74d",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T13:29:51Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "الوضع الليلي: الفوتر وخريطة الفوتر بألوان غامقة",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/8cad74df143362d13b624869b714a883f08e852f"
    ]
   },
   {

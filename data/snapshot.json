@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-12T21:54:29.049Z",
+ "generated_at": "2026-12-13T13:28:34.535Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -12,6 +12,94 @@
  },
  "repos": [
   {
+   "name": "Hero-Chicken2016",
+   "full_name": "islam-osama2024/Hero-Chicken2016",
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
+   "pages_url": "https://islam-osama2024.github.io/Hero-Chicken2016/",
+   "description": "Arabic/English online menu with WhatsApp ordering for a fresh chicken shop in Banha, Egypt",
+   "language": "JavaScript",
+   "stars": 1,
+   "created_at": "2026-11-08T22:55:45Z",
+   "pushed_at": "2026-12-13T12:52:55Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "css",
+    "github-pages",
+    "html",
+    "javascript",
+    "pwa",
+    "restaurant-menu",
+    "rtl",
+    "whatsapp-ordering"
+   ]
+  },
+  {
+   "name": "mizan",
+   "full_name": "islam-osama2024/mizan",
+   "url": "https://github.com/islam-osama2024/mizan",
+   "pages_url": "https://islam-osama2024.github.io/mizan/",
+   "description": "Mizan | ميزان: employee salaries and advances app. Arabic/English, PWA, offline, optional Firebase sync.",
+   "language": "JavaScript",
+   "stars": 0,
+   "created_at": "2026-11-28T18:58:07Z",
+   "pushed_at": "2026-12-13T12:52:38Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "firebase",
+    "offline",
+    "payroll",
+    "pwa",
+    "react",
+    "rtl",
+    "vite"
+   ]
+  },
+  {
+   "name": "Zivo",
+   "full_name": "islam-osama2024/Zivo",
+   "url": "https://github.com/islam-osama2024/Zivo",
+   "pages_url": null,
+   "description": "React 19 + Vite e-commerce demo store: Arabic/English RTL, dark mode, Firebase sign-in, cart, wishlist and checkout.",
+   "language": "JavaScript",
+   "stars": 0,
+   "created_at": "2026-06-19T18:13:25Z",
+   "pushed_at": "2026-12-13T12:52:00Z",
+   "default_branch": "main",
+   "topics": [
+    "dark-mode",
+    "ecommerce",
+    "firebase",
+    "i18next",
+    "javascript",
+    "react",
+    "rtl",
+    "tailwind-css",
+    "vite"
+   ]
+  },
+  {
+   "name": "RESTAURANT",
+   "full_name": "islam-osama2024/RESTAURANT",
+   "url": "https://github.com/islam-osama2024/RESTAURANT",
+   "pages_url": "https://islam-osama2024.github.io/RESTAURANT/",
+   "description": "Saveur — a French restaurant concept site with menu, table reservation, gallery and contact sections. HTML, CSS and JavaScript.",
+   "language": "CSS",
+   "stars": 0,
+   "created_at": "2025-05-03T09:35:30Z",
+   "pushed_at": "2026-12-13T12:51:19Z",
+   "default_branch": "main",
+   "topics": [
+    "css",
+    "french-cuisine",
+    "html",
+    "javascript",
+    "practice-project",
+    "restaurant"
+   ]
+  },
+  {
    "name": "Projects-Board",
    "full_name": "islam-osama2024/Projects-Board",
    "url": "https://github.com/islam-osama2024/Projects-Board",
@@ -20,7 +108,7 @@
    "language": "TypeScript",
    "stars": 0,
    "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-12T13:29:16Z",
+   "pushed_at": "2026-12-12T21:54:40Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -51,74 +139,6 @@
     "jquery",
     "login-page",
     "practice-project"
-   ]
-  },
-  {
-   "name": "Zivo",
-   "full_name": "islam-osama2024/Zivo",
-   "url": "https://github.com/islam-osama2024/Zivo",
-   "pages_url": null,
-   "description": "React 19 + Vite e-commerce demo store: Arabic/English RTL, dark mode, Firebase sign-in, cart, wishlist and checkout.",
-   "language": "JavaScript",
-   "stars": 0,
-   "created_at": "2026-06-19T18:13:25Z",
-   "pushed_at": "2026-12-12T07:39:00Z",
-   "default_branch": "main",
-   "topics": [
-    "dark-mode",
-    "ecommerce",
-    "firebase",
-    "i18next",
-    "javascript",
-    "react",
-    "rtl",
-    "tailwind-css",
-    "vite"
-   ]
-  },
-  {
-   "name": "Hero-Chicken2016",
-   "full_name": "islam-osama2024/Hero-Chicken2016",
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
-   "pages_url": "https://islam-osama2024.github.io/Hero-Chicken2016/",
-   "description": "Arabic/English online menu with WhatsApp ordering for a fresh chicken shop in Banha, Egypt",
-   "language": "JavaScript",
-   "stars": 1,
-   "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-11T15:26:05Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "css",
-    "github-pages",
-    "html",
-    "javascript",
-    "pwa",
-    "restaurant-menu",
-    "rtl",
-    "whatsapp-ordering"
-   ]
-  },
-  {
-   "name": "mizan",
-   "full_name": "islam-osama2024/mizan",
-   "url": "https://github.com/islam-osama2024/mizan",
-   "pages_url": "https://islam-osama2024.github.io/mizan/",
-   "description": "Mizan | ميزان: employee salaries and advances app. Arabic/English, PWA, offline, optional Firebase sync.",
-   "language": "JavaScript",
-   "stars": 0,
-   "created_at": "2026-11-28T18:58:07Z",
-   "pushed_at": "2026-12-11T10:38:13Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "firebase",
-    "offline",
-    "payroll",
-    "pwa",
-    "react",
-    "rtl",
-    "vite"
    ]
   },
   {
@@ -179,26 +199,6 @@
     "html",
     "javascript",
     "social-links"
-   ]
-  },
-  {
-   "name": "RESTAURANT",
-   "full_name": "islam-osama2024/RESTAURANT",
-   "url": "https://github.com/islam-osama2024/RESTAURANT",
-   "pages_url": "https://islam-osama2024.github.io/RESTAURANT/",
-   "description": "Saveur — a French restaurant concept site with menu, table reservation, gallery and contact sections. HTML, CSS and JavaScript.",
-   "language": "CSS",
-   "stars": 0,
-   "created_at": "2025-05-03T09:35:30Z",
-   "pushed_at": "2026-12-09T19:12:03Z",
-   "default_branch": "main",
-   "topics": [
-    "css",
-    "french-cuisine",
-    "html",
-    "javascript",
-    "practice-project",
-    "restaurant"
    ]
   },
   {
@@ -344,6 +344,66 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "3e8f85f43074066f4b181fec790fccc037343ac3",
+   "short": "3e8f85f",
+   "date": "2026-12-13T12:52:54Z",
+   "subject": "Hero Chicken: decode product images off the main thread (decoding=async)",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3e8f85f43074066f4b181fec790fccc037343ac3"
+  },
+  {
+   "repo": "mizan",
+   "sha": "5455f7c5fa3dbb8a20f7c76f5cb670b47fade936",
+   "short": "5455f7c",
+   "date": "2026-12-13T12:52:37Z",
+   "subject": "Mizan: a fuller page description for search and link previews",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/5455f7c5fa3dbb8a20f7c76f5cb670b47fade936"
+  },
+  {
+   "repo": "mizan",
+   "sha": "9e6e48bc7e360f690bc966c8cb65f7234358a638",
+   "short": "9e6e48b",
+   "date": "2026-12-13T12:52:22Z",
+   "subject": "Mizan: the app name is the page h1 for screen readers and search",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/9e6e48bc7e360f690bc966c8cb65f7234358a638"
+  },
+  {
+   "repo": "Zivo",
+   "sha": "22509c20a174c8b5a1d7de114e99d5346bf69b7e",
+   "short": "22509c2",
+   "date": "2026-12-13T12:52:00Z",
+   "subject": "Zivo: the hero title is the page h1 on the first slide, same classes",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Zivo/commit/22509c20a174c8b5a1d7de114e99d5346bf69b7e"
+  },
+  {
+   "repo": "RESTAURANT",
+   "sha": "484f354a06af2a6df9f3edee8d2823a24ccf7844",
+   "short": "484f354",
+   "date": "2026-12-13T12:51:18Z",
+   "subject": "Saveur: canonical link, Twitter card, og:image on the site's own domain",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/RESTAURANT/commit/484f354a06af2a6df9f3edee8d2823a24ccf7844"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "ae2baf90bba277247255e8b2137fc76a28dc8264",
+   "short": "ae2baf9",
+   "date": "2026-12-12T21:54:39Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/ae2baf90bba277247255e8b2137fc76a28dc8264"
+  },
   {
    "repo": "Projects-Board",
    "sha": "b22cfc1dadbf5231883cdd20324f9d58793c1d38",
@@ -4253,16 +4313,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/mizan/commit/b815a86d574634d63d4415b38ae97a9e42206e65"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "3d00cee3f79792ef5135734c775ceedb9daf43f9",
-   "short": "3d00cee",
-   "date": "2026-11-28T19:06:45Z",
-   "subject": "Delete css/3-dark.css",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3d00cee3f79792ef5135734c775ceedb9daf43f9"
   },
   {
    "repo": "mizan",

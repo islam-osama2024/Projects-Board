@@ -16,6 +16,90 @@
  },
  "entries": [
   {
+   "id": "c-3e8f85f",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T12:52:54Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "Hero Chicken: decode product images off the main thread (decoding=async)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3e8f85f43074066f4b181fec790fccc037343ac3"
+   ]
+  },
+  {
+   "id": "c-5455f7c",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T12:52:37Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "Mizan: a fuller page description for search and link previews",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/5455f7c5fa3dbb8a20f7c76f5cb670b47fade936"
+   ]
+  },
+  {
+   "id": "c-9e6e48b",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T12:52:22Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "Mizan: the app name is the page h1 for screen readers and search",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/9e6e48bc7e360f690bc966c8cb65f7234358a638"
+   ]
+  },
+  {
+   "id": "c-22509c2",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T12:52:00Z",
+   "project": "Zivo",
+   "project_kind": "repo",
+   "text": "Zivo: the hero title is the page h1 on the first slide, same classes",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Zivo/commit/22509c20a174c8b5a1d7de114e99d5346bf69b7e"
+   ]
+  },
+  {
+   "id": "c-484f354",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T12:51:18Z",
+   "project": "RESTAURANT",
+   "project_kind": "repo",
+   "text": "Saveur: canonical link, Twitter card, og:image on the site's own domain",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/RESTAURANT/commit/484f354a06af2a6df9f3edee8d2823a24ccf7844"
+   ]
+  },
+  {
+   "id": "c-ae2baf9",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T21:54:39Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/ae2baf90bba277247255e8b2137fc76a28dc8264"
+   ]
+  },
+  {
    "id": "c-b22cfc1",
    "date": "2026-12-12",
    "ts": "2026-12-12T13:29:15Z",
@@ -5487,20 +5571,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/mizan/commit/b815a86d574634d63d4415b38ae97a9e42206e65"
-   ]
-  },
-  {
-   "id": "c-3d00cee",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T19:06:45Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Delete css/3-dark.css",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3d00cee3f79792ef5135734c775ceedb9daf43f9"
    ]
   },
   {

@@ -20,9 +20,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      # No package-lock.json in this repo, so npm ci cannot be used yet.
+          cache: npm
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        run: npm ci
       - name: Build TypeScript
         run: npm run build
       - name: Fail if committed dist/ is out of date

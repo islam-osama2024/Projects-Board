@@ -1,0 +1,36 @@
+name: Verify dist matches src
+
+on:
+  pull_request:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-dist-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      # No package-lock.json in this repo, so npm ci cannot be used yet.
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Build TypeScript
+        run: npm run build
+      - name: Fail if committed dist/ is out of date
+        run: |
+          if [ -n "$(git status --porcelain -- dist/)" ]; then
+            echo "::error::dist/ does not match src/. Run 'npm run build' locally and commit the updated dist/."
+            git diff -- dist/
+            git status --short -- dist/
+            exit 1
+          fi
+          echo "dist/ matches src/."

@@ -16,6 +16,62 @@
  },
  "entries": [
   {
+   "id": "c-cc127cb",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T07:56:13Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "CI: إصلاح فشل تحديث البيانات باستخدام GITHUB_TOKEN (#3)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/cc127cb9cb15db51cf99d4f50d740518cda3327d"
+   ]
+  },
+  {
+   "id": "c-1059f13",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T21:58:46Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "CI: تنظيف dist قبل البناء وإضافة package-lock.json (#2)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/1059f13da9110e922f852537e0e67fb0ae32fbf0"
+   ]
+  },
+  {
+   "id": "c-ae540db",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T15:59:35Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "CI: verify committed dist matches src (#1)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/ae540db667021226b338e6385490b0bd639d8ccf"
+   ]
+  },
+  {
+   "id": "c-9441903",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T13:29:01Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/9441903888f019d12b38a8aed3bbdea22163e743"
+   ]
+  },
+  {
    "id": "c-3a4b972",
    "date": "2026-12-13",
    "ts": "2026-12-13T21:12:42Z",

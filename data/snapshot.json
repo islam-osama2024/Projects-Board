@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T13:28:52.002Z",
+ "generated_at": "2026-12-15T07:57:25.186Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -20,7 +20,7 @@
    "language": "TypeScript",
    "stars": 0,
    "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-13T21:12:43Z",
+   "pushed_at": "2026-12-15T07:56:13Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -344,6 +344,46 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Projects-Board",
+   "sha": "cc127cb9cb15db51cf99d4f50d740518cda3327d",
+   "short": "cc127cb",
+   "date": "2026-12-15T07:56:13Z",
+   "subject": "CI: إصلاح فشل تحديث البيانات باستخدام GITHUB_TOKEN (#3)",
+   "files": 3,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/cc127cb9cb15db51cf99d4f50d740518cda3327d"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "1059f13da9110e922f852537e0e67fb0ae32fbf0",
+   "short": "1059f13",
+   "date": "2026-12-14T21:58:46Z",
+   "subject": "CI: تنظيف dist قبل البناء وإضافة package-lock.json (#2)",
+   "files": 3,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/1059f13da9110e922f852537e0e67fb0ae32fbf0"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "ae540db667021226b338e6385490b0bd639d8ccf",
+   "short": "ae540db",
+   "date": "2026-12-14T15:59:35Z",
+   "subject": "CI: verify committed dist matches src (#1)",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/ae540db667021226b338e6385490b0bd639d8ccf"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "9441903888f019d12b38a8aed3bbdea22163e743",
+   "short": "9441903",
+   "date": "2026-12-14T13:29:01Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/9441903888f019d12b38a8aed3bbdea22163e743"
+  },
   {
    "repo": "Projects-Board",
    "sha": "3a4b9720c05569bf7e8e58cc9a5e51bed89b466c",

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T07:57:25.186Z",
+ "generated_at": "2026-12-15T13:31:56.341Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -12,26 +12,6 @@
  },
  "repos": [
   {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-15T07:56:13Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
-   ]
-  },
-  {
    "name": "Portfolio",
    "full_name": "islam-osama2024/Portfolio",
    "url": "https://github.com/islam-osama2024/Portfolio",
@@ -40,7 +20,7 @@
    "language": "CSS",
    "stars": 0,
    "created_at": "2025-05-03T16:13:37Z",
-   "pushed_at": "2026-12-13T21:00:29Z",
+   "pushed_at": "2026-12-15T09:38:11Z",
    "default_branch": "main",
    "topics": [
     "css",
@@ -51,6 +31,26 @@
     "personal-website",
     "portfolio",
     "responsive-design"
+   ]
+  },
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-15T08:18:49Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
    ]
   },
   {
@@ -344,6 +344,46 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Portfolio",
+   "sha": "c03b5313cbe8553d08a5357df34660df3c6743d5",
+   "short": "c03b531",
+   "date": "2026-12-15T09:38:11Z",
+   "subject": "Merge pull request #2 from islam-osama2024/feature/fcc-certification",
+   "files": 0,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/c03b5313cbe8553d08a5357df34660df3c6743d5"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "567f2bf1a7d8a9217d9be5e306182a4fb229d76b",
+   "short": "567f2bf",
+   "date": "2026-12-15T09:28:46Z",
+   "subject": "Add freeCodeCamp Front-End Development Libraries certification to the About section",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/567f2bf1a7d8a9217d9be5e306182a4fb229d76b"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "bad1fe3bd811e7c669404d16767eb1a71f3f4728",
+   "short": "bad1fe3",
+   "date": "2026-12-15T08:18:49Z",
+   "subject": "CI: bump actions to v5 (#4)",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/bad1fe3bd811e7c669404d16767eb1a71f3f4728"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "faba58e906e6151053a75bb8517b2c4b23a934c6",
+   "short": "faba58e",
+   "date": "2026-12-15T07:57:34Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/faba58e906e6151053a75bb8517b2c4b23a934c6"
+  },
   {
    "repo": "Projects-Board",
    "sha": "cc127cb9cb15db51cf99d4f50d740518cda3327d",

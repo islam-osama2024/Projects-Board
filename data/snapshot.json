@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T13:29:08.398Z",
+ "generated_at": "2026-12-16T16:57:07.705Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -11,6 +11,48 @@
   "public_repos": 16
  },
  "repos": [
+  {
+   "name": "mizan",
+   "full_name": "islam-osama2024/mizan",
+   "url": "https://github.com/islam-osama2024/mizan",
+   "pages_url": "https://islam-osama2024.github.io/mizan/",
+   "description": "Mizan | ميزان: employee salaries and advances app. Arabic/English, PWA, offline, optional Firebase sync.",
+   "language": "JavaScript",
+   "stars": 0,
+   "created_at": "2026-11-28T18:58:07Z",
+   "pushed_at": "2026-12-16T16:33:12Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "firebase",
+    "offline",
+    "payroll",
+    "pwa",
+    "react",
+    "rtl",
+    "vite"
+   ]
+  },
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-16T13:29:16Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
+   ]
+  },
   {
    "name": "Portfolio",
    "full_name": "islam-osama2024/Portfolio",
@@ -54,48 +96,6 @@
     "restaurant-menu",
     "rtl",
     "whatsapp-ordering"
-   ]
-  },
-  {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-16T02:08:06Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
-   ]
-  },
-  {
-   "name": "mizan",
-   "full_name": "islam-osama2024/mizan",
-   "url": "https://github.com/islam-osama2024/mizan",
-   "pages_url": "https://islam-osama2024.github.io/mizan/",
-   "description": "Mizan | ميزان: employee salaries and advances app. Arabic/English, PWA, offline, optional Firebase sync.",
-   "language": "JavaScript",
-   "stars": 0,
-   "created_at": "2026-11-28T18:58:07Z",
-   "pushed_at": "2026-12-13T12:52:38Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "firebase",
-    "offline",
-    "payroll",
-    "pwa",
-    "react",
-    "rtl",
-    "vite"
    ]
   },
   {
@@ -344,6 +344,56 @@
   }
  ],
  "commits": [
+  {
+   "repo": "mizan",
+   "sha": "6de04b3e1bbec358ad1542b334dcbabfaa0f67b6",
+   "short": "6de04b3",
+   "date": "2026-12-16T16:33:11Z",
+   "subject": "ميزان: تنبيه حضور واسم محل وError Boundary وإصلاحات مراجعة (#6)",
+   "files": 8,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/6de04b3e1bbec358ad1542b334dcbabfaa0f67b6"
+  },
+  {
+   "repo": "mizan",
+   "sha": "cd8bbcc07217fc41b8c486e02193e548a4bf7eb6",
+   "short": "cd8bbcc",
+   "date": "2026-12-16T16:20:29Z",
+   "subject": "ميزان: تحقق استيراد وحذف ناعم وتطهير سحابة وسجل تدقيق (#5)",
+   "files": 8,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/cd8bbcc07217fc41b8c486e02193e548a4bf7eb6"
+  },
+  {
+   "repo": "mizan",
+   "sha": "d954c5cd7a3acb68413e09957e550af5a7ba9d6e",
+   "short": "d954c5c",
+   "date": "2026-12-16T15:53:08Z",
+   "subject": "ميزان: تقسيط السلفة وسقف غياب فبراير وتاريخ سريان المرتب (#4)",
+   "files": 6,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/d954c5cd7a3acb68413e09957e550af5a7ba9d6e"
+  },
+  {
+   "repo": "mizan",
+   "sha": "2640bdcb4fd66f78346e59e7ae9321e16fe3360c",
+   "short": "2640bdc",
+   "date": "2026-12-16T15:27:38Z",
+   "subject": "إصلاحات مراجعة ميزان الخمسة: تناسب مرتب وCSV وإجازة يومية وترحيل سلفة ونسخة داخلية (#3)",
+   "files": 6,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/2640bdcb4fd66f78346e59e7ae9321e16fe3360c"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "3a636efea83911e8954300d00c0c5f8b051d9a07",
+   "short": "3a636ef",
+   "date": "2026-12-16T13:29:15Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/3a636efea83911e8954300d00c0c5f8b051d9a07"
+  },
   {
    "repo": "Portfolio",
    "sha": "e23ce08cdc29f95f7e600185b8da8eb154d7f1d0",

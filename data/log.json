@@ -16,6 +16,76 @@
  },
  "entries": [
   {
+   "id": "c-6de04b3",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T16:33:11Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: تنبيه حضور واسم محل وError Boundary وإصلاحات مراجعة (#6)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/6de04b3e1bbec358ad1542b334dcbabfaa0f67b6"
+   ]
+  },
+  {
+   "id": "c-cd8bbcc",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T16:20:29Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: تحقق استيراد وحذف ناعم وتطهير سحابة وسجل تدقيق (#5)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/cd8bbcc07217fc41b8c486e02193e548a4bf7eb6"
+   ]
+  },
+  {
+   "id": "c-d954c5c",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T15:53:08Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: تقسيط السلفة وسقف غياب فبراير وتاريخ سريان المرتب (#4)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/d954c5cd7a3acb68413e09957e550af5a7ba9d6e"
+   ]
+  },
+  {
+   "id": "c-2640bdc",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T15:27:38Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "إصلاحات مراجعة ميزان الخمسة: تناسب مرتب وCSV وإجازة يومية وترحيل سلفة ونسخة داخلية (#3)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/2640bdcb4fd66f78346e59e7ae9321e16fe3360c"
+   ]
+  },
+  {
+   "id": "c-3a636ef",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T13:29:15Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/3a636efea83911e8954300d00c0c5f8b051d9a07"
+   ]
+  },
+  {
    "id": "c-e23ce08",
    "date": "2026-12-16",
    "ts": "2026-12-16T10:38:50Z",

@@ -16,6 +16,90 @@
  },
  "entries": [
   {
+   "id": "c-e23ce08",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T10:38:50Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "جملة ترتيب المشاريع + لينك صفحة فيسبوك",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/e23ce08cdc29f95f7e600185b8da8eb154d7f1d0"
+   ]
+  },
+  {
+   "id": "c-7d9f39d",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T10:01:11Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "سلة الطلب: الرقم جنب الصنف إجمالي السطر، وسعر الكيلو تحت الاسم (#21)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/7d9f39ddeb03c40a5db093d7348e61549265b10a"
+   ]
+  },
+  {
+   "id": "c-346e7f9",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:56:09Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "سلة الطلب: الكمية جوه زرار − و+ والاستيبر محاذي لاسم الصنف (#20)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/346e7f93be82c683a10bfa0190ddd0eba1e2c183"
+   ]
+  },
+  {
+   "id": "c-f4608d6",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:54:03Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "تحسين البورتفوليو: CSS وأتيليه وترتيب المشاريع والأداء (#3)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/f4608d627e74fb2649ada2cff8055cee3124edb2"
+   ]
+  },
+  {
+   "id": "c-c4aef1f",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:49:17Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "التوصيل: يبدأ من ٣٠ جنيه حسب المسافة + توصيل مجاني فعلي فوق 1000 جنيه (#19)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/c4aef1f27e096da8a5b2cc0bf78a8c4e9deb5895"
+   ]
+  },
+  {
+   "id": "c-738a058",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T02:08:05Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/738a058a63a323bba0bbe3c26073036126c54c05"
+   ]
+  },
+  {
    "id": "c-a938f3c",
    "date": "2026-12-15",
    "ts": "2026-12-15T13:32:03Z",
@@ -5476,20 +5560,6 @@
    ]
   },
   {
-   "id": "c-3ef9a14",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T20:04:21Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "عرض التوصيل المجاني: التنسيق",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3ef9a1464dfec36bf3e3abfb123cfdd6f4f78fad"
-   ]
-  },
-  {
    "id": "c-969e7cf",
    "date": "2026-11-29",
    "ts": "2026-11-29T19:23:43Z",
@@ -5627,34 +5697,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/mizan/commit/24042ac16023800a3cf415826fc8f52c9a70c3f2"
-   ]
-  },
-  {
-   "id": "c-1c73ec6",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T13:35:13Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "الوضع الليلي: تخفيف خريطة الفوتر أكتر",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/1c73ec672b82fa298fbd6ea75233c704b232e22c"
-   ]
-  },
-  {
-   "id": "c-8ed98a0",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T13:32:53Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "الوضع الليلي: تخفيف ألوان خريطة الفوتر بدل عكسها",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/8ed98a0fa39c84739c759c000187e9faa82ad3bb"
    ]
   },
   {

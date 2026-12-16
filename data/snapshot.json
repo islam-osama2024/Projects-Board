@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T02:07:55.312Z",
+ "generated_at": "2026-12-16T13:29:08.398Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -12,26 +12,6 @@
  },
  "repos": [
   {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-15T13:32:04Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
-   ]
-  },
-  {
    "name": "Portfolio",
    "full_name": "islam-osama2024/Portfolio",
    "url": "https://github.com/islam-osama2024/Portfolio",
@@ -40,7 +20,7 @@
    "language": "CSS",
    "stars": 0,
    "created_at": "2025-05-03T16:13:37Z",
-   "pushed_at": "2026-12-15T09:38:11Z",
+   "pushed_at": "2026-12-16T10:38:51Z",
    "default_branch": "main",
    "topics": [
     "css",
@@ -62,7 +42,7 @@
    "language": "JavaScript",
    "stars": 1,
    "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-13T19:49:44Z",
+   "pushed_at": "2026-12-16T10:01:11Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -74,6 +54,26 @@
     "restaurant-menu",
     "rtl",
     "whatsapp-ordering"
+   ]
+  },
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-16T02:08:06Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
    ]
   },
   {
@@ -344,6 +344,66 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Portfolio",
+   "sha": "e23ce08cdc29f95f7e600185b8da8eb154d7f1d0",
+   "short": "e23ce08",
+   "date": "2026-12-16T10:38:50Z",
+   "subject": "جملة ترتيب المشاريع + لينك صفحة فيسبوك",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/e23ce08cdc29f95f7e600185b8da8eb154d7f1d0"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "7d9f39ddeb03c40a5db093d7348e61549265b10a",
+   "short": "7d9f39d",
+   "date": "2026-12-16T10:01:11Z",
+   "subject": "سلة الطلب: الرقم جنب الصنف إجمالي السطر، وسعر الكيلو تحت الاسم (#21)",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/7d9f39ddeb03c40a5db093d7348e61549265b10a"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "346e7f93be82c683a10bfa0190ddd0eba1e2c183",
+   "short": "346e7f9",
+   "date": "2026-12-16T09:56:09Z",
+   "subject": "سلة الطلب: الكمية جوه زرار − و+ والاستيبر محاذي لاسم الصنف (#20)",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/346e7f93be82c683a10bfa0190ddd0eba1e2c183"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "f4608d627e74fb2649ada2cff8055cee3124edb2",
+   "short": "f4608d6",
+   "date": "2026-12-16T09:54:03Z",
+   "subject": "تحسين البورتفوليو: CSS وأتيليه وترتيب المشاريع والأداء (#3)",
+   "files": 3,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/f4608d627e74fb2649ada2cff8055cee3124edb2"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "c4aef1f27e096da8a5b2cc0bf78a8c4e9deb5895",
+   "short": "c4aef1f",
+   "date": "2026-12-16T09:49:17Z",
+   "subject": "التوصيل: يبدأ من ٣٠ جنيه حسب المسافة + توصيل مجاني فعلي فوق 1000 جنيه (#19)",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/c4aef1f27e096da8a5b2cc0bf78a8c4e9deb5895"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "738a058a63a323bba0bbe3c26073036126c54c05",
+   "short": "738a058",
+   "date": "2026-12-16T02:08:05Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/738a058a63a323bba0bbe3c26073036126c54c05"
+  },
   {
    "repo": "Projects-Board",
    "sha": "a938f3c858cc292ac62cdf0d2e8851fed152f207",
@@ -4245,16 +4305,6 @@
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/0768c01144e23f0f15a70021b45b7352a3b6ba46"
   },
   {
-   "repo": "Hero-Chicken2016",
-   "sha": "3ef9a1464dfec36bf3e3abfb123cfdd6f4f78fad",
-   "short": "3ef9a14",
-   "date": "2026-11-29T20:04:21Z",
-   "subject": "عرض التوصيل المجاني: التنسيق",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3ef9a1464dfec36bf3e3abfb123cfdd6f4f78fad"
-  },
-  {
    "repo": "mizan",
    "sha": "969e7cf5dcc2fa590a73f928b9ea4f740e41046e",
    "short": "969e7cf",
@@ -4353,26 +4403,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/mizan/commit/24042ac16023800a3cf415826fc8f52c9a70c3f2"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "1c73ec672b82fa298fbd6ea75233c704b232e22c",
-   "short": "1c73ec6",
-   "date": "2026-11-29T13:35:13Z",
-   "subject": "الوضع الليلي: تخفيف خريطة الفوتر أكتر",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/1c73ec672b82fa298fbd6ea75233c704b232e22c"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "8ed98a0fa39c84739c759c000187e9faa82ad3bb",
-   "short": "8ed98a0",
-   "date": "2026-11-29T13:32:53Z",
-   "subject": "الوضع الليلي: تخفيف ألوان خريطة الفوتر بدل عكسها",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/8ed98a0fa39c84739c759c000187e9faa82ad3bb"
   },
   {
    "repo": "Portfolio",

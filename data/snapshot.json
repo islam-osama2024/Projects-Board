@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T13:31:56.341Z",
+ "generated_at": "2026-12-16T02:07:55.312Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -11,6 +11,26 @@
   "public_repos": 16
  },
  "repos": [
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-15T13:32:04Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
+   ]
+  },
   {
    "name": "Portfolio",
    "full_name": "islam-osama2024/Portfolio",
@@ -31,26 +51,6 @@
     "personal-website",
     "portfolio",
     "responsive-design"
-   ]
-  },
-  {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-15T08:18:49Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
    ]
   },
   {
@@ -344,6 +344,16 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Projects-Board",
+   "sha": "a938f3c858cc292ac62cdf0d2e8851fed152f207",
+   "short": "a938f3c",
+   "date": "2026-12-15T13:32:03Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/a938f3c858cc292ac62cdf0d2e8851fed152f207"
+  },
   {
    "repo": "Portfolio",
    "sha": "c03b5313cbe8553d08a5357df34660df3c6743d5",

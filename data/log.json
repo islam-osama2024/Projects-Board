@@ -16,6 +16,188 @@
  },
  "entries": [
   {
+   "id": "c-c8a6ac6",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T10:29:34Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "Merge pull request #8 from islam-osama2024/fix/restore-day-count-rule",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/c8a6ac6f53114442fc55878b5c7bc9b9e6634d80"
+   ]
+  },
+  {
+   "id": "c-4b21bf3",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T10:23:33Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "حسابات: استرجاع قاعدة عدّ الأيام مع بقاء حدود فترة العمل",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/4b21bf32b2f52836dd92a86e21f32b517a5921e2"
+   ]
+  },
+  {
+   "id": "c-d494fb8",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T08:07:52Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "دمج: ربط Firebase لنظام النقاط (Firestore + Auth)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d494fb8a6ca8f450716a47929a29b6051351d6ca"
+   ]
+  },
+  {
+   "id": "c-f82b669",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T08:07:33Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "Firebase: config المشروع + إيميل المسؤول في القواعد",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/f82b6692c149d11681969e68853dbd98e1b517b4"
+   ]
+  },
+  {
+   "id": "c-ac4273e",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T06:14:23Z",
+   "project": "Zivo",
+   "project_kind": "repo",
+   "text": "Zivo مرحلة 2 و3: صفحة منتج وفلاتر ودرج سلة واختبارات (#4)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Zivo/commit/ac4273eccdca8572657382168e0f987ec0cfb126"
+   ]
+  },
+  {
+   "id": "c-f1ab3e8",
+   "date": "2026-12-17",
+   "ts": "2026-12-16T23:22:01Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "الإدارة: زرار لينك الكارت جنب التعديل + تنسيق الصف",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/f1ab3e87f25d0b223989110b7f4e75b8fe29e887"
+   ]
+  },
+  {
+   "id": "c-b04d776",
+   "date": "2026-12-17",
+   "ts": "2026-12-16T23:20:56Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "نقاطي: مفتاح عشوائي لكل عميل + قواعد Firestore + لينك كارت خاص",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/b04d7764d10cd0e7df0076f26258a58bd9e81378"
+   ]
+  },
+  {
+   "id": "c-4418f1b",
+   "date": "2026-12-17",
+   "ts": "2026-12-16T22:41:11Z",
+   "project": "Zivo",
+   "project_kind": "repo",
+   "text": "Zivo مرحلة 1: دمج سلة الضيف وبيانات حقيقية وإصلاح التصنيفات (#3)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Zivo/commit/4418f1b9eca474b2d08a584157d4183c85421aa7"
+   ]
+  },
+  {
+   "id": "c-75f1dd9",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T20:29:16Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "نقاطي: رقم إلياس إسلام بقى رقمه الحقيقي",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/75f1dd96c8a0acb626fa4cddacb4fc07f8067453"
+   ]
+  },
+  {
+   "id": "c-2365dc4",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T20:24:54Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "دمج: نظام نقاط العملاء (نقاطي)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/2365dc4d54d9635b0ccbd595a2291e93737c9e62"
+   ]
+  },
+  {
+   "id": "c-89bdbad",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T20:20:40Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "نقاطي: نظام نقاط العملاء (كارت تحت الأقسام + صفحة نقاط + شاشة إدارة)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/89bdbad48565d76c63d9632b813f7e3d49f21b4b"
+   ]
+  },
+  {
+   "id": "c-669a22d",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T19:43:32Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "حسابات: إصلاح ملاحظات Codex على PR #3 — مرتب وهمي وتفصيلة بالتناسب وسطر سلفة مرحّلة (#7)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/669a22d1fe67d156dd7cb566881ec557c5d4e2eb"
+   ]
+  },
+  {
+   "id": "c-51f01f8",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T16:57:11Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/51f01f86bc0164f6d7226d79f58bf7f1128d189a"
+   ]
+  },
+  {
    "id": "c-6de04b3",
    "date": "2026-12-16",
    "ts": "2026-12-16T16:33:11Z",
@@ -3502,20 +3684,6 @@
    ]
   },
   {
-   "id": "c-414005b",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T14:20:15Z",
-   "project": "Portfolio",
-   "project_kind": "repo",
-   "text": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
-   ]
-  },
-  {
    "id": "c-d61a932",
    "date": "2026-12-06",
    "ts": "2026-12-06T14:20:15Z",
@@ -3527,6 +3695,20 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
+   ]
+  },
+  {
+   "id": "c-414005b",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T14:20:15Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
    ]
   },
   {
@@ -5529,104 +5711,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Hero-Chicken2016/commit/4ff85cc9b572452454cc2af87925da8a6beb725e"
-   ]
-  },
-  {
-   "id": "c-a46ebd6",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T20:11:27Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Remove promotional banners from data.js",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/a46ebd6a272f12e7ab66c86f14f5e22cacebf492"
-   ]
-  },
-  {
-   "id": "c-9c87dd0",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T20:07:45Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Delete css/1-concept.cssRemove stray upload",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/9c87dd09726ca96dc3f92dd3361c0eac74e27ce2"
-   ]
-  },
-  {
-   "id": "c-e745af7",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T20:07:22Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Update cache version from v5 to v6Free delivery card: cache bump",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/e745af74a65c8d0ab24dbb48101731459827d0a0"
-   ]
-  },
-  {
-   "id": "c-67c5fc3",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T20:06:51Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Add text content for fdKicker, fdTitle, and fdSubFree delivery card: render",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/67c5fc346edaab699d6410586505d1473b2d28a5"
-   ]
-  },
-  {
-   "id": "c-2a9c2d6",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T20:06:29Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Free delivery card: text",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/2a9c2d62c53caaa03691c011eb46f1f02259e19f"
-   ]
-  },
-  {
-   "id": "c-56e4aca",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T20:06:06Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Add free delivery section to index.htmlFree delivery card: markup",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/56e4aca36b3da30be724bf7003540e8904778be8"
-   ]
-  },
-  {
-   "id": "c-0768c01",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T20:05:15Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Add styles for free delivery notification componentFree delivery card: CSS and animation",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/0768c01144e23f0f15a70021b45b7352a3b6ba46"
    ]
   },
   {

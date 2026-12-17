@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T16:57:07.705Z",
+ "generated_at": "2026-12-17T12:44:30.639Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -20,7 +20,7 @@
    "language": "JavaScript",
    "stars": 0,
    "created_at": "2026-11-28T18:58:07Z",
-   "pushed_at": "2026-12-16T16:33:12Z",
+   "pushed_at": "2026-12-17T10:29:34Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -34,6 +34,52 @@
    ]
   },
   {
+   "name": "Hero-Chicken2016",
+   "full_name": "islam-osama2024/Hero-Chicken2016",
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
+   "pages_url": "https://islam-osama2024.github.io/Hero-Chicken2016/",
+   "description": "Arabic/English online menu with WhatsApp ordering for a fresh chicken shop in Banha, Egypt",
+   "language": "JavaScript",
+   "stars": 1,
+   "created_at": "2026-11-08T22:55:45Z",
+   "pushed_at": "2026-12-17T08:14:08Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "css",
+    "github-pages",
+    "html",
+    "javascript",
+    "pwa",
+    "restaurant-menu",
+    "rtl",
+    "whatsapp-ordering"
+   ]
+  },
+  {
+   "name": "Zivo",
+   "full_name": "islam-osama2024/Zivo",
+   "url": "https://github.com/islam-osama2024/Zivo",
+   "pages_url": null,
+   "description": "React 19 + Vite e-commerce demo store: Arabic/English RTL, dark mode, Firebase sign-in, cart, wishlist and checkout.",
+   "language": "JavaScript",
+   "stars": 0,
+   "created_at": "2026-06-19T18:13:25Z",
+   "pushed_at": "2026-12-17T06:14:23Z",
+   "default_branch": "main",
+   "topics": [
+    "dark-mode",
+    "ecommerce",
+    "firebase",
+    "i18next",
+    "javascript",
+    "react",
+    "rtl",
+    "tailwind-css",
+    "vite"
+   ]
+  },
+  {
    "name": "Projects-Board",
    "full_name": "islam-osama2024/Projects-Board",
    "url": "https://github.com/islam-osama2024/Projects-Board",
@@ -42,7 +88,7 @@
    "language": "TypeScript",
    "stars": 0,
    "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-16T13:29:16Z",
+   "pushed_at": "2026-12-16T16:57:13Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -73,52 +119,6 @@
     "personal-website",
     "portfolio",
     "responsive-design"
-   ]
-  },
-  {
-   "name": "Hero-Chicken2016",
-   "full_name": "islam-osama2024/Hero-Chicken2016",
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
-   "pages_url": "https://islam-osama2024.github.io/Hero-Chicken2016/",
-   "description": "Arabic/English online menu with WhatsApp ordering for a fresh chicken shop in Banha, Egypt",
-   "language": "JavaScript",
-   "stars": 1,
-   "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-16T10:01:11Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "css",
-    "github-pages",
-    "html",
-    "javascript",
-    "pwa",
-    "restaurant-menu",
-    "rtl",
-    "whatsapp-ordering"
-   ]
-  },
-  {
-   "name": "Zivo",
-   "full_name": "islam-osama2024/Zivo",
-   "url": "https://github.com/islam-osama2024/Zivo",
-   "pages_url": null,
-   "description": "React 19 + Vite e-commerce demo store: Arabic/English RTL, dark mode, Firebase sign-in, cart, wishlist and checkout.",
-   "language": "JavaScript",
-   "stars": 0,
-   "created_at": "2026-06-19T18:13:25Z",
-   "pushed_at": "2026-12-13T12:52:00Z",
-   "default_branch": "main",
-   "topics": [
-    "dark-mode",
-    "ecommerce",
-    "firebase",
-    "i18next",
-    "javascript",
-    "react",
-    "rtl",
-    "tailwind-css",
-    "vite"
    ]
   },
   {
@@ -344,6 +344,136 @@
   }
  ],
  "commits": [
+  {
+   "repo": "mizan",
+   "sha": "c8a6ac6f53114442fc55878b5c7bc9b9e6634d80",
+   "short": "c8a6ac6",
+   "date": "2026-12-17T10:29:34Z",
+   "subject": "Merge pull request #8 from islam-osama2024/fix/restore-day-count-rule",
+   "files": 0,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/c8a6ac6f53114442fc55878b5c7bc9b9e6634d80"
+  },
+  {
+   "repo": "mizan",
+   "sha": "4b21bf32b2f52836dd92a86e21f32b517a5921e2",
+   "short": "4b21bf3",
+   "date": "2026-12-17T10:23:33Z",
+   "subject": "حسابات: استرجاع قاعدة عدّ الأيام مع بقاء حدود فترة العمل",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/4b21bf32b2f52836dd92a86e21f32b517a5921e2"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "d494fb8a6ca8f450716a47929a29b6051351d6ca",
+   "short": "d494fb8",
+   "date": "2026-12-17T08:07:52Z",
+   "subject": "دمج: ربط Firebase لنظام النقاط (Firestore + Auth)",
+   "files": 0,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d494fb8a6ca8f450716a47929a29b6051351d6ca"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "f82b6692c149d11681969e68853dbd98e1b517b4",
+   "short": "f82b669",
+   "date": "2026-12-17T08:07:33Z",
+   "subject": "Firebase: config المشروع + إيميل المسؤول في القواعد",
+   "files": 4,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/f82b6692c149d11681969e68853dbd98e1b517b4"
+  },
+  {
+   "repo": "Zivo",
+   "sha": "ac4273eccdca8572657382168e0f987ec0cfb126",
+   "short": "ac4273e",
+   "date": "2026-12-17T06:14:23Z",
+   "subject": "Zivo مرحلة 2 و3: صفحة منتج وفلاتر ودرج سلة واختبارات (#4)",
+   "files": 61,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Zivo/commit/ac4273eccdca8572657382168e0f987ec0cfb126"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "f1ab3e87f25d0b223989110b7f4e75b8fe29e887",
+   "short": "f1ab3e8",
+   "date": "2026-12-16T23:22:01Z",
+   "subject": "الإدارة: زرار لينك الكارت جنب التعديل + تنسيق الصف",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/f1ab3e87f25d0b223989110b7f4e75b8fe29e887"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "b04d7764d10cd0e7df0076f26258a58bd9e81378",
+   "short": "b04d776",
+   "date": "2026-12-16T23:20:56Z",
+   "subject": "نقاطي: مفتاح عشوائي لكل عميل + قواعد Firestore + لينك كارت خاص",
+   "files": 8,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/b04d7764d10cd0e7df0076f26258a58bd9e81378"
+  },
+  {
+   "repo": "Zivo",
+   "sha": "4418f1b9eca474b2d08a584157d4183c85421aa7",
+   "short": "4418f1b",
+   "date": "2026-12-16T22:41:11Z",
+   "subject": "Zivo مرحلة 1: دمج سلة الضيف وبيانات حقيقية وإصلاح التصنيفات (#3)",
+   "files": 20,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Zivo/commit/4418f1b9eca474b2d08a584157d4183c85421aa7"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "75f1dd96c8a0acb626fa4cddacb4fc07f8067453",
+   "short": "75f1dd9",
+   "date": "2026-12-16T20:29:16Z",
+   "subject": "نقاطي: رقم إلياس إسلام بقى رقمه الحقيقي",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/75f1dd96c8a0acb626fa4cddacb4fc07f8067453"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "2365dc4d54d9635b0ccbd595a2291e93737c9e62",
+   "short": "2365dc4",
+   "date": "2026-12-16T20:24:54Z",
+   "subject": "دمج: نظام نقاط العملاء (نقاطي)",
+   "files": 0,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/2365dc4d54d9635b0ccbd595a2291e93737c9e62"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "89bdbad48565d76c63d9632b813f7e3d49f21b4b",
+   "short": "89bdbad",
+   "date": "2026-12-16T20:20:40Z",
+   "subject": "نقاطي: نظام نقاط العملاء (كارت تحت الأقسام + صفحة نقاط + شاشة إدارة)",
+   "files": 9,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/89bdbad48565d76c63d9632b813f7e3d49f21b4b"
+  },
+  {
+   "repo": "mizan",
+   "sha": "669a22d1fe67d156dd7cb566881ec557c5d4e2eb",
+   "short": "669a22d",
+   "date": "2026-12-16T19:43:32Z",
+   "subject": "حسابات: إصلاح ملاحظات Codex على PR #3 — مرتب وهمي وتفصيلة بالتناسب وسطر سلفة مرحّلة (#7)",
+   "files": 6,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/669a22d1fe67d156dd7cb566881ec557c5d4e2eb"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "51f01f86bc0164f6d7226d79f58bf7f1128d189a",
+   "short": "51f01f8",
+   "date": "2026-12-16T16:57:11Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/51f01f86bc0164f6d7226d79f58bf7f1128d189a"
+  },
   {
    "repo": "mizan",
    "sha": "6de04b3e1bbec358ad1542b334dcbabfaa0f67b6",
@@ -2835,16 +2965,6 @@
    "url": "https://github.com/islam-osama2024/Projects-Board/commit/2f889e0e46fcf38c7713b21a29e5d301aec263ba"
   },
   {
-   "repo": "Portfolio",
-   "sha": "414005b8cea54bd579fcb3f1c1e3270c27b14fe6",
-   "short": "414005b",
-   "date": "2026-12-06T14:20:15Z",
-   "subject": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
-  },
-  {
    "repo": "Hero-Chicken2016",
    "sha": "d61a932402fdc39a5dae783a66d78a6451cb6f8a",
    "short": "d61a932",
@@ -2853,6 +2973,16 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "414005b8cea54bd579fcb3f1c1e3270c27b14fe6",
+   "short": "414005b",
+   "date": "2026-12-06T14:20:15Z",
+   "subject": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
   },
   {
    "repo": "Hero-Chicken2016",
@@ -4283,76 +4413,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/4ff85cc9b572452454cc2af87925da8a6beb725e"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "a46ebd6a272f12e7ab66c86f14f5e22cacebf492",
-   "short": "a46ebd6",
-   "date": "2026-11-29T20:11:27Z",
-   "subject": "Remove promotional banners from data.js",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/a46ebd6a272f12e7ab66c86f14f5e22cacebf492"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "9c87dd09726ca96dc3f92dd3361c0eac74e27ce2",
-   "short": "9c87dd0",
-   "date": "2026-11-29T20:07:45Z",
-   "subject": "Delete css/1-concept.cssRemove stray upload",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/9c87dd09726ca96dc3f92dd3361c0eac74e27ce2"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "e745af74a65c8d0ab24dbb48101731459827d0a0",
-   "short": "e745af7",
-   "date": "2026-11-29T20:07:22Z",
-   "subject": "Update cache version from v5 to v6Free delivery card: cache bump",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/e745af74a65c8d0ab24dbb48101731459827d0a0"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "67c5fc346edaab699d6410586505d1473b2d28a5",
-   "short": "67c5fc3",
-   "date": "2026-11-29T20:06:51Z",
-   "subject": "Add text content for fdKicker, fdTitle, and fdSubFree delivery card: render",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/67c5fc346edaab699d6410586505d1473b2d28a5"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "2a9c2d62c53caaa03691c011eb46f1f02259e19f",
-   "short": "2a9c2d6",
-   "date": "2026-11-29T20:06:29Z",
-   "subject": "Free delivery card: text",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/2a9c2d62c53caaa03691c011eb46f1f02259e19f"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "56e4aca36b3da30be724bf7003540e8904778be8",
-   "short": "56e4aca",
-   "date": "2026-11-29T20:06:06Z",
-   "subject": "Add free delivery section to index.htmlFree delivery card: markup",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/56e4aca36b3da30be724bf7003540e8904778be8"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "0768c01144e23f0f15a70021b45b7352a3b6ba46",
-   "short": "0768c01",
-   "date": "2026-11-29T20:05:15Z",
-   "subject": "Add styles for free delivery notification componentFree delivery card: CSS and animation",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/0768c01144e23f0f15a70021b45b7352a3b6ba46"
   },
   {
    "repo": "mizan",

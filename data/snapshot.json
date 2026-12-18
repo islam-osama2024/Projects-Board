@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T12:44:30.639Z",
+ "generated_at": "2026-12-18T12:22:33.478Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -12,6 +12,29 @@
  },
  "repos": [
   {
+   "name": "Hero-Chicken2016",
+   "full_name": "islam-osama2024/Hero-Chicken2016",
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
+   "pages_url": "https://islam-osama2024.github.io/Hero-Chicken2016/",
+   "description": "Arabic/English online menu with WhatsApp ordering for a fresh chicken shop in Banha, Egypt",
+   "language": "JavaScript",
+   "stars": 1,
+   "created_at": "2026-11-08T22:55:45Z",
+   "pushed_at": "2026-12-18T11:28:52Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "css",
+    "github-pages",
+    "html",
+    "javascript",
+    "pwa",
+    "restaurant-menu",
+    "rtl",
+    "whatsapp-ordering"
+   ]
+  },
+  {
    "name": "mizan",
    "full_name": "islam-osama2024/mizan",
    "url": "https://github.com/islam-osama2024/mizan",
@@ -20,7 +43,7 @@
    "language": "JavaScript",
    "stars": 0,
    "created_at": "2026-11-28T18:58:07Z",
-   "pushed_at": "2026-12-17T10:29:34Z",
+   "pushed_at": "2026-12-17T21:16:50Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -34,26 +57,23 @@
    ]
   },
   {
-   "name": "Hero-Chicken2016",
-   "full_name": "islam-osama2024/Hero-Chicken2016",
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
-   "pages_url": "https://islam-osama2024.github.io/Hero-Chicken2016/",
-   "description": "Arabic/English online menu with WhatsApp ordering for a fresh chicken shop in Banha, Egypt",
-   "language": "JavaScript",
-   "stars": 1,
-   "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-17T08:14:08Z",
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-17T12:44:37Z",
    "default_branch": "main",
    "topics": [
     "arabic",
-    "css",
+    "dashboard",
+    "github-api",
     "github-pages",
-    "html",
-    "javascript",
-    "pwa",
-    "restaurant-menu",
     "rtl",
-    "whatsapp-ordering"
+    "typescript"
    ]
   },
   {
@@ -77,26 +97,6 @@
     "rtl",
     "tailwind-css",
     "vite"
-   ]
-  },
-  {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-16T16:57:13Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
    ]
   },
   {
@@ -344,6 +344,96 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "16f63b94737d60e22e2b7b124f1285ef6d14f200",
+   "short": "16f63b9",
+   "date": "2026-12-18T11:28:52Z",
+   "subject": "إصلاحات أوديت 18 ديسمبر: خصوصية النقاط والسلة والتليفون والكاش (#22)",
+   "files": 16,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/16f63b94737d60e22e2b7b124f1285ef6d14f200"
+  },
+  {
+   "repo": "mizan",
+   "sha": "ff937bec257c481ce6bee5f113a633501714b653",
+   "short": "ff937be",
+   "date": "2026-12-17T21:16:50Z",
+   "subject": "CSV الكامل يشمل wasActive لاستعادة المحذوفين بحالتهم (#12)",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/ff937bec257c481ce6bee5f113a633501714b653"
+  },
+  {
+   "repo": "mizan",
+   "sha": "55ce13996a4ff4ba6c5f7ef583d85a0753a39163",
+   "short": "55ce139",
+   "date": "2026-12-17T21:09:30Z",
+   "subject": "اختبارات حالات حدية: بداية وترك نص الشهر وسلفة وشهر بره فترة العمل (#11)",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/55ce13996a4ff4ba6c5f7ef583d85a0753a39163"
+  },
+  {
+   "repo": "mizan",
+   "sha": "cccae3c8c3edae5ebb7d330b443c7134c22e6649",
+   "short": "cccae3c",
+   "date": "2026-12-17T21:08:27Z",
+   "subject": "نسخة احتياطية كاملة: JSON بالإعدادات وCSV لكل البيانات (#10)",
+   "files": 6,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/cccae3c8c3edae5ebb7d330b443c7134c22e6649"
+  },
+  {
+   "repo": "mizan",
+   "sha": "f45774f8710d4bb1c86abf6e58701bfd28201c98",
+   "short": "f45774f",
+   "date": "2026-12-17T21:06:31Z",
+   "subject": "سلفة: منع قسط يعدي على شهر مقفول واختبارات ترحيل بيانات قديمة (#9)",
+   "files": 4,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/f45774f8710d4bb1c86abf6e58701bfd28201c98"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "3cf9d4f19055ef379d8339489a84a647e7697f36",
+   "short": "3cf9d4f",
+   "date": "2026-12-17T17:53:31Z",
+   "subject": "دمج: زر مشاركة المنيو + صورة كارت اللينك الجديدة",
+   "files": 0,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3cf9d4f19055ef379d8339489a84a647e7697f36"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "cab684bd8f012513d0d104bde4fd13c616ecfb74",
+   "short": "cab684b",
+   "date": "2026-12-17T17:51:57Z",
+   "subject": "صورة كارت اللينك (og-cover) جديدة من المنيو الحالي",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/cab684bd8f012513d0d104bde4fd13c616ecfb74"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "d4da083a7f29610cde0103d2c09940286111fcf3",
+   "short": "d4da083",
+   "date": "2026-12-17T12:44:36Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/d4da083a7f29610cde0103d2c09940286111fcf3"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "d60a52a8a6eb8d173be812a7be23da1aa6e4a3b9",
+   "short": "d60a52a",
+   "date": "2026-12-17T11:36:22Z",
+   "subject": "زر مشاركة في الهيدر: بيشارك رابط المنيو نفسه",
+   "files": 4,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d60a52a8a6eb8d173be812a7be23da1aa6e4a3b9"
+  },
   {
    "repo": "mizan",
    "sha": "c8a6ac6f53114442fc55878b5c7bc9b9e6634d80",
@@ -4235,36 +4325,6 @@
    "url": "https://github.com/islam-osama2024/Social-Media/commit/776999e38f567601bcadace5c67500a04bc1f30d"
   },
   {
-   "repo": "Hero-Chicken2016",
-   "sha": "867ee33418617804576db38cef986d29b5b3861c",
-   "short": "867ee33",
-   "date": "2026-11-30T18:16:12Z",
-   "subject": "المعاينة: صورة غلاف أكبر للينك (1200x630) + تاجات تويتر",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/867ee33418617804576db38cef986d29b5b3861c"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "c730f8ef88b88040308dbc4b7facd35adf272f55",
-   "short": "c730f8e",
-   "date": "2026-11-30T18:15:29Z",
-   "subject": "Rename share image to og-cover.jpg",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/c730f8ef88b88040308dbc4b7facd35adf272f55"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "14f141061455e5c44beada9d702640ca672a253d",
-   "short": "14f1410",
-   "date": "2026-11-30T18:14:54Z",
-   "subject": "Add social share cover image",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/14f141061455e5c44beada9d702640ca672a253d"
-  },
-  {
    "repo": "Portfolio",
    "sha": "2ca0caae402a1c5e07785fb3c3b7ac30305e87db",
    "short": "2ca0caa",
@@ -4403,16 +4463,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Portfolio/commit/edcefa67c2ede4b177807c9479be356880f9486e"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "4ff85cc9b572452454cc2af87925da8a6beb725e",
-   "short": "4ff85cc",
-   "date": "2026-11-29T20:11:50Z",
-   "subject": "Update service worker cache version",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/4ff85cc9b572452454cc2af87925da8a6beb725e"
   },
   {
    "repo": "mizan",

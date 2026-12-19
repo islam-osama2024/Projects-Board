@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T12:22:33.478Z",
+ "generated_at": "2026-12-19T11:46:03.121Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -20,7 +20,7 @@
    "language": "JavaScript",
    "stars": 1,
    "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-18T11:28:52Z",
+   "pushed_at": "2026-12-18T18:08:46Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -32,6 +32,26 @@
     "restaurant-menu",
     "rtl",
     "whatsapp-ordering"
+   ]
+  },
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-18T12:22:42Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
    ]
   },
   {
@@ -54,26 +74,6 @@
     "react",
     "rtl",
     "vite"
-   ]
-  },
-  {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-17T12:44:37Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
    ]
   },
   {
@@ -344,6 +344,26 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "e71e9c926fa877450c958def2e8de48c88a3b668",
+   "short": "e71e9c9",
+   "date": "2026-12-18T18:08:46Z",
+   "subject": "زرار QR للينك كارت العميل في شاشة الإدارة (#23)",
+   "files": 5,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/e71e9c926fa877450c958def2e8de48c88a3b668"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "3a00908c86596aa1c89b0d4860b6d088d887d242",
+   "short": "3a00908",
+   "date": "2026-12-18T12:22:40Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/3a00908c86596aa1c89b0d4860b6d088d887d242"
+  },
   {
    "repo": "Hero-Chicken2016",
    "sha": "16f63b94737d60e22e2b7b124f1285ef6d14f200",
@@ -3893,16 +3913,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/X-O-Game--Islam-Osama/commit/99229334c9ed984e60229e317c91f975d8dddc01"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "3959c120f34dd04d2df5c03f19b89bd5ac82d398",
-   "short": "3959c12",
-   "date": "2026-12-01T19:53:38Z",
-   "subject": "Broast drumsticks 250, cordon bleu 370, remove Greek shish",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3959c120f34dd04d2df5c03f19b89bd5ac82d398"
   },
   {
    "repo": "X-O-Game--Islam-Osama",

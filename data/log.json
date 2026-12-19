@@ -16,6 +16,34 @@
  },
  "entries": [
   {
+   "id": "c-e71e9c9",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T18:08:46Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "زرار QR للينك كارت العميل في شاشة الإدارة (#23)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/e71e9c926fa877450c958def2e8de48c88a3b668"
+   ]
+  },
+  {
+   "id": "c-3a00908",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T12:22:40Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/3a00908c86596aa1c89b0d4860b6d088d887d242"
+   ]
+  },
+  {
    "id": "c-16f63b9",
    "date": "2026-12-18",
    "ts": "2026-12-18T11:28:52Z",
@@ -4983,20 +5011,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/X-O-Game--Islam-Osama/commit/99229334c9ed984e60229e317c91f975d8dddc01"
-   ]
-  },
-  {
-   "id": "c-3959c12",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T19:53:38Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Broast drumsticks 250, cordon bleu 370, remove Greek shish",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/3959c120f34dd04d2df5c03f19b89bd5ac82d398"
    ]
   },
   {

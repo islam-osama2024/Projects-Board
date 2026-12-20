@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T11:46:03.121Z",
+ "generated_at": "2026-12-20T11:53:26.893Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -11,6 +11,26 @@
   "public_repos": 16
  },
  "repos": [
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-19T11:46:15Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
+   ]
+  },
   {
    "name": "Hero-Chicken2016",
    "full_name": "islam-osama2024/Hero-Chicken2016",
@@ -32,26 +52,6 @@
     "restaurant-menu",
     "rtl",
     "whatsapp-ordering"
-   ]
-  },
-  {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-18T12:22:42Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
    ]
   },
   {
@@ -344,6 +344,16 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Projects-Board",
+   "sha": "71bb46ec737de32e756fa9c6374b9ab1af380f4f",
+   "short": "71bb46e",
+   "date": "2026-12-19T11:46:13Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/71bb46ec737de32e756fa9c6374b9ab1af380f4f"
+  },
   {
    "repo": "Hero-Chicken2016",
    "sha": "e71e9c926fa877450c958def2e8de48c88a3b668",

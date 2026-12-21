@@ -16,6 +16,62 @@
  },
  "entries": [
   {
+   "id": "c-386b9bf",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T09:12:28Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "تحسين وصولية التنقل: skip link وmain landmark وحالة قائمة الموبايل (#5)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/386b9bf36a27c4bcbc98432b9ef3055ac100773a"
+   ]
+  },
+  {
+   "id": "c-4b60053",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T18:40:14Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "chore: remove 7 menu items (mushroom, quail eggs, bread and home grill sections) (#24)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/4b6005325cfa389c8b7bc53cfebf91e54d3eb378"
+   ]
+  },
+  {
+   "id": "c-0ad4959",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T14:38:09Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "تصحيح كارت Zivo وAbout والمهارات ليطابقوا النسخة الحية (#4)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/0ad4959ab2eba328271d1f071aedd8408b161aa6"
+   ]
+  },
+  {
+   "id": "c-710e3dd",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T11:53:35Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/710e3dd4a8a600391f3bd36b79514632f4807b5e"
+   ]
+  },
+  {
    "id": "c-71bb46e",
    "date": "2026-12-19",
    "ts": "2026-12-19T11:46:13Z",
@@ -3852,20 +3908,6 @@
    ]
   },
   {
-   "id": "c-d61a932",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T14:20:15Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
-   ]
-  },
-  {
    "id": "c-414005b",
    "date": "2026-12-06",
    "ts": "2026-12-06T14:20:15Z",
@@ -3877,6 +3919,20 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
+   ]
+  },
+  {
+   "id": "c-d61a932",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T14:20:15Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
    ]
   },
   {
@@ -4969,20 +5025,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Hero-Chicken2016/commit/6c67655ce271bd1676363b3ee601b0854ec4d848"
-   ]
-  },
-  {
-   "id": "c-b7da617",
-   "date": "2026-12-02",
-   "ts": "2026-12-01T23:32:45Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Menu prices update: 300 to 299, price changes, remove 2 items, rename shish",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/b7da617f890f91431d214c80883675c4b3948f04"
    ]
   },
   {

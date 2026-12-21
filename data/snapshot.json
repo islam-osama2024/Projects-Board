@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T11:53:26.893Z",
+ "generated_at": "2026-12-21T13:53:23.685Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -12,23 +12,25 @@
  },
  "repos": [
   {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
+   "name": "Portfolio",
+   "full_name": "islam-osama2024/Portfolio",
+   "url": "https://github.com/islam-osama2024/Portfolio",
+   "pages_url": "https://islam-osama2024.github.io/Portfolio/",
+   "description": "Personal portfolio of a front-end developer: projects with live demos, skills and contact",
+   "language": "CSS",
    "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-19T11:46:15Z",
+   "created_at": "2025-05-03T16:13:37Z",
+   "pushed_at": "2026-12-21T09:12:28Z",
    "default_branch": "main",
    "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
+    "css",
+    "frontend",
     "github-pages",
-    "rtl",
-    "typescript"
+    "html",
+    "javascript",
+    "personal-website",
+    "portfolio",
+    "responsive-design"
    ]
   },
   {
@@ -40,7 +42,7 @@
    "language": "JavaScript",
    "stars": 1,
    "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-18T18:08:46Z",
+   "pushed_at": "2026-12-20T18:40:14Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -52,6 +54,26 @@
     "restaurant-menu",
     "rtl",
     "whatsapp-ordering"
+   ]
+  },
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-20T11:53:36Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
    ]
   },
   {
@@ -97,28 +119,6 @@
     "rtl",
     "tailwind-css",
     "vite"
-   ]
-  },
-  {
-   "name": "Portfolio",
-   "full_name": "islam-osama2024/Portfolio",
-   "url": "https://github.com/islam-osama2024/Portfolio",
-   "pages_url": "https://islam-osama2024.github.io/Portfolio/",
-   "description": "Personal portfolio of a front-end developer: projects with live demos, skills and contact",
-   "language": "CSS",
-   "stars": 0,
-   "created_at": "2025-05-03T16:13:37Z",
-   "pushed_at": "2026-12-16T10:38:51Z",
-   "default_branch": "main",
-   "topics": [
-    "css",
-    "frontend",
-    "github-pages",
-    "html",
-    "javascript",
-    "personal-website",
-    "portfolio",
-    "responsive-design"
    ]
   },
   {
@@ -344,6 +344,46 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Portfolio",
+   "sha": "386b9bf36a27c4bcbc98432b9ef3055ac100773a",
+   "short": "386b9bf",
+   "date": "2026-12-21T09:12:28Z",
+   "subject": "تحسين وصولية التنقل: skip link وmain landmark وحالة قائمة الموبايل (#5)",
+   "files": 3,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/386b9bf36a27c4bcbc98432b9ef3055ac100773a"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "4b6005325cfa389c8b7bc53cfebf91e54d3eb378",
+   "short": "4b60053",
+   "date": "2026-12-20T18:40:14Z",
+   "subject": "chore: remove 7 menu items (mushroom, quail eggs, bread and home grill sections) (#24)",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/4b6005325cfa389c8b7bc53cfebf91e54d3eb378"
+  },
+  {
+   "repo": "Portfolio",
+   "sha": "0ad4959ab2eba328271d1f071aedd8408b161aa6",
+   "short": "0ad4959",
+   "date": "2026-12-20T14:38:09Z",
+   "subject": "تصحيح كارت Zivo وAbout والمهارات ليطابقوا النسخة الحية (#4)",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Portfolio/commit/0ad4959ab2eba328271d1f071aedd8408b161aa6"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "710e3dd4a8a600391f3bd36b79514632f4807b5e",
+   "short": "710e3dd",
+   "date": "2026-12-20T11:53:35Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/710e3dd4a8a600391f3bd36b79514632f4807b5e"
+  },
   {
    "repo": "Projects-Board",
    "sha": "71bb46ec737de32e756fa9c6374b9ab1af380f4f",
@@ -3085,16 +3125,6 @@
    "url": "https://github.com/islam-osama2024/Projects-Board/commit/2f889e0e46fcf38c7713b21a29e5d301aec263ba"
   },
   {
-   "repo": "Hero-Chicken2016",
-   "sha": "d61a932402fdc39a5dae783a66d78a6451cb6f8a",
-   "short": "d61a932",
-   "date": "2026-12-06T14:20:15Z",
-   "subject": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
-  },
-  {
    "repo": "Portfolio",
    "sha": "414005b8cea54bd579fcb3f1c1e3270c27b14fe6",
    "short": "414005b",
@@ -3103,6 +3133,16 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
+  },
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "d61a932402fdc39a5dae783a66d78a6451cb6f8a",
+   "short": "d61a932",
+   "date": "2026-12-06T14:20:15Z",
+   "subject": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
   },
   {
    "repo": "Hero-Chicken2016",
@@ -3883,16 +3923,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/6c67655ce271bd1676363b3ee601b0854ec4d848"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "b7da617f890f91431d214c80883675c4b3948f04",
-   "short": "b7da617",
-   "date": "2026-12-01T23:32:45Z",
-   "subject": "Menu prices update: 300 to 299, price changes, remove 2 items, rename shish",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/b7da617f890f91431d214c80883675c4b3948f04"
   },
   {
    "repo": "X-O-Game--Islam-Osama",

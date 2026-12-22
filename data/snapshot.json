@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T13:23:01.359Z",
+ "generated_at": "2026-12-22T13:46:55.131Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -11,6 +11,26 @@
   "public_repos": 16
  },
  "repos": [
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-22T13:23:10Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
+   ]
+  },
   {
    "name": "mizan",
    "full_name": "islam-osama2024/mizan",
@@ -31,26 +51,6 @@
     "react",
     "rtl",
     "vite"
-   ]
-  },
-  {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-21T14:45:53Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
    ]
   },
   {
@@ -344,6 +344,16 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Projects-Board",
+   "sha": "1ff38f9bf21fbdf203147f02799415e29b5cb43a",
+   "short": "1ff38f9",
+   "date": "2026-12-22T13:23:09Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/1ff38f9bf21fbdf203147f02799415e29b5cb43a"
+  },
   {
    "repo": "mizan",
    "sha": "aacd2dc176667c490f51c07486e4a484b74222c4",

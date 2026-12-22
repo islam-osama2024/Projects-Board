@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T14:45:47.240Z",
+ "generated_at": "2026-12-22T13:23:01.359Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -12,6 +12,28 @@
  },
  "repos": [
   {
+   "name": "mizan",
+   "full_name": "islam-osama2024/mizan",
+   "url": "https://github.com/islam-osama2024/mizan",
+   "pages_url": "https://islam-osama2024.github.io/mizan/",
+   "description": "Mizan | ميزان: employee salaries and advances app. Arabic/English, PWA, offline, optional Firebase sync.",
+   "language": "JavaScript",
+   "stars": 0,
+   "created_at": "2026-11-28T18:58:07Z",
+   "pushed_at": "2026-12-21T20:16:52Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "firebase",
+    "offline",
+    "payroll",
+    "pwa",
+    "react",
+    "rtl",
+    "vite"
+   ]
+  },
+  {
    "name": "Projects-Board",
    "full_name": "islam-osama2024/Projects-Board",
    "url": "https://github.com/islam-osama2024/Projects-Board",
@@ -20,7 +42,7 @@
    "language": "TypeScript",
    "stars": 0,
    "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-21T13:53:29Z",
+   "pushed_at": "2026-12-21T14:45:53Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -74,28 +96,6 @@
     "restaurant-menu",
     "rtl",
     "whatsapp-ordering"
-   ]
-  },
-  {
-   "name": "mizan",
-   "full_name": "islam-osama2024/mizan",
-   "url": "https://github.com/islam-osama2024/mizan",
-   "pages_url": "https://islam-osama2024.github.io/mizan/",
-   "description": "Mizan | ميزان: employee salaries and advances app. Arabic/English, PWA, offline, optional Firebase sync.",
-   "language": "JavaScript",
-   "stars": 0,
-   "created_at": "2026-11-28T18:58:07Z",
-   "pushed_at": "2026-12-17T21:16:50Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "firebase",
-    "offline",
-    "payroll",
-    "pwa",
-    "react",
-    "rtl",
-    "vite"
    ]
   },
   {
@@ -344,6 +344,156 @@
   }
  ],
  "commits": [
+  {
+   "repo": "mizan",
+   "sha": "aacd2dc176667c490f51c07486e4a484b74222c4",
+   "short": "aacd2dc",
+   "date": "2026-12-21T20:16:51Z",
+   "subject": "ميزان: قفل بالبصمة وربط الاسترجاع بحساب صاحب البيانات",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/aacd2dc176667c490f51c07486e4a484b74222c4"
+  },
+  {
+   "repo": "mizan",
+   "sha": "5f9e771df777a1c85ce0fba1176706009d6d7427",
+   "short": "5f9e771",
+   "date": "2026-12-21T20:16:21Z",
+   "subject": "ميزان: قفل بالبصمة وربط الاسترجاع بحساب صاحب البيانات",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/5f9e771df777a1c85ce0fba1176706009d6d7427"
+  },
+  {
+   "repo": "mizan",
+   "sha": "3ba8e17c8cf13bafb4b09c7f2661950259ae1e69",
+   "short": "3ba8e17",
+   "date": "2026-12-21T20:15:48Z",
+   "subject": "ميزان: قفل بالبصمة وربط الاسترجاع بحساب صاحب البيانات",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/3ba8e17c8cf13bafb4b09c7f2661950259ae1e69"
+  },
+  {
+   "repo": "mizan",
+   "sha": "7b520d020225aa5ca9d62d52047977d3b54b0c1e",
+   "short": "7b520d0",
+   "date": "2026-12-21T20:15:10Z",
+   "subject": "ميزان: قفل بالبصمة وربط الاسترجاع بحساب صاحب البيانات",
+   "files": 2,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/7b520d020225aa5ca9d62d52047977d3b54b0c1e"
+  },
+  {
+   "repo": "mizan",
+   "sha": "7ca08e7977df1539f5b938cca0929b47d414f4f9",
+   "short": "7ca08e7",
+   "date": "2026-12-21T19:22:34Z",
+   "subject": "ميزان: استرجاع قفل الجهاز بتسجيل الدخول عند نسيان كلمة السر",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/7ca08e7977df1539f5b938cca0929b47d414f4f9"
+  },
+  {
+   "repo": "mizan",
+   "sha": "f1924f314dc3a981c6aaea3e70d5a9438410729c",
+   "short": "f1924f3",
+   "date": "2026-12-21T19:21:58Z",
+   "subject": "ميزان: استرجاع قفل الجهاز بتسجيل الدخول عند نسيان كلمة السر",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/f1924f314dc3a981c6aaea3e70d5a9438410729c"
+  },
+  {
+   "repo": "mizan",
+   "sha": "1b7dcfdb8cee3929b32070d29965fe3a0c505d99",
+   "short": "1b7dcfd",
+   "date": "2026-12-21T19:21:09Z",
+   "subject": "ميزان: استرجاع قفل الجهاز بتسجيل الدخول عند نسيان كلمة السر",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/1b7dcfdb8cee3929b32070d29965fe3a0c505d99"
+  },
+  {
+   "repo": "mizan",
+   "sha": "e24f9691a4b3c12291803ff20b4cc74d217a55d3",
+   "short": "e24f969",
+   "date": "2026-12-21T19:20:31Z",
+   "subject": "ميزان: استرجاع قفل الجهاز بتسجيل الدخول عند نسيان كلمة السر",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/e24f9691a4b3c12291803ff20b4cc74d217a55d3"
+  },
+  {
+   "repo": "mizan",
+   "sha": "4eb06e254390f22a5069e20463ea3c198ad58b19",
+   "short": "4eb06e2",
+   "date": "2026-12-21T19:00:37Z",
+   "subject": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/4eb06e254390f22a5069e20463ea3c198ad58b19"
+  },
+  {
+   "repo": "mizan",
+   "sha": "540c2b82a3b87354ba811d362c47004f96cde9c3",
+   "short": "540c2b8",
+   "date": "2026-12-21T19:00:09Z",
+   "subject": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/540c2b82a3b87354ba811d362c47004f96cde9c3"
+  },
+  {
+   "repo": "mizan",
+   "sha": "f3a58eec9e3f0869c3ed578f62d52ee274070683",
+   "short": "f3a58ee",
+   "date": "2026-12-21T18:59:38Z",
+   "subject": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "files": 3,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/f3a58eec9e3f0869c3ed578f62d52ee274070683"
+  },
+  {
+   "repo": "mizan",
+   "sha": "686b219eb57d612ac455b7e5695b1b2dc8d1c765",
+   "short": "686b219",
+   "date": "2026-12-21T18:59:04Z",
+   "subject": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "files": 6,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/686b219eb57d612ac455b7e5695b1b2dc8d1c765"
+  },
+  {
+   "repo": "mizan",
+   "sha": "38987c89ac5be3cbc0c3a5a5be847b4353282c8d",
+   "short": "38987c8",
+   "date": "2026-12-21T18:58:27Z",
+   "subject": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "files": 5,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/38987c89ac5be3cbc0c3a5a5be847b4353282c8d"
+  },
+  {
+   "repo": "mizan",
+   "sha": "a791a57db8a90d41b756d724e1b3ddeb9a6e209f",
+   "short": "a791a57",
+   "date": "2026-12-21T18:57:50Z",
+   "subject": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/mizan/commit/a791a57db8a90d41b756d724e1b3ddeb9a6e209f"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "f0cbede9e0b3b39767931825015eba6f508a81d8",
+   "short": "f0cbede",
+   "date": "2026-12-21T14:45:52Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/f0cbede9e0b3b39767931825015eba6f508a81d8"
+  },
   {
    "repo": "Projects-Board",
    "sha": "a94098d5b47d8509d093ca23acc37f8fe9092779",

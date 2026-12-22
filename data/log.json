@@ -16,6 +16,216 @@
  },
  "entries": [
   {
+   "id": "c-aacd2dc",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T20:16:51Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: قفل بالبصمة وربط الاسترجاع بحساب صاحب البيانات",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/aacd2dc176667c490f51c07486e4a484b74222c4"
+   ]
+  },
+  {
+   "id": "c-5f9e771",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T20:16:21Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: قفل بالبصمة وربط الاسترجاع بحساب صاحب البيانات",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/5f9e771df777a1c85ce0fba1176706009d6d7427"
+   ]
+  },
+  {
+   "id": "c-3ba8e17",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T20:15:48Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: قفل بالبصمة وربط الاسترجاع بحساب صاحب البيانات",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/3ba8e17c8cf13bafb4b09c7f2661950259ae1e69"
+   ]
+  },
+  {
+   "id": "c-7b520d0",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T20:15:10Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: قفل بالبصمة وربط الاسترجاع بحساب صاحب البيانات",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/7b520d020225aa5ca9d62d52047977d3b54b0c1e"
+   ]
+  },
+  {
+   "id": "c-7ca08e7",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T19:22:34Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: استرجاع قفل الجهاز بتسجيل الدخول عند نسيان كلمة السر",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/7ca08e7977df1539f5b938cca0929b47d414f4f9"
+   ]
+  },
+  {
+   "id": "c-f1924f3",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T19:21:58Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: استرجاع قفل الجهاز بتسجيل الدخول عند نسيان كلمة السر",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/f1924f314dc3a981c6aaea3e70d5a9438410729c"
+   ]
+  },
+  {
+   "id": "c-1b7dcfd",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T19:21:09Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: استرجاع قفل الجهاز بتسجيل الدخول عند نسيان كلمة السر",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/1b7dcfdb8cee3929b32070d29965fe3a0c505d99"
+   ]
+  },
+  {
+   "id": "c-e24f969",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T19:20:31Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: استرجاع قفل الجهاز بتسجيل الدخول عند نسيان كلمة السر",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/e24f9691a4b3c12291803ff20b4cc74d217a55d3"
+   ]
+  },
+  {
+   "id": "c-4eb06e2",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T19:00:37Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/4eb06e254390f22a5069e20463ea3c198ad58b19"
+   ]
+  },
+  {
+   "id": "c-540c2b8",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T19:00:09Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/540c2b82a3b87354ba811d362c47004f96cde9c3"
+   ]
+  },
+  {
+   "id": "c-f3a58ee",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T18:59:38Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/f3a58eec9e3f0869c3ed578f62d52ee274070683"
+   ]
+  },
+  {
+   "id": "c-686b219",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T18:59:04Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/686b219eb57d612ac455b7e5695b1b2dc8d1c765"
+   ]
+  },
+  {
+   "id": "c-38987c8",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T18:58:27Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/38987c89ac5be3cbc0c3a5a5be847b4353282c8d"
+   ]
+  },
+  {
+   "id": "c-a791a57",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T18:57:50Z",
+   "project": "mizan",
+   "project_kind": "repo",
+   "text": "ميزان: طبقة الاشتراكات والبيع — تجربة 14 يوم، خطط 100/1000، صفحة بيع",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/mizan/commit/a791a57db8a90d41b756d724e1b3ddeb9a6e209f"
+   ]
+  },
+  {
+   "id": "c-f0cbede",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T14:45:52Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/f0cbede9e0b3b39767931825015eba6f508a81d8"
+   ]
+  },
+  {
    "id": "c-a94098d",
    "date": "2026-12-21",
    "ts": "2026-12-21T13:53:28Z",

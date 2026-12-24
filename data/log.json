@@ -16,6 +16,90 @@
  },
  "entries": [
   {
+   "id": "c-572c5bb",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T09:09:31Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "هيرو تشيكن: تجديد صورة المعاينة بالساعات الجديدة",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/572c5bba1b9640a0fcfa1f6481b9157e64f7546e"
+   ]
+  },
+  {
+   "id": "c-9cb2394",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T09:05:25Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "هيرو تشيكن: تعديل ساعات العمل حتى 12 منتصف الليل",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/9cb2394888b771a2f36005dc9a7c727a234c9d2f"
+   ]
+  },
+  {
+   "id": "c-fad8061",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T09:04:35Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "هيرو تشيكن: تعديل ساعات العمل حتى 12 منتصف الليل",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/fad80612f58ed7b83e8fe30d78c93c72ccde8334"
+   ]
+  },
+  {
+   "id": "c-51c491d",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T09:03:35Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "هيرو تشيكن: تعديل ساعات العمل حتى 12 منتصف الليل",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/51c491de9231ad5eb067a48ded46a371490d080f"
+   ]
+  },
+  {
+   "id": "c-5f525c1",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T09:01:46Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "هيرو تشيكن: تعديل ساعات العمل حتى 12 منتصف الليل",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/5f525c1c493169c6b59368818c163aced8fd92e5"
+   ]
+  },
+  {
+   "id": "c-0a38902",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T13:28:52Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/0a38902ec2afffd8a707514ce97af0005aabfb83"
+   ]
+  },
+  {
    "id": "c-3170b8e",
    "date": "2026-12-22",
    "ts": "2026-12-22T13:47:06Z",
@@ -4160,20 +4244,6 @@
    ]
   },
   {
-   "id": "c-414005b",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T14:20:15Z",
-   "project": "Portfolio",
-   "project_kind": "repo",
-   "text": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
-   ]
-  },
-  {
    "id": "c-d61a932",
    "date": "2026-12-06",
    "ts": "2026-12-06T14:20:15Z",
@@ -4185,6 +4255,20 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
+   ]
+  },
+  {
+   "id": "c-414005b",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T14:20:15Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Portfolio: card image zoom on mouse hover only, 0.3s, 1.04, off for reduced motion",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
    ]
   },
   {
@@ -5000,48 +5084,6 @@
    ]
   },
   {
-   "id": "c-288c12e",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T21:37:05Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Hero Chicken: صف الأكثر طلباً + السعر على صورة الصنف",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/288c12e23cb0db7e466d3b7c4730ed32d211556e"
-   ]
-  },
-  {
-   "id": "c-f410154",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T21:36:45Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Hero Chicken: ربط ملف تحسينات العرض upgrade.css",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/f410154e8542cc3265125b40676a807462324574"
-   ]
-  },
-  {
-   "id": "c-2990288",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T21:36:20Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Hero Chicken: بنر التوصيل 10-20 دقيقة ونصوص الأكثر طلباً",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/29902888db9f508b2b51cbf392fe9ac5a5613933"
-   ]
-  },
-  {
    "id": "c-1df614f",
    "date": "2026-12-03",
    "ts": "2026-12-03T20:35:37Z",
@@ -5249,34 +5291,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/dawrak-demo/commit/2f85c45704f317b765ff8ad1ef34a24324f0cef6"
-   ]
-  },
-  {
-   "id": "c-5d7819b",
-   "date": "2026-12-02",
-   "ts": "2026-12-01T23:44:24Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Remove unused root validate.js (older copy; deploy uses scripts/validate.js)",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/5d7819ba0628c168f0d5d567bb05ff978ed24ef0"
-   ]
-  },
-  {
-   "id": "c-6c67655",
-   "date": "2026-12-02",
-   "ts": "2026-12-01T23:44:00Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Remove unused files.zip (old Nov 8 archive)",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/6c67655ce271bd1676363b3ee601b0854ec4d848"
    ]
   },
   {

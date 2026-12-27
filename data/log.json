@@ -16,6 +16,34 @@
  },
  "entries": [
   {
+   "id": "c-e99fbbc",
+   "date": "2026-12-26",
+   "ts": "2026-12-26T21:24:11Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "نقاط الولاء: تتحدد تلقائيًا من المشتريات + زرار إعادة حساب الكل (#25)",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/e99fbbc1d8f6d4e9cd85ceaeb0f87a455db83c54"
+   ]
+  },
+  {
+   "id": "c-e589843",
+   "date": "2026-12-26",
+   "ts": "2026-12-26T12:45:09Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/e589843c6e529ac5b7a49563151299ccf1e5935b"
+   ]
+  },
+  {
    "id": "c-c178cd8",
    "date": "2026-12-25",
    "ts": "2026-12-25T13:27:08Z",
@@ -5109,20 +5137,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Hero-Chicken2016/commit/58fc77d5eba8e827b6eb17c137295f98f75d7911"
-   ]
-  },
-  {
-   "id": "c-2214fa1",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T21:37:31Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Hero Chicken: إضافة ملف تحسينات العرض upgrade.css",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/2214fa12e6913072118090680b9779f960f6b963"
    ]
   },
   {

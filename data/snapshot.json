@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T14:49:32.778Z",
+ "generated_at": "2026-12-30T13:39:22.868Z",
  "source": "GitHub REST API (public, unauthenticated, read-only)",
  "account": {
   "login": "islam-osama2024",
@@ -12,26 +12,6 @@
  },
  "repos": [
   {
-   "name": "Projects-Board",
-   "full_name": "islam-osama2024/Projects-Board",
-   "url": "https://github.com/islam-osama2024/Projects-Board",
-   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
-   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
-   "language": "TypeScript",
-   "stars": 0,
-   "created_at": "2026-12-06T15:15:47Z",
-   "pushed_at": "2026-12-29T13:15:18Z",
-   "default_branch": "main",
-   "topics": [
-    "arabic",
-    "dashboard",
-    "github-api",
-    "github-pages",
-    "rtl",
-    "typescript"
-   ]
-  },
-  {
    "name": "Hero-Chicken2016",
    "full_name": "islam-osama2024/Hero-Chicken2016",
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016",
@@ -40,7 +20,7 @@
    "language": "JavaScript",
    "stars": 1,
    "created_at": "2026-11-08T22:55:45Z",
-   "pushed_at": "2026-12-29T09:20:24Z",
+   "pushed_at": "2026-12-29T16:27:38Z",
    "default_branch": "main",
    "topics": [
     "arabic",
@@ -52,6 +32,26 @@
     "restaurant-menu",
     "rtl",
     "whatsapp-ordering"
+   ]
+  },
+  {
+   "name": "Projects-Board",
+   "full_name": "islam-osama2024/Projects-Board",
+   "url": "https://github.com/islam-osama2024/Projects-Board",
+   "pages_url": "https://islam-osama2024.github.io/Projects-Board/",
+   "description": "Dashboard over my GitHub repos: daily/weekly/monthly activity, reports and commit log. Arabic/English, TypeScript, no framework.",
+   "language": "TypeScript",
+   "stars": 0,
+   "created_at": "2026-12-06T15:15:47Z",
+   "pushed_at": "2026-12-29T14:49:44Z",
+   "default_branch": "main",
+   "topics": [
+    "arabic",
+    "dashboard",
+    "github-api",
+    "github-pages",
+    "rtl",
+    "typescript"
    ]
   },
   {
@@ -344,6 +344,26 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Hero-Chicken2016",
+   "sha": "26aff26b7a49056b73d88572617143fc1b3a60e8",
+   "short": "26aff26",
+   "date": "2026-12-29T16:27:37Z",
+   "subject": "Update seven chicken menu prices",
+   "files": 1,
+   "bot": false,
+   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/26aff26b7a49056b73d88572617143fc1b3a60e8"
+  },
+  {
+   "repo": "Projects-Board",
+   "sha": "2945a0e5b25076bedc8f4ba939fec69ca7aeb650",
+   "short": "2945a0e",
+   "date": "2026-12-29T14:49:43Z",
+   "subject": "Refresh dashboard data",
+   "files": 2,
+   "bot": true,
+   "url": "https://github.com/islam-osama2024/Projects-Board/commit/2945a0e5b25076bedc8f4ba939fec69ca7aeb650"
+  },
   {
    "repo": "Projects-Board",
    "sha": "af424b031e45ee8d8f76ca0b98a7ba6b68045183",
@@ -4023,16 +4043,6 @@
    "files": 1,
    "bot": false,
    "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/cc2fbb5814672f157216f6ab15f0a0df653de8cb"
-  },
-  {
-   "repo": "Hero-Chicken2016",
-   "sha": "34e164e85b0e09f64d690cf56ded085905cdd57e",
-   "short": "34e164e",
-   "date": "2026-12-03T22:59:25Z",
-   "subject": "Hero Chicken: السعر فوق يمين الصورة + مساحة للبادج",
-   "files": 1,
-   "bot": false,
-   "url": "https://github.com/islam-osama2024/Hero-Chicken2016/commit/34e164e85b0e09f64d690cf56ded085905cdd57e"
   },
   {
    "repo": "dawrak-demo",

@@ -16,6 +16,34 @@
  },
  "entries": [
   {
+   "id": "c-26aff26",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T16:27:37Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "Update seven chicken menu prices",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/26aff26b7a49056b73d88572617143fc1b3a60e8"
+   ]
+  },
+  {
+   "id": "c-2945a0e",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T14:49:43Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/2945a0e5b25076bedc8f4ba939fec69ca7aeb650"
+   ]
+  },
+  {
    "id": "c-af424b0",
    "date": "2026-12-29",
    "ts": "2026-12-29T13:15:17Z",
@@ -5165,20 +5193,6 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Hero-Chicken2016/commit/cc2fbb5814672f157216f6ab15f0a0df653de8cb"
-   ]
-  },
-  {
-   "id": "c-34e164e",
-   "date": "2026-12-04",
-   "ts": "2026-12-03T22:59:25Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "Hero Chicken: السعر فوق يمين الصورة + مساحة للبادج",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/34e164e85b0e09f64d690cf56ded085905cdd57e"
    ]
   },
   {

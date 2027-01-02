@@ -16,6 +16,132 @@
  },
  "entries": [
   {
+   "id": "c-b3de6d9",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T19:29:28Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "Merge pull request #7 from islam-osama2024/feat/motion",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/b3de6d9bf22b0a95a40e6df0bcf4d804cd726dfd"
+   ]
+  },
+  {
+   "id": "c-05ee98c",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T18:57:38Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "fix(motion): move frame not scaled img; duplicate marquee from item 11",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/05ee98c52a103e963f261a0e0bd6e09796a2f0b8"
+   ]
+  },
+  {
+   "id": "c-c283009",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T18:22:41Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "fix(motion): scale parallax, magnetic vars, hide duplicate marquee when reduced",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/c283009fe9fe97e2d61c91e59b251f5fa5f38272"
+   ]
+  },
+  {
+   "id": "c-21ce7d6",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T18:22:13Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "fix(motion): native skip link, computed offset, clamped magnetic vars",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/21ce7d6f51089e5900ad245cf6ee5a1ef55f25b6"
+   ]
+  },
+  {
+   "id": "c-c64a643",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T17:32:41Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "fix(motion): restore closing html tag",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/c64a6434e17b08c9620494a5cf94ceb040ceec96"
+   ]
+  },
+  {
+   "id": "c-e5e38d3",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T17:31:53Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "feat(motion): load motion module",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/e5e38d31c6dbd5dc1499d5189de07a599ee3f02c"
+   ]
+  },
+  {
+   "id": "c-5cec2cf",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T17:30:37Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "feat(motion): parallax hooks, reduced-motion and audit fixes",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/5cec2cfb5005a4a5c3edacd6ef10737c0670cf57"
+   ]
+  },
+  {
+   "id": "c-574601d",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T17:30:13Z",
+   "project": "Portfolio",
+   "project_kind": "repo",
+   "text": "feat(motion): Lenis smooth scroll, hero parallax, magnetic buttons",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Portfolio/commit/574601d70a12d007c726fe22160dd70d88d09c57"
+   ]
+  },
+  {
+   "id": "c-479c95b",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T14:46:52Z",
+   "project": "Projects-Board",
+   "project_kind": "repo",
+   "text": "Refresh dashboard data",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Projects-Board/commit/479c95be66cf6e08e28545a319be5025db3bcc1a"
+   ]
+  },
+  {
    "id": "c-15d0e0c",
    "date": "2026-12-31",
    "ts": "2026-12-31T14:12:23Z",
@@ -4440,20 +4566,6 @@
    ]
   },
   {
-   "id": "c-d61a932",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T14:20:15Z",
-   "project": "Hero-Chicken2016",
-   "project_kind": "repo",
-   "text": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
-   "ar": null,
-   "en": null,
-   "source": "commit",
-   "refs": [
-    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
-   ]
-  },
-  {
    "id": "c-414005b",
    "date": "2026-12-06",
    "ts": "2026-12-06T14:20:15Z",
@@ -4465,6 +4577,20 @@
    "source": "commit",
    "refs": [
     "https://github.com/islam-osama2024/Portfolio/commit/414005b8cea54bd579fcb3f1c1e3270c27b14fe6"
+   ]
+  },
+  {
+   "id": "c-d61a932",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T14:20:15Z",
+   "project": "Hero-Chicken2016",
+   "project_kind": "repo",
+   "text": "صفحة البيانات: هيكل تحميل رمادي لحد ما about.js يملا النصوص",
+   "ar": null,
+   "en": null,
+   "source": "commit",
+   "refs": [
+    "https://github.com/islam-osama2024/Hero-Chicken2016/commit/d61a932402fdc39a5dae783a66d78a6451cb6f8a"
    ]
   },
   {
